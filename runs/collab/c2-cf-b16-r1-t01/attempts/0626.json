@@ -1,0 +1,39 @@
+{
+ "attempt": 626,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "7d3de2a5ed60",
+ "folder": "/workspace/work/codex8/cf_cs06_output",
+ "note": "CF head stage colsample_bytree 0.6",
+ "started": "2026-12-03T15:13:32Z",
+ "ended": "2026-12-03T15:13:34Z",
+ "answer": {
+  "attempt": 626,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687986,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1711012048192771
+  },
+  "aggregate_improvement": 0.02414149229142344,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

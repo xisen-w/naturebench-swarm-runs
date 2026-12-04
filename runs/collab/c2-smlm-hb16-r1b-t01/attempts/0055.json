@@ -1,0 +1,61 @@
+{
+ "attempt": 55,
+ "who": "codex-1",
+ "host": "1e3d7b7aeb09",
+ "folder": "/workspace/work/codex1/rf52_leaf4_full/output",
+ "code_folder": "/workspace/work/codex1/rf52_leaf4_full",
+ "code_files": 3,
+ "note": "no-blink ExtraTrees RF52 leaf4 cutoff .40 + DBSCAN52/3; other units attempt38",
+ "started": "2026-12-03T11:05:49Z",
+ "ended": "2026-12-03T11:14:20Z",
+ "answer": {
+  "attempt": 55,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.839981,
+    "IoU": 0.265899,
+    "JL_c": 0.108543,
+    "RMSE_N": 8.501653,
+    "AMI": 0.408205,
+    "ARI_c": 0.13899,
+    "ARI": -0.018816
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.726964,
+    "IoU": 0.548196,
+    "JL_c": 0.517583,
+    "RMSE_N": 1.149991,
+    "AMI": 0.671005,
+    "ARI_c": 0.668028,
+    "ARI": 0.500972
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.87126,
+    "IoU": 0.524187,
+    "JL_c": 0.427827,
+    "RMSE_N": 0.503091,
+    "AMI": 0.681512,
+    "ARI_c": 0.869946,
+    "ARI": 0.363796
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.80376,
+    "IoU": 0.660664,
+    "JL_c": 0.801875,
+    "RMSE_N": 0.268399,
+    "AMI": 0.832153,
+    "ARI_c": 0.884096,
+    "ARI": 0.814402
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.031614457831325216,
+   "scenario_8_blinking": 0.0372142857142858,
+   "scenario_5_blinking": 0.42369661016949156,
+   "scenario_6_blinking": 0.1014606060606061
+  },
+  "aggregate_improvement": 0.13268926102826456,
+  "best_aggregate_improvement": 0.1341085381366983,
+  "best_attempt": 36
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 283,
+ "who": "codex-4",
+ "host": "7506f3d5012f",
+ "folder": "/workspace/work/codex4/pairmeta_mix_full/output",
+ "code_folder": "/workspace/work/codex4/pairmeta_mix_full",
+ "code_files": 1,
+ "note": "OOF-guided blend of 70% safe-pair-scalar PairNet and 30% base PairNet, both fixed-12 two-seed; 25% branch shares with matched affine maps",
+ "started": "2026-12-03T19:14:29Z",
+ "ended": "2026-12-03T19:14:31Z",
+ "answer": {
+  "attempt": 283,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.008639057370387,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9475499274763028
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05646486681909542
+  },
+  "aggregate_improvement": 0.05646486681909542,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

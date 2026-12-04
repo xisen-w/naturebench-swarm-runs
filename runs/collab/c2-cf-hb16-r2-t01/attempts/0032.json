@@ -1,0 +1,41 @@
+{
+ "attempt": 32,
+ "who": "codex-4",
+ "host": "be26fcd9be40",
+ "folder": "/workspace/work/codex-4/output_cf028",
+ "code_folder": "/workspace/work/codex-4",
+ "code_files": 5,
+ "note": "counterfactual-only threshold 0.28 sensitivity check",
+ "started": "2026-12-03T13:18:28Z",
+ "ended": "2026-12-03T13:18:30Z",
+ "answer": {
+  "attempt": 32,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679117,
+    "Factual F1-Score": 0.651961
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1817867469879518
+  },
+  "aggregate_improvement": 0.021470106749254765,
+  "best_aggregate_improvement": 0.02275745614684513,
+  "best_attempt": 16
+ }
+}

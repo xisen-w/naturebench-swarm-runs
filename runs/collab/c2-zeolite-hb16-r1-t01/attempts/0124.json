@@ -1,0 +1,28 @@
+{
+ "attempt": 124,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/lgbm_blend50",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 18,
+ "note": "50 percent reproducible 220k-sample descriptor LightGBM and 50 percent neural profile BE",
+ "started": "2026-12-03T17:40:06Z",
+ "ended": "2026-12-03T17:40:08Z",
+ "answer": {
+  "attempt": 124,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 0.9475334801429849,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9371981138830399
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.1136263048241488
+  },
+  "aggregate_improvement": 0.1136263048241488,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

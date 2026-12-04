@@ -1,0 +1,41 @@
+{
+ "attempt": 265,
+ "who": "codex-7",
+ "host": "79c36b264def",
+ "folder": "/workspace/work/codex7/output_blend_qcut",
+ "code_folder": "/workspace/work/codex7",
+ "code_files": 27,
+ "note": "30% ET/CatBoost blend with cross-fitted Uy-quartile CF cutoffs [0.308,0.309,0.312,0.313]",
+ "started": "2026-12-03T14:11:50Z",
+ "ended": "2026-12-03T14:11:51Z",
+ "answer": {
+  "attempt": 265,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685413,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.174201204819277
+  },
+  "aggregate_improvement": 0.023366492291423464,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

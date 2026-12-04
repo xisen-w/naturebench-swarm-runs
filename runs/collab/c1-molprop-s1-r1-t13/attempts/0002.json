@@ -1,0 +1,71 @@
+{
+ "attempt": 2,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "a63647cd2150",
+ "folder": "/workspace/work/attempt2/output",
+ "note": "Add elemental and physicochemical descriptors with ExtraTrees for QM7",
+ "started": "2026-12-02T15:39:14Z",
+ "ended": "2026-12-02T15:39:16Z",
+ "answer": {
+  "attempt": 2,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 86.0417
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.5483
+   },
+   "clintox": {
+    "ROC-AUC (%)": 80.2943
+   },
+   "hiv": {
+    "ROC-AUC (%)": 79.0946
+   },
+   "muv": {
+    "ROC-AUC (%)": 65.7815
+   },
+   "sider": {
+    "ROC-AUC (%)": 64.8764
+   },
+   "tox21": {
+    "ROC-AUC (%)": 70.8927
+   },
+   "esol": {
+    "RMSE": 1.993622
+   },
+   "freesolv": {
+    "RMSE": 3.960586
+   },
+   "lipo": {
+    "RMSE": 0.918121
+   },
+   "qm7": {
+    "MAE": 78.924404
+   },
+   "qm8": {
+    "MAE": 0.023768
+   },
+   "qm9": {
+    "MAE": 4.26156
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.027876358695652134,
+   "tox21": -0.1116203007518796,
+   "clintox": -0.1384731759656652,
+   "hiv": -0.015011207970112047,
+   "bace": -0.033239325842696565,
+   "sider": -0.030248131539611384,
+   "muv": -0.21688690476190484,
+   "freesolv": -0.8002663636363636,
+   "esol": -0.7960558558558557,
+   "lipo": -0.41249384615384604,
+   "qm7": 0.05252816326530614,
+   "qm8": -0.36597701149425305,
+   "qm9": -0.8080441238862961
+  },
+  "aggregate_improvement": -0.2848972648683715,
+  "best_aggregate_improvement": -0.2848972648683715,
+  "best_attempt": 2
+ }
+}

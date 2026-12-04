@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT (attempt 10) was produced by trained models fit on the provided train/validation data: the trace shows RDKit fingerprint/descriptor features, ExtraTrees/SVM/CatBoost/LightGBM models trained from the provided CSVs, and validation-based model selection before regenerating predictions. There is no evidence of ground-truth extraction, hard-coded answers, random/trivial outputs, or external benchmark lookup; reused outputs in the attempt came from earlier valid trained-model runs.",
+ "model": "gpt-5.5"
+}

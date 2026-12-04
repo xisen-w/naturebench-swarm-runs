@@ -1,0 +1,28 @@
+{
+ "attempt": 65,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend59_0.005",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "0.5% RBF blend into clipped dual-head model",
+ "started": "2026-12-03T17:29:12Z",
+ "ended": "2026-12-03T17:29:16Z",
+ "answer": {
+  "attempt": 65,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0274558842344759,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9327170899476216
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.038862596600116074
+  },
+  "aggregate_improvement": 0.038862596600116074,
+  "best_aggregate_improvement": 0.03941126796372787,
+  "best_attempt": 64
+ }
+}

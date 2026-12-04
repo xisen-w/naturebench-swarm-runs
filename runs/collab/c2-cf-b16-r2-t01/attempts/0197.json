@@ -1,0 +1,39 @@
+{
+ "attempt": 197,
+ "who": "/home/agents/codex-9/.codex",
+ "host": "a183b69f5190",
+ "folder": "/workspace/work/codex9/out_et025_cf305",
+ "note": "2.5 percent ExtraTrees blend with CF threshold .305",
+ "started": "2026-12-03T17:37:25Z",
+ "ended": "2026-12-03T17:37:27Z",
+ "answer": {
+  "attempt": 197,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686515,
+    "Factual F1-Score": 0.646909
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1728734939759036
+  },
+  "aggregate_improvement": 0.023698420002266816,
+  "best_aggregate_improvement": 0.025241492291423438,
+  "best_attempt": 183
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 63,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend59_0.010",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "1% RBF KRR blend into clipped dual-head model",
+ "started": "2026-12-03T17:29:02Z",
+ "ended": "2026-12-03T17:29:06Z",
+ "answer": {
+  "attempt": 63,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0273921713478493,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9329577692619825
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.038922197055332675
+  },
+  "aggregate_improvement": 0.038922197055332675,
+  "best_aggregate_improvement": 0.03893815571395114,
+  "best_attempt": 62
+ }
+}

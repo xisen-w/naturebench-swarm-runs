@@ -1,0 +1,28 @@
+{
+ "attempt": 85,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/catblend_0.20",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 14,
+ "note": "20% static CatBoost + 80% MLP-RBF blend",
+ "started": "2026-12-03T17:31:27Z",
+ "ended": "2026-12-03T17:31:30Z",
+ "answer": {
+  "attempt": 85,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0229860277716805,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.2850120194276515,
+    "Spearman_mean": 0.9344501631865466
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.043043940344545825
+  },
+  "aggregate_improvement": 0.043043940344545825,
+  "best_aggregate_improvement": 0.044246166972298835,
+  "best_attempt": 84
+ }
+}

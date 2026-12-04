@@ -1,0 +1,85 @@
+{
+ "attempt": 72,
+ "who": "codex-14",
+ "host": "e1de80e4c876",
+ "folder": "/workspace/work/codex14/tan_r2_c0.3",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 10,
+ "note": "BBBP Tanimoto kernel SVM radius 2 C 0.3",
+ "started": "2026-12-02T20:24:46Z",
+ "ended": "2026-12-02T20:24:47Z",
+ "answer": {
+  "attempt": 72,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/bace/output.csv"
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.7631
+   },
+   "clintox": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/clintox/output.csv"
+   },
+   "hiv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/hiv/output.csv"
+   },
+   "muv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/muv/output.csv"
+   },
+   "sider": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/sider/output.csv"
+   },
+   "tox21": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/tox21/output.csv"
+   },
+   "esol": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/esol/output.csv"
+   },
+   "freesolv": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/freesolv/output.csv"
+   },
+   "lipo": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/lipo/output.csv"
+   },
+   "qm7": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/qm7/output.csv"
+   },
+   "qm8": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/qm8/output.csv"
+   },
+   "qm9": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-hb16-r1-t01/workspace/output/qm9/output.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.03854483695652174,
+   "tox21": -1.0,
+   "clintox": -1.0,
+   "hiv": -1.0,
+   "bace": -1.0,
+   "sider": -1.0,
+   "muv": -1.0,
+   "freesolv": -1.0,
+   "esol": -1.0,
+   "lipo": -1.0,
+   "qm7": -1.0,
+   "qm8": -1.0,
+   "qm9": -1.0
+  },
+  "aggregate_improvement": -0.9260419105351171,
+  "best_aggregate_improvement": -0.7625652220025297,
+  "best_attempt": 9
+ }
+}

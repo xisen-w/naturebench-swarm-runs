@@ -1,0 +1,39 @@
+{
+ "attempt": 169,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "d0625399648f",
+ "folder": "/workspace/work/codex8/out_logblend",
+ "note": "codex8 10% spline-logistic component for CF head; trees retained for factual",
+ "started": "2026-12-03T17:33:39Z",
+ "ended": "2026-12-03T17:33:40Z",
+ "answer": {
+  "attempt": 169,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679928,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18080963855421686
+  },
+  "aggregate_improvement": 0.0217143838576885,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

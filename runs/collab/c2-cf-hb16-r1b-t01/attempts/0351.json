@@ -1,0 +1,41 @@
+{
+ "attempt": 351,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/no_uy_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 18,
+ "note": "Weighted joint twin CatBoost 800 without Uy",
+ "started": "2026-12-03T09:30:21Z",
+ "ended": "2026-12-03T09:30:22Z",
+ "answer": {
+  "attempt": 351,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674654,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18716385542168673
+  },
+  "aggregate_improvement": 0.020125829640821033,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

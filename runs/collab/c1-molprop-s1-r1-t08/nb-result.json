@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t08",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:59:13.165Z",
+  "attempts_recorded": 22,
+  "best_aggregate_improvement": -0.07626794742947837,
+  "best": {
+    "best_attempt": 18,
+    "best_aggregate_improvement": -0.07626794742947837,
+    "best_per_instance_improvement": {
+      "bbbp": -0.007192934782608634,
+      "tox21": -0.02021303258145363,
+      "clintox": -0.04077682403433472,
+      "hiv": -0.06647198007471979,
+      "bace": -0.028049438202247125,
+      "sider": 0.007168908819132895,
+      "muv": -0.1033630952380953,
+      "freesolv": -0.07435363636363626,
+      "esol": 0.3262009009009009,
+      "lipo": -0.09153692307692303,
+      "qm7": 0.2314984393757502,
+      "qm8": -0.03649425287356323,
+      "qm9": -1.0878994484514213
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 86.5036
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 73.0706
+      },
+      "clintox": {
+        "ROC-AUC (%)": 89.3996
+      },
+      "hiv": {
+        "ROC-AUC (%)": 74.9623
+      },
+      "muv": {
+        "ROC-AUC (%)": 75.3175
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.3796
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.187
+      },
+      "esol": {
+        "RMSE": 0.747917
+      },
+      "freesolv": {
+        "RMSE": 2.363578
+      },
+      "lipo": {
+        "RMSE": 0.709499
+      },
+      "qm7": {
+        "MAE": 64.01618
+      },
+      "qm8": {
+        "MAE": 0.018035
+      },
+      "qm9": {
+        "MAE": 4.921179
+      }
+    },
+    "total_attempts": 22
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 18 was produced by blending predictions from trained RDKit-feature models: the trace shows ExtraTrees/LightGBM/HistGradientBoosting models fit on train/valid data and molecular features, then attempt 18 averaged trained-model outputs for selected classifiers. Although an earlier BACE model used the identifier-like canvasUID and scored spuriously high, the agent identified this and SCORE_ATTEMPT uses the Morgan-only BACE baseline instead, so that shortcut did not affect the submitted best output.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 7327
+}

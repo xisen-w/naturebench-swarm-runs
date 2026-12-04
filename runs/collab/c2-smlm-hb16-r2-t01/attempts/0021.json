@@ -1,0 +1,61 @@
+{
+ "attempt": 21,
+ "who": "codex-7",
+ "host": "93fa485d6678",
+ "folder": "/workspace/work/codex7/mix05v14_output",
+ "code_folder": "/workspace/work/codex7/mix05v14_code",
+ "code_files": 2,
+ "note": "attempt14 baseline with scenario6 replaced by anisotropic GMM radius40 sep120 cutoff.5",
+ "started": "2026-12-03T12:43:48Z",
+ "ended": "2026-12-03T12:54:00Z",
+ "answer": {
+  "attempt": 21,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.577865,
+    "IoU": 0.395462,
+    "JL_c": 0.525362,
+    "RMSE_N": 2.047433,
+    "AMI": 0.562456,
+    "ARI_c": 0.592732,
+    "ARI": 0.112087
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.664555,
+    "IoU": 0.676569,
+    "JL_c": 0.847464,
+    "RMSE_N": 0.339358,
+    "AMI": 0.74064,
+    "ARI_c": 0.80351,
+    "ARI": 0.673107
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.828471,
+    "IoU": 0.565059,
+    "JL_c": 0.509565,
+    "RMSE_N": 0.288513,
+    "AMI": 0.738443,
+    "ARI_c": 0.67385,
+    "ARI": 0.623111
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.841827,
+    "IoU": 0.72815,
+    "JL_c": 0.851848,
+    "RMSE_N": 0.199308,
+    "AMI": 0.843236,
+    "ARI_c": 0.944342,
+    "ARI": 0.811982
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": 0.014249397590361484,
+   "scenario_8_blinking": -0.013725000000000015,
+   "scenario_5_blinking": -0.020567796610169505,
+   "scenario_6_blinking": 0.006901515151515114
+  },
+  "aggregate_improvement": -0.00328547096707323,
+  "best_aggregate_improvement": -0.00328547096707323,
+  "best_attempt": 21
+ }
+}

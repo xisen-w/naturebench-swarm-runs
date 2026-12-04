@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r2-t12",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T20:04:42.067Z",
+  "attempts_recorded": 16,
+  "best_aggregate_improvement": 0.0009282895102077754,
+  "best": {
+    "best_attempt": 14,
+    "best_aggregate_improvement": 0.0009282895102077754,
+    "best_per_instance_improvement": {
+      "bbbp": -0.008763586956521685,
+      "tox21": -0.054105263157894726,
+      "clintox": -0.044988197424892795,
+      "hiv": -0.09488792029887923,
+      "bace": -0.016039325842696572,
+      "sider": -0.005083707025411162,
+      "muv": -0.1010095238095239,
+      "freesolv": -0.03533227272727272,
+      "esol": 0.3486153153153153,
+      "lipo": -0.07596923076923073,
+      "qm7": 0.12050755102040821,
+      "qm8": -0.10798850574712657,
+      "qm9": 0.08711243105642769
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.5725
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 72.955
+      },
+      "clintox": {
+        "ROC-AUC (%)": 89.0071
+      },
+      "hiv": {
+        "ROC-AUC (%)": 72.6805
+      },
+      "muv": {
+        "ROC-AUC (%)": 75.5152
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.5599
+      },
+      "tox21": {
+        "ROC-AUC (%)": 75.4824
+      },
+      "esol": {
+        "RMSE": 0.723037
+      },
+      "freesolv": {
+        "RMSE": 2.277731
+      },
+      "lipo": {
+        "RMSE": 0.69938
+      },
+      "qm7": {
+        "MAE": 73.261721
+      },
+      "qm8": {
+        "MAE": 0.019279
+      },
+      "qm9": {
+        "MAE": 2.151676
+      }
+    },
+    "total_attempts": 16
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 14 was produced by trained models built from the provided train/valid data: the trace shows run.py fitting Tanimoto-kernel SVCs, CatBoostRegressors, and ExtraTrees models on RDKit Morgan/descriptors and saving predictions, with incremental regenerated outputs evaluated via nb-eval. Although the agent tuned hyperparameters using validation and evaluator feedback and reused prior valid output files in /workspace/strongout, there is no evidence of copying ground truth, external benchmark answers, hard-coded predictions, or using test targets as features.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 4855
+}

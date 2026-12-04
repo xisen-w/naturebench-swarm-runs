@@ -1,0 +1,28 @@
+{
+ "attempt": 52,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/clipout",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 2,
+ "note": "Five-seed raw-centered MLP ensemble with standardized input descriptors clipped to [-3,3]",
+ "started": "2026-12-03T17:27:09Z",
+ "ended": "2026-12-03T17:27:12Z",
+ "answer": {
+  "attempt": 52,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0410245301586207,
+    "b_F1": 0.9200638608274382,
+    "E_RMSE": 1.301672264926428,
+    "Spearman_mean": 0.9377996000868513
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.026169756633656893
+  },
+  "aggregate_improvement": 0.026169756633656893,
+  "best_aggregate_improvement": 0.038253072974736735,
+  "best_attempt": 50
+ }
+}

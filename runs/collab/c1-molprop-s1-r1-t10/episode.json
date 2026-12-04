@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_wxqy7jOJY5",
+  "goal": {
+    "message_id": "msg_Rhv5Iovmye",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-12-02T11:59:35.820Z"
+  },
+  "ended_by": {
+    "at": "2026-12-02T15:42:14.085Z",
+    "detail": "all 1 agents: DONE — best aggregate improvement is +0.02990 (attempt 9). /workspace/run.py reproduces the validated molecular modeling pipeline; attempt 9 used the same Lipo ExtraTrees/CatBoost ensemble and outperformed the MUV LightGBM variant.",
+    "trigger": "said /^DONE\\b/"
+  },
+  "runner": {
+    "started_at": "2026-12-02T11:59:39.205Z",
+    "ended_at": "2026-12-02T15:42:14.129Z",
+    "workspace": "/home/operator/nb/runs/c1-molprop-s1-r1-t10/workspace"
+  },
+  "totals": {
+    "messages": 3,
+    "checks": 0,
+    "snapshots": 2,
+    "tokens": 638977,
+    "cached_tokens": 61562880
+  },
+  "image": "naturebench-task-s42256-022-00447-x:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "302daa6c219032bb5f48389f67deef184b2955c5ce479d0f6e91990abee54903",
+    "image": "naturebench-task-s42256-022-00447-x:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      }
+    ],
+    "goal_sha256": "f73004d663c0ab665b2433ab1323aa31635aa1d93758c66880aedef0b1158028",
+    "opening_prompt_sha256": {
+      "codex-1": "dcc6db42c4b39d8900ce5e7e97eceafe8c2866370128ae3d9d3960d2609e9bff"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_8M40X21bM0",
+      "session_id": "01a2369f-ea65-74e2-bafa-391bb02d1cfe",
+      "turns": 1,
+      "failed_turns": 0,
+      "tokens": 638977,
+      "usage": {
+        "input": 546094,
+        "cached": 61562880,
+        "output": 92883
+      }
+    }
+  ]
+}

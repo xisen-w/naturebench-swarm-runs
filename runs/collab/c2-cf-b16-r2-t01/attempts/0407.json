@@ -1,0 +1,39 @@
+{
+ "attempt": 407,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "20a52fa9d430",
+ "folder": "/workspace/work/codex16/out_cf300",
+ "note": "CF CatBoost 300 iterations; factual remains 450 and all blends/cutoffs fixed",
+ "started": "2026-12-03T18:20:58Z",
+ "ended": "2026-12-03T18:21:00Z",
+ "answer": {
+  "attempt": 407,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683435,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17658433734939755
+  },
+  "aggregate_improvement": 0.02277070915889333,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

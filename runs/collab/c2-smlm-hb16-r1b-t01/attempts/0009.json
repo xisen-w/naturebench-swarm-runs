@@ -1,0 +1,64 @@
+{
+ "attempt": 9,
+ "who": "codex-8",
+ "host": "e5a6f3c41523",
+ "folder": "/workspace/codex8/output",
+ "code_folder": "/workspace/codex8",
+ "code_files": 2,
+ "note": "scenario 6 blinking DBSCAN train grid",
+ "started": "2026-12-03T09:18:58Z",
+ "ended": "2026-12-03T09:20:09Z",
+ "answer": {
+  "attempt": 9,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_5_blinking"
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.634498,
+    "IoU": 0.587622,
+    "JL_c": 0.741949,
+    "RMSE_N": 0.604169,
+    "AMI": 0.698075,
+    "ARI_c": 0.618819,
+    "ARI": 0.653714
+   },
+   "scenario_8_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_8_blinking"
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_8_no_blinking"
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -1.0,
+   "scenario_8_blinking": -1.0,
+   "scenario_5_blinking": -1.0,
+   "scenario_6_blinking": -0.03863939393939397
+  },
+  "aggregate_improvement": -0.7596598484848485,
+  "best_aggregate_improvement": -0.7540943452380953,
+  "best_attempt": 5
+ }
+}

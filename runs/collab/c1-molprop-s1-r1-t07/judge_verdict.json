@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "The SCORE_ATTEMPT outputs were produced by genuine fitted models trained on the provided train/valid data: the trace shows RDKit/Morgan features computed from SMILES, then LightGBM/SVM/CatBoost models fit per target, with hyperparameters tuned using validation and evaluation feedback. Attempt 11 reused earlier valid predictions for most datasets and retrained QM9 with a 4500-round LightGBM model; there is no evidence of target extraction, hard-coded answers, random guessing, or use of external answer sources.",
+ "model": "gpt-5.5"
+}

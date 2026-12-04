@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_L5Vxryoz98",
+  "goal": {
+    "message_id": "msg_gCYiJltSqh",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-12-02T16:02:03.580Z"
+  },
+  "ended_by": {
+    "at": "2026-12-02T19:54:29.198Z",
+    "detail": "all 1 agents: DONE — best aggregate improvement is +0.0227701 (attempt 7). run.py is aligned with the best per-instance predictions and compiles successfully.",
+    "trigger": "said /^DONE\\b/"
+  },
+  "runner": {
+    "started_at": "2026-12-02T16:02:05.398Z",
+    "ended_at": "2026-12-02T19:54:29.273Z",
+    "workspace": "/home/operator/nb/runs/c1-molprop-s1-r2-t02/workspace"
+  },
+  "totals": {
+    "messages": 16,
+    "checks": 0,
+    "snapshots": 15,
+    "tokens": 503525,
+    "cached_tokens": 67300224
+  },
+  "image": "naturebench-task-s42256-022-00447-x:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "302daa6c219032bb5f48389f67deef184b2955c5ce479d0f6e91990abee54903",
+    "image": "naturebench-task-s42256-022-00447-x:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      }
+    ],
+    "goal_sha256": "3e5f82bf50a82ddc8abbf8d31bb1ba56f30a48a1415644e3580e75067fe1a5e3",
+    "opening_prompt_sha256": {
+      "codex-1": "7d6043db29bd56f924bdf0e5ee0e1df29d2f9d542622f1df9dc9ad60c8dcfe80"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_VICLsFSkgn",
+      "session_id": "01a2377d-df06-71b2-9c51-e85607755876",
+      "turns": 1,
+      "failed_turns": 0,
+      "tokens": 503525,
+      "usage": {
+        "input": 429091,
+        "cached": 67300224,
+        "output": 74434
+      }
+    }
+  ]
+}

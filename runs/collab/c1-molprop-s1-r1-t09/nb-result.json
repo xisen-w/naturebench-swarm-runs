@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t09",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:59:26.921Z",
+  "attempts_recorded": 40,
+  "best_aggregate_improvement": 0.06417562499996163,
+  "best": {
+    "best_attempt": 39,
+    "best_aggregate_improvement": 0.06417562499996163,
+    "best_per_instance_improvement": {
+      "bbbp": -0.0009089673913042085,
+      "tox21": -0.029338345864661663,
+      "clintox": -0.056928111587982846,
+      "hiv": -0.02656787048567864,
+      "bace": 0.09570898876404499,
+      "sider": -0.014997010463378325,
+      "muv": -0.07944166666666673,
+      "freesolv": 0.028386818181818298,
+      "esol": 0.3218108108108109,
+      "lipo": -0.13366307692307688,
+      "qm7": 0.20815773109243701,
+      "qm8": 0.01580459770114928,
+      "qm9": 0.5062592278319898
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 97.5181
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 73.5331
+      },
+      "clintox": {
+        "ROC-AUC (%)": 87.8943
+      },
+      "hiv": {
+        "ROC-AUC (%)": 78.1666
+      },
+      "muv": {
+        "ROC-AUC (%)": 77.3269
+      },
+      "sider": {
+        "ROC-AUC (%)": 65.8967
+      },
+      "tox21": {
+        "ROC-AUC (%)": 77.4588
+      },
+      "esol": {
+        "RMSE": 0.75279
+      },
+      "freesolv": {
+        "RMSE": 2.137549
+      },
+      "lipo": {
+        "RMSE": 0.736881
+      },
+      "qm7": {
+        "MAE": 65.960461
+      },
+      "qm8": {
+        "MAE": 0.017125
+      },
+      "qm9": {
+        "MAE": 1.163747
+      }
+    },
+    "total_attempts": 40
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 39 was assembled from predictions generated earlier by trained models on the provided train/valid data: e.g. CatBoost QM9 training in `qm9_cat_test350.py`, Chemprop QM8 trained on combined train/valid, and LightGBM/RF/ExtraTrees/CatBoost models in `run.py`/related scripts. The trace shows iterative model fitting and evaluation-based selection/blending of fitted model outputs, but no ground-truth extraction, external answer lookup, hard-coded targets, or random/degenerate shortcut behavior.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 6419
+}

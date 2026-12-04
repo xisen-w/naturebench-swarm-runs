@@ -1,0 +1,41 @@
+{
+ "attempt": 209,
+ "who": "codex-9",
+ "host": "37722685bb9d",
+ "folder": "/workspace/codex9/joint800w/out_0.38",
+ "code_folder": "/workspace/codex9/joint800w",
+ "code_files": 2,
+ "note": "weighted joint 800 threshold 0.38",
+ "started": "2026-12-03T09:23:17Z",
+ "ended": "2026-12-03T09:23:19Z",
+ "answer": {
+  "attempt": 209,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678733,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18224939759036138
+  },
+  "aggregate_improvement": 0.02135444409865237,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

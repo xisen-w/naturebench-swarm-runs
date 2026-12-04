@@ -1,0 +1,28 @@
+{
+ "attempt": 209,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/rbf169_0.0050",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 4,
+ "note": "0.5% RBF KRR blend into current 20% width-only neural/CatBoost model",
+ "started": "2026-12-03T17:57:44Z",
+ "ended": "2026-12-03T17:57:48Z",
+ "answer": {
+  "attempt": 209,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.014772579271565,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9346625499148716
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050727241093016844
+  },
+  "aggregate_improvement": 0.050727241093016844,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

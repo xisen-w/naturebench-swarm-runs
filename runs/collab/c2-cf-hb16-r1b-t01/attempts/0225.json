@@ -1,0 +1,41 @@
+{
+ "attempt": 225,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/wt150_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 9,
+ "note": "Joint CatBoost 800 with moderate CF class weight 1.5, threshold .40",
+ "started": "2026-12-03T09:24:02Z",
+ "ended": "2026-12-03T09:24:03Z",
+ "answer": {
+  "attempt": 225,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676705,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18469277108433732
+  },
+  "aggregate_improvement": 0.020743600725158386,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

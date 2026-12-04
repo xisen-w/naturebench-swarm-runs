@@ -1,0 +1,39 @@
+{
+ "attempt": 353,
+ "who": "/home/agents/codex-12/.codex",
+ "host": "593d14d15909",
+ "folder": "/workspace/work/codex12/l2_cf_output",
+ "note": "CatBoost l2_leaf_reg=1 only for CF CatBoost head; current CF cutoff and ET blend fixed",
+ "started": "2026-12-03T18:00:07Z",
+ "ended": "2026-12-03T18:00:09Z",
+ "answer": {
+  "attempt": 353,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.677643,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18356265060240962
+  },
+  "aggregate_improvement": 0.021026130845640312,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

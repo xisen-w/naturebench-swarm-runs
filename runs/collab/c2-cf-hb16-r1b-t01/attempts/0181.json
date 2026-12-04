@@ -1,0 +1,41 @@
+{
+ "attempt": 181,
+ "who": "codex-4",
+ "host": "29842fa86a2b",
+ "folder": "/workspace/work/codex4/t365",
+ "code_folder": "/workspace/work/codex4",
+ "code_files": 12,
+ "note": "800-iteration joint CatBoost CF threshold .365",
+ "started": "2026-12-03T09:21:47Z",
+ "ended": "2026-12-03T09:21:49Z",
+ "answer": {
+  "attempt": 181,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682331,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17791445783132523
+  },
+  "aggregate_improvement": 0.02243817903841141,
+  "best_aggregate_improvement": 0.023714082652869242,
+  "best_attempt": 161
+ }
+}

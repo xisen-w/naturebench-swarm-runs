@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-hb16-r2-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T00:12:25.117Z",
+  "attempts_recorded": 461,
+  "best_aggregate_improvement": 0.13784606959859813,
+  "best": {
+    "best_attempt": 459,
+    "best_aggregate_improvement": 0.13784606959859813,
+    "best_per_instance_improvement": {
+      "bbbp": 0.050407608695652285,
+      "tox21": 0.011013784461152903,
+      "clintox": 0.025914163090128742,
+      "hiv": 0.0017148194271483124,
+      "bace": 0.016019101123595576,
+      "sider": 0.011143497757847424,
+      "muv": -0.03472499999999998,
+      "freesolv": 0.22574681818181824,
+      "esol": 0.3486783783783784,
+      "lipo": 0.00950461538461541,
+      "qm7": 0.32011938775510207,
+      "qm8": 0.09528735632183907,
+      "qm9": 0.7111743742044973
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 90.4257
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 77.31
+      },
+      "clintox": {
+        "ROC-AUC (%)": 95.6152
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.4377
+      },
+      "muv": {
+        "ROC-AUC (%)": 81.0831
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.6455
+      },
+      "tox21": {
+        "ROC-AUC (%)": 80.6789
+      },
+      "esol": {
+        "RMSE": 0.722967
+      },
+      "freesolv": {
+        "RMSE": 1.703357
+      },
+      "lipo": {
+        "RMSE": 0.643822
+      },
+      "qm7": {
+        "MAE": 56.634055
+      },
+      "qm8": {
+        "MAE": 0.015742
+      },
+      "qm9": {
+        "MAE": 0.680762
+      }
+    },
+    "total_attempts": 461
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #459 was assembled from earlier scored outputs (#457 plus the QM9 #458 file), but the trace shows those outputs came from fitted molecular models (e.g. BACE torsion/SVC blend fit on train+valid, QM9 7-layer MPNN/refit blend) and the archived/live run.py reproduces them via training scripts rather than reading labels or lookup tables. Reusing prior valid outputs and selecting/blending fitted methods based on validation/evaluation feedback is not itself invalid, and there is no evidence of test-target extraction, external answer recovery, or random/hard-coded prediction artifacts producing #459.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 98192
+}

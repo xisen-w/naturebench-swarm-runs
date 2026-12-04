@@ -1,0 +1,71 @@
+{
+ "attempt": 4,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "ca8d7c04fa62",
+ "folder": "/workspace/work/iter2",
+ "note": "full iteration 2: validation-selected molecular models with all auxiliary and RDKit features",
+ "started": "2026-12-02T15:37:25Z",
+ "ended": "2026-12-02T15:37:28Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 99.4746
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 74.6218
+   },
+   "clintox": {
+    "ROC-AUC (%)": 79.9947
+   },
+   "hiv": {
+    "ROC-AUC (%)": 80.3721
+   },
+   "muv": {
+    "ROC-AUC (%)": 75.6304
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.1949
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.1403
+   },
+   "esol": {
+    "RMSE": 0.743347
+   },
+   "freesolv": {
+    "RMSE": 1.856033
+   },
+   "lipo": {
+    "RMSE": 0.732285
+   },
+   "qm7": {
+    "MAE": 69.355222
+   },
+   "qm8": {
+    "MAE": 0.020554
+   },
+   "qm9": {
+    "MAE": 6.066484
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.01388315217391303,
+   "tox21": -0.04586090225563911,
+   "clintox": -0.14168776824034343,
+   "hiv": 0.0008978829389789047,
+   "bace": 0.11769213483146063,
+   "sider": -0.010539611360239187,
+   "muv": -0.0996380952380953,
+   "freesolv": 0.1563486363636364,
+   "esol": 0.3303180180180181,
+   "lipo": -0.1265923076923076,
+   "qm7": 0.16740429771908763,
+   "qm8": -0.181264367816092,
+   "qm9": -1.573815867628341
+  },
+  "aggregate_improvement": -0.1071426767835356,
+  "best_aggregate_improvement": -0.1071426767835356,
+  "best_attempt": 4
+ }
+}

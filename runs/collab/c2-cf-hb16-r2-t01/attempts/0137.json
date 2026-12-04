@@ -1,0 +1,41 @@
+{
+ "attempt": 137,
+ "who": "codex-12",
+ "host": "1c88bbc3219e",
+ "folder": "/workspace/work/codex12/langevin_candidate/output_rs25",
+ "code_folder": "/workspace/work/codex12/langevin_candidate",
+ "code_files": 1,
+ "note": "Attempt 120 setup with CatBoost Langevin regularization",
+ "started": "2026-12-03T13:35:33Z",
+ "ended": "2026-12-03T13:35:35Z",
+ "answer": {
+  "attempt": 137,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684028,
+    "Factual F1-Score": 0.646351
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1758698795180723
+  },
+  "aggregate_improvement": 0.022949323616724644,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

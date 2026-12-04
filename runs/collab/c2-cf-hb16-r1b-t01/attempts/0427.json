@@ -1,0 +1,41 @@
+{
+ "attempt": 427,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/mvs_363/output",
+ "code_folder": "/workspace/codex13",
+ "code_files": 21,
+ "note": "weighted joint CatBoost MVS bootstrap, depth5/800, CF cutoff .363",
+ "started": "2026-12-03T09:38:26Z",
+ "ended": "2026-12-03T09:38:27Z",
+ "answer": {
+  "attempt": 427,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.672029,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19032650602409637
+  },
+  "aggregate_improvement": 0.019335166990218623,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

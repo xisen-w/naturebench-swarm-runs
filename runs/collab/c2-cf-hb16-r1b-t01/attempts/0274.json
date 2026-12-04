@@ -1,0 +1,41 @@
+{
+ "attempt": 274,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/bag0_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 13,
+ "note": "Weighted joint CatBoost 800, Bayesian bagging_temperature=0, cutoff .402",
+ "started": "2026-12-03T09:25:58Z",
+ "ended": "2026-12-03T09:25:59Z",
+ "answer": {
+  "attempt": 274,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.6759,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18566265060240966
+  },
+  "aggregate_improvement": 0.0205011308456403,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

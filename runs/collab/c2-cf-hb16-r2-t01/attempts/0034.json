@@ -1,0 +1,41 @@
+{
+ "attempt": 34,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/comb_t0.29",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 9,
+ "note": "two-seed twin pooled CatBoost; counterfactual threshold 0.29",
+ "started": "2026-12-03T13:18:52Z",
+ "ended": "2026-12-03T13:18:53Z",
+ "answer": {
+  "attempt": 34,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683219,
+    "Factual F1-Score": 0.645477
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17684457831325295
+  },
+  "aggregate_improvement": 0.022705648917929477,
+  "best_aggregate_improvement": 0.02275745614684513,
+  "best_attempt": 16
+ }
+}

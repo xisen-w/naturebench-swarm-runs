@@ -1,0 +1,28 @@
+{
+ "attempt": 159,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/threshold_0.400",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 3,
+ "note": "Threshold dual-head binding probability at 0.40 with calibrated BE and E gated",
+ "started": "2026-12-03T17:47:06Z",
+ "ended": "2026-12-03T17:47:11Z",
+ "answer": {
+  "attempt": 159,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0154549895704241,
+    "b_F1": 0.9686356662339195,
+    "E_RMSE": 1.2984866192885103,
+    "Spearman_mean": 0.9342141607194632
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05008887785741424
+  },
+  "aggregate_improvement": 0.05008887785741424,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

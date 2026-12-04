@@ -1,0 +1,33 @@
+{
+  "label": "b3-zeolite-sol-n16-r1",
+  "task": "s43588-025-00842-5",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T00:33:15.531Z",
+  "attempts_recorded": 161,
+  "best_aggregate_improvement": 0.07904460820130436,
+  "best": {
+    "best_attempt": 161,
+    "best_aggregate_improvement": 0.07904460820130436,
+    "best_per_instance_improvement": {
+      "zeolite_osda_binding": 0.07904460820130436
+    },
+    "best_raw_scores": {
+      "zeolite_osda_binding": {
+        "BE_RMSE": 0.9845013138328056,
+        "b_F1": 0.9715641919454128,
+        "E_RMSE": 1.2325218539393756,
+        "Spearman_mean": 0.9366974706747339
+      }
+    },
+    "total_attempts": 161
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 161 was produced by composing a previously valid trained ensemble (attempt 156) with a learned correction from two separately trained `mirror_features.py` models; the trace shows these components being trained/replayed from the provided data and validation splits (e.g. `Training ...`, GP parameters/validation RMSEs, and `attempt161_components.py` retraining baseline plus control/treatment models). The use of the archived attempt-156 predictions as a base is permissible reuse of a prior fitted method, and there is no evidence of target extraction, hard-coded answers, or evaluator-derived reconstruction of the test labels.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 36277
+}

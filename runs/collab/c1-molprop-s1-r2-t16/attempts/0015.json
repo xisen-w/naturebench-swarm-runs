@@ -1,0 +1,71 @@
+{
+ "attempt": 15,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "b66b51571c44",
+ "folder": "/workspace/work/esol_ens",
+ "note": "ESOL ensemble of CatBoost seeds 41 and 42",
+ "started": "2026-12-02T19:37:20Z",
+ "ended": "2026-12-02T19:37:22Z",
+ "answer": {
+  "attempt": 15,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.5417
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.8759
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.2746
+   },
+   "hiv": {
+    "ROC-AUC (%)": 80.1665
+   },
+   "muv": {
+    "ROC-AUC (%)": 78.4042
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.4706
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.06
+   },
+   "esol": {
+    "RMSE": 0.716373
+   },
+   "freesolv": {
+    "RMSE": 2.192964
+   },
+   "lipo": {
+    "RMSE": 0.725447
+   },
+   "qm7": {
+    "MAE": 77.399438
+   },
+   "qm8": {
+    "MAE": 0.019827
+   },
+   "qm9": {
+    "MAE": 1.696665
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.02342527173913034,
+   "tox21": -0.04686716791979944,
+   "clintox": -0.0528476394849785,
+   "hiv": -0.0016625155666251303,
+   "bace": -0.005149438202247125,
+   "sider": -0.006418535127055322,
+   "muv": -0.06661666666666663,
+   "freesolv": 0.003198181818181938,
+   "esol": 0.35461891891891895,
+   "lipo": -0.11607230769230759,
+   "qm7": 0.07083507803121242,
+   "qm8": -0.1394827586206898,
+   "qm9": 0.2801591005515486
+  },
+  "aggregate_improvement": 0.019251459869258615,
+  "best_aggregate_improvement": 0.019251459869258615,
+  "best_attempt": 15
+ }
+}

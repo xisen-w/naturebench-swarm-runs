@@ -1,0 +1,39 @@
+{
+ "attempt": 385,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "8fc83aca264f",
+ "folder": "/workspace/work/codex4/factcut30/output",
+ "note": "Factual threshold .30, CF unchanged",
+ "started": "2026-12-03T18:11:33Z",
+ "ended": "2026-12-03T18:11:34Z",
+ "answer": {
+  "attempt": 385,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.692776,
+    "Factual F1-Score": 0.647059
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16533012048192774
+  },
+  "aggregate_improvement": 0.02558426337576078,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

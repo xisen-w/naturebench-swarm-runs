@@ -1,0 +1,39 @@
+{
+ "attempt": 171,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "a5b1fd6d4d1e",
+ "folder": "/workspace/work/codex13/out_0.578",
+ "note": "seed11 twin CF threshold 0.578; factual .29, fixed validated model",
+ "started": "2026-12-03T13:28:15Z",
+ "ended": "2026-12-03T13:28:17Z",
+ "answer": {
+  "attempt": 171,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685302,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17433493975903613
+  },
+  "aggregate_improvement": 0.023333058556483682,
+  "best_aggregate_improvement": 0.0236896850625078,
+  "best_attempt": 160
+ }
+}

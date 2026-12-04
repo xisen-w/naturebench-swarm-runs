@@ -1,0 +1,71 @@
+{
+ "attempt": 8,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "355fcefe7fdd",
+ "folder": "/workspace/work/blend1",
+ "note": "Blend Morgan baseline and descriptor model predictions to test complementary generalization",
+ "started": "2026-12-02T17:59:00Z",
+ "ended": "2026-12-02T17:59:03Z",
+ "answer": {
+  "attempt": 8,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 85.8333
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.5367
+   },
+   "clintox": {
+    "ROC-AUC (%)": 91.3532
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.4533
+   },
+   "muv": {
+    "ROC-AUC (%)": 81.3374
+   },
+   "sider": {
+    "ROC-AUC (%)": 67.5836
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.0935
+   },
+   "esol": {
+    "RMSE": 0.813858
+   },
+   "freesolv": {
+    "RMSE": 2.57271
+   },
+   "lipo": {
+    "RMSE": 0.746285
+   },
+   "qm7": {
+    "MAE": 70.493564
+   },
+   "qm8": {
+    "MAE": 0.018996
+   },
+   "qm9": {
+    "MAE": 1.315478
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.04162092391304346,
+   "tox21": -0.04644736842105252,
+   "clintox": -0.019815450643776843,
+   "hiv": -0.03545080946450808,
+   "bace": -0.03558089887640456,
+   "sider": 0.0102182361733931,
+   "muv": -0.031697619047619016,
+   "freesolv": -0.16941363636363618,
+   "esol": 0.2667945945945947,
+   "lipo": -0.14813076923076915,
+   "qm7": 0.1537387274909963,
+   "qm8": -0.0917241379310345,
+   "qm9": 0.44188459906661015
+  },
+  "aggregate_improvement": 0.019442657187211537,
+  "best_aggregate_improvement": 0.02661714702508455,
+  "best_attempt": 7
+ }
+}

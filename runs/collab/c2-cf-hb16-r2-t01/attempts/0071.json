@@ -1,0 +1,41 @@
+{
+ "attempt": 71,
+ "who": "codex-11",
+ "host": "97ffd6a2cc0c",
+ "folder": "/workspace/work/codex-11/output_rsm06",
+ "code_folder": "/workspace/work/codex-11",
+ "code_files": 8,
+ "note": "twin CatBoost rsm=0.6 with exact rsm=0.65 pipeline features",
+ "started": "2026-12-03T13:27:50Z",
+ "ended": "2026-12-03T13:27:52Z",
+ "answer": {
+  "attempt": 71,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.677029,
+    "Factual F1-Score": 0.641876
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18430240963855418
+  },
+  "aggregate_improvement": 0.02084119108660417,
+  "best_aggregate_improvement": 0.023114082652869246,
+  "best_attempt": 69
+ }
+}

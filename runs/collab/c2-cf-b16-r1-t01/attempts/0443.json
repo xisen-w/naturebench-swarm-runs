@@ -1,0 +1,39 @@
+{
+ "attempt": 443,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "ccb806205dd1",
+ "folder": "/workspace/codex7/weight25_output",
+ "note": "CF meta class weight 2.5 at grouped-CV tuned q=.5375",
+ "started": "2026-12-03T14:34:05Z",
+ "ended": "2026-12-03T14:34:07Z",
+ "answer": {
+  "attempt": 443,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.689718,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1690144578313252
+  },
+  "aggregate_improvement": 0.024663179038411413,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

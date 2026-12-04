@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 21 was assembled from previously generated fitted-model outputs (attempt 20) plus a newly trained low-count specialist component (`specialist_test.npy`), as shown by the trace constructing `preds=base+.4*np.where(mask,new-old,0)` before `nb-eval`; reusing earlier valid trained outputs is permitted. The final `run.py` and trace show the components are trained from the provided train/val data and supplied RODEO cores (CatBoost/neighborhood models, likelihood stack, GP subprocess), with later end-to-end verification reproducing attempt 21 rather than evidence of target extraction or hard-coded answers.",
+ "model": "gpt-5.5"
+}

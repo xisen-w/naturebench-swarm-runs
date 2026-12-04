@@ -1,0 +1,28 @@
+{
+ "attempt": 29,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/cal",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 1,
+ "note": "framework-centered MLP with shrunk fold residual calibration",
+ "started": "2026-12-03T17:24:48Z",
+ "ended": "2026-12-03T17:24:52Z",
+ "answer": {
+  "attempt": 29,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.035719243130732,
+    "b_F1": 0.9256202924235711,
+    "E_RMSE": 1.2965748757434732,
+    "Spearman_mean": 0.9331807969478362
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03113260698715426
+  },
+  "aggregate_improvement": 0.03113260698715426,
+  "best_aggregate_improvement": 0.03526803069406599,
+  "best_attempt": 28
+ }
+}

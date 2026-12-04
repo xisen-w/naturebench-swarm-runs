@@ -1,0 +1,41 @@
+{
+ "attempt": 164,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/ens800b_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 7,
+ "note": "Joint CatBoost 2-seed ensemble, depth 5 800 iterations, cutoff .36",
+ "started": "2026-12-03T09:21:22Z",
+ "ended": "2026-12-03T09:21:24Z",
+ "answer": {
+  "attempt": 164,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682881,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17725180722891568
+  },
+  "aggregate_improvement": 0.022603841689013797,
+  "best_aggregate_improvement": 0.023714082652869242,
+  "best_attempt": 161
+ }
+}

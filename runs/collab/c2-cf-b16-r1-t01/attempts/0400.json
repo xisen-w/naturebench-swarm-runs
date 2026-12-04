@@ -1,0 +1,39 @@
+{
+ "attempt": 400,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "6a48f0229b7b",
+ "folder": "/workspace/work/codex16/out_fact_foldavg_q292",
+ "note": "factual 5-fold mean head q=.292; CF root unchanged",
+ "started": "2026-12-03T14:28:56Z",
+ "ended": "2026-12-03T14:28:57Z",
+ "answer": {
+  "attempt": 400,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691812,
+    "Factual F1-Score": 0.645519
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16649156626506023
+  },
+  "aggregate_improvement": 0.025293901929977658,
+  "best_aggregate_improvement": 0.025293901929977658,
+  "best_attempt": 370
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 131,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/repro88_output",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 19,
+ "note": "Reproducible safe MLP/two-head/RBF/CatBoost blended model",
+ "started": "2026-12-03T17:42:05Z",
+ "ended": "2026-12-03T17:42:09Z",
+ "answer": {
+  "attempt": 131,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.016723146141796,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.251261802554227,
+    "Spearman_mean": 0.9340373888390395
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04890257610683247
+  },
+  "aggregate_improvement": 0.04890257610683247,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

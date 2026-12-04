@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "The SCORE_ATTEMPT was produced by fitted molecular models: immediately before attempt 183 the agents launched a QM9 `cv_auxiliary.py --refit` neural refit using train/valid data, learned vibration/bending features, and a 30% blend, and later verified the exact seed-71 cold refit matched the scored component and registered it in `reproduce_upgrades.py`. The broader pipeline in `run.py`/`reproduce_upgrades.py` calls many training scripts on the provided `DATA_DIR`, and the trace shows byte-match/cold-replay checks rather than target extraction or hard-coded benchmark answers.",
+ "model": "gpt-5.5"
+}

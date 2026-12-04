@@ -1,0 +1,39 @@
+{
+ "attempt": 214,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "32e62666ee79",
+ "folder": "/workspace/work/codex-11/cfonlyth0315",
+ "note": "codex11 CF-only ET 2.5pct threshold 0315",
+ "started": "2026-12-03T17:41:27Z",
+ "ended": "2026-12-03T17:41:29Z",
+ "answer": {
+  "attempt": 214,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681377,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1790638554216867
+  },
+  "aggregate_improvement": 0.02215082964082104,
+  "best_aggregate_improvement": 0.025241492291423438,
+  "best_attempt": 183
+ }
+}

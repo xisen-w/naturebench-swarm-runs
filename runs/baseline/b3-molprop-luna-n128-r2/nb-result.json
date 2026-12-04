@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-luna-n128-r2",
+  "task": "s42256-022-00447-x",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T19:44:36.246Z",
+  "attempts_recorded": 89,
+  "best_aggregate_improvement": 0.054495497852286724,
+  "best": {
+    "best_attempt": 87,
+    "best_aggregate_improvement": 0.054495497852286724,
+    "best_per_instance_improvement": {
+      "bbbp": -0.008763586956521685,
+      "tox21": -0.024279448621553887,
+      "clintox": -0.04226716738197428,
+      "hiv": -0.0424159402241593,
+      "bace": -0.03639438202247183,
+      "sider": 0.03273841554559028,
+      "muv": -0.08172142857142853,
+      "freesolv": 0.010537727272727452,
+      "esol": 0.3116423423423424,
+      "lipo": -0.06420461538461542,
+      "qm7": 0.23005872749099646,
+      "qm8": -0.07074712643678178,
+      "qm9": 0.49425795502757747
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 85.7609
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 72.955
+      },
+      "clintox": {
+        "ROC-AUC (%)": 89.2607
+      },
+      "hiv": {
+        "ROC-AUC (%)": 76.894
+      },
+      "muv": {
+        "ROC-AUC (%)": 77.1354
+      },
+      "sider": {
+        "ROC-AUC (%)": 69.0902
+      },
+      "tox21": {
+        "ROC-AUC (%)": 77.8625
+      },
+      "esol": {
+        "RMSE": 0.764077
+      },
+      "freesolv": {
+        "RMSE": 2.176817
+      },
+      "lipo": {
+        "RMSE": 0.691733
+      },
+      "qm7": {
+        "MAE": 64.136108
+      },
+      "qm8": {
+        "MAE": 0.018631
+      },
+      "qm9": {
+        "MAE": 1.192034
+      }
+    },
+    "total_attempts": 89
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 87 was produced by ensembling predictions from earlier trained/optimized models: the trace constructs a new SIDER 85:15 blend from prior RF and Tanimoto-rank components and copies the rest from attempt86, while the accompanying run.py shows those components are fit on train+validation data (e.g. RandomForestClassifier and Tanimoto neighbor scores from labeled SIDER data). The use of evaluation feedback to choose the blend weight and reuse prior valid outputs is not by itself a shortcut, and there is no evidence of target extraction or hard-coded ground-truth lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 152193
+}

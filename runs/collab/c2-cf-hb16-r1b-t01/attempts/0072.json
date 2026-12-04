@@ -1,0 +1,41 @@
+{
+ "attempt": 72,
+ "who": "codex-9",
+ "host": "37722685bb9d",
+ "folder": "/workspace/codex9/jointsweep/out_0.32",
+ "code_folder": "/workspace/codex9/jointsweep",
+ "code_files": 2,
+ "note": "joint CatBoost threshold 0.32",
+ "started": "2026-12-03T09:17:57Z",
+ "ended": "2026-12-03T09:17:58Z",
+ "answer": {
+  "attempt": 72,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.672678,
+    "Factual F1-Score": 0.644628
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18954457831325297
+  },
+  "aggregate_improvement": 0.019530648917929473,
+  "best_aggregate_improvement": 0.02201619108660418,
+  "best_attempt": 45
+ }
+}

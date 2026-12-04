@@ -1,0 +1,28 @@
+{
+ "attempt": 248,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex3/affine_out",
+ "code_folder": "/workspace/work/codex1/repro244",
+ "code_files": 1,
+ "note": "Rearchive the exact clean affine #244 predictions with matching self-contained run.py",
+ "started": "2026-12-03T18:19:15Z",
+ "ended": "2026-12-03T18:19:19Z",
+ "answer": {
+  "attempt": 248,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0134992083276952,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.949708830383256
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.051918420647619
+  },
+  "aggregate_improvement": 0.051918420647619,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

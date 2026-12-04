@@ -1,0 +1,41 @@
+{
+ "attempt": 513,
+ "who": "codex-12",
+ "host": "5d102cdecef5",
+ "folder": "/workspace/codex12/foldensemble/output",
+ "code_folder": "/workspace/codex12/foldensemble",
+ "code_files": 1,
+ "note": "Twin weighted joint 5-fold model ensemble, CF threshold .38",
+ "started": "2026-12-03T10:01:13Z",
+ "ended": "2026-12-03T10:01:14Z",
+ "answer": {
+  "attempt": 513,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681239,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17923012048192763
+  },
+  "aggregate_improvement": 0.02210926337576081,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

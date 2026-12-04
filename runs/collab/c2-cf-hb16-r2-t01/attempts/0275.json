@@ -1,0 +1,41 @@
+{
+ "attempt": 275,
+ "who": "codex-8",
+ "host": "b96630569fdd",
+ "folder": "/workspace/codex8/output_hgb",
+ "code_folder": "/workspace/codex8",
+ "code_files": 28,
+ "note": "10% HistGradientBoosting blend added to current twin ET/CatBoost ensemble, Uy quartile thresholds",
+ "started": "2026-12-03T14:19:44Z",
+ "ended": "2026-12-03T14:19:46Z",
+ "answer": {
+  "attempt": 275,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687225,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1720180722891566
+  },
+  "aggregate_improvement": 0.023912275423953563,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

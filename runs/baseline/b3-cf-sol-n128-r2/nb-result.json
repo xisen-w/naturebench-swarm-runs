@@ -1,0 +1,46 @@
+{
+  "label": "b3-cf-sol-n128-r2",
+  "task": "s42256-023-00611-x",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T18:24:02.487Z",
+  "attempts_recorded": 28,
+  "best_aggregate_improvement": 0.024982456146845133,
+  "best": {
+    "best_attempt": 27,
+    "best_aggregate_improvement": 0.024982456146845133,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.16773734939759033
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.690778,
+        "Factual F1-Score": 0.644262
+      }
+    },
+    "total_attempts": 28
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT (attempt 27) was produced by a trained pipeline: trace messages identify it as a blend/calibrated twin model using cross-fitted training risks and maternal weight gain, and the root was later set to the frozen attempt_0027 package; semisynthetic outputs used trained/learned predictors from train.csv. Although many evaluations and archive comparisons were used to select among variants, the submitted predictions came from fitted models/calibrators trained on the provided data rather than hard-coded target lookup or direct ground-truth extraction.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 55458
+}

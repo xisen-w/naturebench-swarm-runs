@@ -1,0 +1,83 @@
+{
+ "attempt": 57,
+ "who": "codex-11",
+ "host": "0c25fb5f0f4e",
+ "folder": "/workspace/work/codex11/refit",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 3,
+ "note": "train+validation refit of validation-selected CatBoost/fingerprint regression ensembles",
+ "started": "2026-12-02T12:42:34Z",
+ "ended": "2026-12-02T12:42:36Z",
+ "answer": {
+  "attempt": 57,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/bace/output.csv"
+   },
+   "bbbp": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/bbbp/output.csv"
+   },
+   "clintox": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/clintox/output.csv"
+   },
+   "hiv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/hiv/output.csv"
+   },
+   "muv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/muv/output.csv"
+   },
+   "sider": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/sider/output.csv"
+   },
+   "tox21": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/tox21/output.csv"
+   },
+   "esol": {
+    "RMSE": 0.740352
+   },
+   "freesolv": {
+    "RMSE": 1.947689
+   },
+   "lipo": {
+    "RMSE": 0.715674
+   },
+   "qm7": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/qm7/output.csv"
+   },
+   "qm8": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/qm8/output.csv"
+   },
+   "qm9": {
+    "MAE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-h16-r1-t01/workspace/output/qm9/output.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -1.0,
+   "tox21": -1.0,
+   "clintox": -1.0,
+   "hiv": -1.0,
+   "bace": -1.0,
+   "sider": -1.0,
+   "muv": -1.0,
+   "freesolv": 0.11468681818181825,
+   "esol": 0.33301621621621624,
+   "lipo": -0.1010369230769231,
+   "qm7": -1.0,
+   "qm8": -1.0,
+   "qm9": -1.0
+  },
+  "aggregate_improvement": -0.7425641452829914,
+  "best_aggregate_improvement": -0.7425641452829914,
+  "best_attempt": 57
+ }
+}

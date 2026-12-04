@@ -1,0 +1,36 @@
+{
+  "label": "b3-lasso-sol-n01-r1",
+  "task": "s41467-025-63412-3",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T15:48:32.677Z",
+  "attempts_recorded": 10,
+  "best_aggregate_improvement": 0.10216027763817387,
+  "best": {
+    "best_attempt": 10,
+    "best_aggregate_improvement": 0.10216027763817387,
+    "best_per_instance_improvement": {
+      "cyclase_peptide_pair": 0.12284103720405856,
+      "ubonodin_rnap_inhibition": 0.08147951807228919
+    },
+    "best_raw_scores": {
+      "cyclase_peptide_pair": {
+        "Accuracy": 0.99596
+      },
+      "ubonodin_rnap_inhibition": {
+        "Pearson Correlation": 0.897628,
+        "Spearman Correlation": 0.873765,
+        "MAE": 1.011704
+      }
+    },
+    "total_attempts": 10
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 10 was produced by running trained/fitted models on the provided train+val data: the trace shows CatBoost classifiers/regressors, Gaussian-process covariance parameters, spline/Ridge calibration, and natural-core priors fit from the supplied CSV/XLSX files before writing predictions. There is no evidence of target extraction, hard-coded test answers, random guessing, or external answer sources; the repeated evaluations were used to select among fitted methods rather than to directly construct the submitted outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 801
+}

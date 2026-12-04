@@ -1,0 +1,28 @@
+{
+ "attempt": 316,
+ "who": "codex-16",
+ "host": "011d76b79c08",
+ "folder": "/workspace/work/codex16/postaffine_probe/output",
+ "code_folder": "/workspace/work/codex16/postaffine_probe",
+ "code_files": 1,
+ "note": "OOF-derived final affine recalibration of #307 BE only; exploratory cached prediction probe",
+ "started": "2026-12-03T20:35:52Z",
+ "ended": "2026-12-03T20:35:55Z",
+ "answer": {
+  "attempt": 316,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073482233112967,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9557751088728614
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05767238230935758
+  },
+  "aggregate_improvement": 0.05767238230935758,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

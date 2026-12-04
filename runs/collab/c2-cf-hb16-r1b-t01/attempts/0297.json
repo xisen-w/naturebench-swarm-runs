@@ -1,0 +1,41 @@
+{
+ "attempt": 297,
+ "who": "codex-14",
+ "host": "73a869db86c2",
+ "folder": "/workspace/work/codex14/depth/out6",
+ "code_folder": "/workspace/work/codex14/depth",
+ "code_files": 1,
+ "note": "codex14 weighted joint twin depth6 800 iters threshold .402",
+ "started": "2026-12-03T09:27:13Z",
+ "ended": "2026-12-03T09:27:15Z",
+ "answer": {
+  "attempt": 297,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682746,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1774144578313253
+  },
+  "aggregate_improvement": 0.022563179038411388,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

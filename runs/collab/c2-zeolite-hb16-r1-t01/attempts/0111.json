@@ -1,0 +1,28 @@
+{
+ "attempt": 111,
+ "who": "codex-16",
+ "host": "011d76b79c08",
+ "folder": "/workspace/work/codex16/blend38_cb05/output",
+ "code_folder": "/workspace/work/codex16/blend38_cb05",
+ "code_files": 0,
+ "note": "5 percent static CatBoost added to #38 75/25 raw-standard MLP",
+ "started": "2026-12-03T17:37:33Z",
+ "ended": "2026-12-03T17:37:36Z",
+ "answer": {
+  "attempt": 111,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.026077377142577,
+    "b_F1": 0.9279655722912473,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9346717067836294
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.040152126152874536
+  },
+  "aggregate_improvement": 0.040152126152874536,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

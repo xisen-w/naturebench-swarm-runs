@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""nb-val <folder> ["what this is"]: scores predictions on the labelled validation split, per unit, at once.
+
+<folder>/<unit>/output.csv holds predictions for the molecules of /task/problem/data/<unit>/valid.csv (same columns as
+the test output: smiles, then the target columns). Units without a file are skipped. No lock, no evaluation token, no
+test data: run it as often as you like. Every call is added to /workspace/.nb/val.jsonl, which the unit board reads.
+Metrics are the task's own (ROC-AUC % averaged over targets; RMSE / MAE averaged over targets); improvement is
+direction x (score - SOTA) / |SOTA|, as the Evaluation Service computes it on the test set.
+"""
+import json, math, os, socket, sys, time
+import numpy as np
+import pandas as pd
+from sklearn.metrics import roc_auc_score, mean_squared_error, mean_absolute_error
+
+if len(sys.argv) < 2 or not os.path.isdir(sys.argv[1]):
+    sys.exit('usage: nb-val <folder with <unit>/output.csv for the validation molecules> ["what this is"]')
+folder = os.path.abspath(sys.argv[1]); note = sys.argv[2] if len(sys.argv) > 2 else ''
+spec = json.load(open('/opt/nbh/units.json'))['units']
+who = os.environ.get('NB_SEAT') or socket.gethostname()
+rows, out = {}, {}
+for unit, u in spec.items():
+    path = os.path.join(folder, u['output'])
+    if not os.path.exists(path):
+        continue
+    try:
+        gt = pd.read_csv(u['validation'])
+        pred = pd.read_csv(path)
+        if 'smiles' not in pred.columns:
+            raise ValueError("no 'smiles' column")
+        merged = gt[['smiles'] + u['targets']].merge(pred[['smiles'] + u['targets']], on='smiles', suffixes=('_gt', '_pred'))
+        if len(merged) < len(gt):
+            raise ValueError(f'{len(gt) - len(merged)} validation molecules have no prediction')
+        scores = []
+        for t in u['targets']:
+            y, p = merged[f'{t}_gt'].values.astype(float), merged[f'{t}_pred'].values.astype(float)
+            keep = ~np.isnan(y)
+            if keep.sum() == 0:
+                continue
+            if np.isnan(p[keep]).any():
+                raise ValueError(f'NaN predictions in {t}')
+            if u['kind'] == 'classification':
+                if len(np.unique(y[keep])) < 2:
+                    continue
+                scores.append(roc_auc_score(y[keep], p[keep]))
+            elif u['metric'] == 'RMSE':
+                scores.append(math.sqrt(mean_squared_error(y[keep], p[keep])))
+            else:
+                scores.append(mean_absolute_error(y[keep], p[keep]))
+        value = float(np.mean(scores)) * (100.0 if u['kind'] == 'classification' else 1.0)
+        imp = (1 if u['higher_is_better'] else -1) * (value - u['sota']) / abs(u['sota'])
+        out[unit] = {u['metric']: round(value, 6), 'improvement': round(imp, 4)}
+    except Exception as error:
+        out[unit] = {'error': str(error)[:200]}
+if not out:
+    sys.exit(f'nb-val: no <unit>/output.csv under {folder} (units: {", ".join(spec)})')
+record = {'time': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'who': who, 'folder': folder, 'note': note, 'units': out}
+try:
+    with open('/workspace/.nb/val.jsonl', 'a') as f:
+        f.write(json.dumps(record) + '\n')
+except OSError:
+    pass
+print(json.dumps({'validation': out}, indent=1))

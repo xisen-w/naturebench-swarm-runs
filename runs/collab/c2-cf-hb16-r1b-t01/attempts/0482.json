@@ -1,0 +1,41 @@
+{
+ "attempt": 482,
+ "who": "codex-7",
+ "host": "8abb20b8224b",
+ "folder": "/workspace/work/codex7/f1_early_test",
+ "code_folder": "/workspace/work/codex7/f1_early_test",
+ "code_files": 1,
+ "note": "Weighted joint CatBoost with multiclass TotalF1 early stopping at 19 trees, CF cutoff .41",
+ "started": "2026-12-03T09:52:11Z",
+ "ended": "2026-12-03T09:52:12Z",
+ "answer": {
+  "attempt": 482,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.667788,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19543614457831315
+  },
+  "aggregate_improvement": 0.018057757351664427,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

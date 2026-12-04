@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-sol-n04-r1",
+  "task": "s42256-022-00447-x",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T19:40:03.937Z",
+  "attempts_recorded": 87,
+  "best_aggregate_improvement": 0.15728517051110308,
+  "best": {
+    "best_attempt": 84,
+    "best_aggregate_improvement": 0.15728517051110308,
+    "best_per_instance_improvement": {
+      "bbbp": 0.018596467391304404,
+      "tox21": -0.00949122807017549,
+      "clintox": 0.014226394849785301,
+      "hiv": 0.003732254047322558,
+      "bace": -0.01471685393258422,
+      "sider": 0.046282511210762316,
+      "muv": -0.012851190476190428,
+      "freesolv": 0.22318818181818192,
+      "esol": 0.33288468468468474,
+      "lipo": 0.02814923076923078,
+      "qm7": 0.3622759663865546,
+      "qm8": 0.1422988505747126,
+      "qm9": 0.9101319473907509
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.6902
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 74.9687
+      },
+      "clintox": {
+        "ROC-AUC (%)": 94.5259
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.5997
+      },
+      "muv": {
+        "ROC-AUC (%)": 82.9205
+      },
+      "sider": {
+        "ROC-AUC (%)": 69.9963
+      },
+      "tox21": {
+        "ROC-AUC (%)": 79.0426
+      },
+      "esol": {
+        "RMSE": 0.740498
+      },
+      "freesolv": {
+        "RMSE": 1.708986
+      },
+      "lipo": {
+        "RMSE": 0.631703
+      },
+      "qm7": {
+        "MAE": 53.122412
+      },
+      "qm8": {
+        "MAE": 0.014924
+      },
+      "qm9": {
+        "MAE": 0.211819
+      }
+    },
+    "total_attempts": 87
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 84 was produced by composing previously trained model outputs with a newly trained QM9 graph/conformer ensemble: the trace records it as “QM9 graph-only and compressed conformer ensemble with validation-selected 54% geometry weight,” and final run.py reproduces this by calling qm9_ensemble.py with --geometry-weight 0.54 while other instances call supervised classifiers/regressors/kernels. Subsequent fresh replay attempt 87 regenerated the selected models and reproduced all 13 metrics/outputs, with no evidence of target extraction, hard-coded answers, or random/trivial predictions.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 8332
+}

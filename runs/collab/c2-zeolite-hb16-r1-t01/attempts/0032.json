@@ -1,0 +1,28 @@
+{
+ "attempt": 32,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/raw_five",
+ "code_folder": "/workspace",
+ "code_files": 292,
+ "note": "Five-seed raw-centered masked profile MLP ensemble",
+ "started": "2026-12-03T17:25:11Z",
+ "ended": "2026-12-03T17:25:14Z",
+ "answer": {
+  "attempt": 32,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0297918503425914,
+    "b_F1": 0.9258956639754047,
+    "E_RMSE": 1.293199187415509,
+    "Spearman_mean": 0.9388648193913505
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03667740847278634
+  },
+  "aggregate_improvement": 0.03667740847278634,
+  "best_aggregate_improvement": 0.03667740847278634,
+  "best_attempt": 32
+ }
+}

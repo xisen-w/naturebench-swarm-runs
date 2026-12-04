@@ -1,0 +1,29 @@
+{
+ "attempt": 2,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/output",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 5,
+ "note": "Morgan Tanimoto nearest-neighbor framework-wise transfer",
+ "started": "2026-12-03T17:15:38Z",
+ "ended": "2026-12-03T17:15:41Z",
+ "answer": {
+  "attempt": 2,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": null,
+    "b_F1": null,
+    "E_RMSE": null,
+    "Spearman_mean": null,
+    "error": "Validation: load_class_pred must be in [0, 47], found range [-9223372036854775808, 43]"
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -1.0
+  },
+  "aggregate_improvement": -1.0,
+  "best_aggregate_improvement": -1.0,
+  "best_attempt": 1
+ }
+}

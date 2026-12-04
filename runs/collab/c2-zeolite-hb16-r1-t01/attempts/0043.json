@@ -1,0 +1,28 @@
+{
+ "attempt": 43,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/mlprbf_out",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 13,
+ "note": "15 percent direct RBF profile KRR blended with four-seed MLP",
+ "started": "2026-12-03T17:26:18Z",
+ "ended": "2026-12-03T17:26:20Z",
+ "answer": {
+  "attempt": 43,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0312984751880434,
+    "b_F1": 0.9216318210616202,
+    "E_RMSE": 1.2946396698900806,
+    "Spearman_mean": 0.9341237986713247
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03526803069406599
+  },
+  "aggregate_improvement": 0.03526803069406599,
+  "best_aggregate_improvement": 0.037970154858492415,
+  "best_attempt": 42
+ }
+}

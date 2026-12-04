@@ -1,0 +1,39 @@
+{
+ "attempt": 158,
+ "who": "/home/agents/codex-14/.codex",
+ "host": "78d5ef97da73",
+ "folder": "/workspace/work/codex14/lr07",
+ "note": "CatBoost d4 lr.07 350iters + XGB 28%, thresholds .33/.30",
+ "started": "2026-12-03T17:31:04Z",
+ "ended": "2026-12-03T17:31:05Z",
+ "answer": {
+  "attempt": 158,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678201,
+    "Factual F1-Score": 0.647059
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18289036144578302
+  },
+  "aggregate_improvement": 0.02119420313479696,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

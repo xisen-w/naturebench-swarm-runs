@@ -1,0 +1,71 @@
+{
+ "attempt": 11,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fdabf37bf92d",
+ "folder": "/workspace/work/qm8merge300",
+ "note": "XGBoost 300-tree QM8 with improved HIV and ESOL models",
+ "started": "2026-12-02T17:48:37Z",
+ "ended": "2026-12-02T17:48:40Z",
+ "answer": {
+  "attempt": 11,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "hiv": {
+    "ROC-AUC (%)": 72.5268
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4614
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.6692
+   },
+   "esol": {
+    "RMSE": 0.937318
+   },
+   "freesolv": {
+    "RMSE": 2.788591
+   },
+   "lipo": {
+    "RMSE": 0.782904
+   },
+   "qm7": {
+    "MAE": 67.972399
+   },
+   "qm8": {
+    "MAE": 0.020546
+   },
+   "qm9": {
+    "MAE": 2.432783
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.07682706766917285,
+   "clintox": -0.07729184549356233,
+   "hiv": -0.09680199252801996,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08974523809523813,
+   "freesolv": -0.26754136363636344,
+   "esol": 0.15556936936936946,
+   "lipo": -0.20446769230769232,
+   "qm7": 0.18400481392557025,
+   "qm8": -0.1808045977011494,
+   "qm9": -0.03215231226134914
+  },
+  "aggregate_improvement": -0.05859647711590487,
+  "best_aggregate_improvement": -0.05859647711590487,
+  "best_attempt": 11
+ }
+}

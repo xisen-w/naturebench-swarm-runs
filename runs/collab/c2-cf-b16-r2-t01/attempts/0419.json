@@ -1,0 +1,39 @@
+{
+ "attempt": 419,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "8fc83aca264f",
+ "folder": "/workspace/work/codex4/multireg_candidate/output",
+ "note": "40% joint MultiRMSE CF blend, factual unchanged",
+ "started": "2026-12-03T18:28:39Z",
+ "ended": "2026-12-03T18:28:40Z",
+ "answer": {
+  "attempt": 419,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.6817,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17867469879518072
+  },
+  "aggregate_improvement": 0.022248118797447536,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

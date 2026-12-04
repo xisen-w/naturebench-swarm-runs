@@ -1,0 +1,28 @@
+{
+ "attempt": 16,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/output75",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 8,
+ "note": "Numeric Ridge direct BE 25% + conditional factor model 75%",
+ "started": "2026-12-03T17:21:27Z",
+ "ended": "2026-12-03T17:21:31Z",
+ "answer": {
+  "attempt": 16,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.2613669206162479,
+    "b_F1": 0.9626952980377638,
+    "E_RMSE": 1.6881472224414173,
+    "Spearman_mean": 0.9226370272585783
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.1799503466943386
+  },
+  "aggregate_improvement": -0.1799503466943386,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

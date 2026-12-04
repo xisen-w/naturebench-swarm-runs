@@ -1,0 +1,28 @@
+{
+ "attempt": 22,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/mlpraw",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 13,
+ "note": "Four-seed MLP ensemble with framework-centered unscaled binding targets",
+ "started": "2026-12-03T17:23:12Z",
+ "ended": "2026-12-03T17:23:15Z",
+ "answer": {
+  "attempt": 22,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0313788721662742,
+    "b_F1": 0.9256202924235711,
+    "E_RMSE": 1.295127174583788,
+    "Spearman_mean": 0.9385344372574548
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03519282304370976
+  },
+  "aggregate_improvement": 0.03519282304370976,
+  "best_aggregate_improvement": 0.03519282304370976,
+  "best_attempt": 22
+ }
+}

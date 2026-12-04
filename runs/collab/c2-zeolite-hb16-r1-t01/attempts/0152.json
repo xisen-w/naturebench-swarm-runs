@@ -1,0 +1,28 @@
+{
+ "attempt": 152,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/best132_width_0.15",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 12,
+ "note": "15 percent raw profile MLP into safe CatBoost and p^0.65 dual-head blend",
+ "started": "2026-12-03T17:45:59Z",
+ "ended": "2026-12-03T17:46:03Z",
+ "answer": {
+  "attempt": 152,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.015570273911855,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2496670816546827,
+    "Spearman_mean": 0.9348406552956561
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.049981034694242185
+  },
+  "aggregate_improvement": 0.049981034694242185,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

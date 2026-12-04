@@ -1,0 +1,71 @@
+{
+ "attempt": 1,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "5476dbfdfc01",
+ "folder": "/workspace/work/base",
+ "note": "Morgan fingerprints, compact RDKit descriptors, ExtraTrees and sampled LightGBM baseline",
+ "started": "2026-12-02T16:26:53Z",
+ "ended": "2026-12-02T16:26:55Z",
+ "answer": {
+  "attempt": 1,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.6812
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.5001
+   },
+   "clintox": {
+    "ROC-AUC (%)": 79.9135
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.8362
+   },
+   "muv": {
+    "ROC-AUC (%)": 73.9269
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4497
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.7802
+   },
+   "esol": {
+    "RMSE": 0.893193
+   },
+   "freesolv": {
+    "RMSE": 3.01603
+   },
+   "lipo": {
+    "RMSE": 0.753249
+   },
+   "qm7": {
+    "MAE": 104.845904
+   },
+   "qm8": {
+    "MAE": 0.022091
+   },
+   "qm9": {
+    "MAE": 7.530463
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.02853124999999988,
+   "tox21": -0.050373433583959945,
+   "clintox": -0.14255901287553652,
+   "hiv": -0.018229140722291308,
+   "bace": -0.014817977528089842,
+   "sider": -0.021678624813153937,
+   "muv": -0.1199178571428571,
+   "freesolv": -0.37092272727272724,
+   "esol": 0.19532162162162167,
+   "lipo": -0.15884461538461525,
+   "qm7": -0.25865430972388964,
+   "qm8": -0.26959770114942533,
+   "qm9": -2.1949355112431053
+  },
+  "aggregate_improvement": -0.26567234921677146,
+  "best_aggregate_improvement": -0.26567234921677146,
+  "best_attempt": 1
+ }
+}

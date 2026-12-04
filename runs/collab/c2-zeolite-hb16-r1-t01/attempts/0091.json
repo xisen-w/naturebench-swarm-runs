@@ -1,0 +1,28 @@
+{
+ "attempt": 91,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/bestcat_0.10",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 14,
+ "note": "10% static CatBoost blend with current dual-head MLP/RBF",
+ "started": "2026-12-03T17:32:28Z",
+ "ended": "2026-12-03T17:32:30Z",
+ "answer": {
+  "attempt": 91,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.017250577751643,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.251212720230731,
+    "Spearman_mean": 0.9347925528631631
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04840918825851917
+  },
+  "aggregate_improvement": 0.04840918825851917,
+  "best_aggregate_improvement": 0.04942841709594161,
+  "best_attempt": 88
+ }
+}

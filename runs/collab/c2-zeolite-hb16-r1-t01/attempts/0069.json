@@ -1,0 +1,28 @@
+{
+ "attempt": 69,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend64_0.025",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2.5% alternate numeric RBF KRR into MLP plus 10% tuned RBF best",
+ "started": "2026-12-03T17:29:38Z",
+ "ended": "2026-12-03T17:29:42Z",
+ "answer": {
+  "attempt": 69,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0272614001040459,
+    "b_F1": 0.9262828501010772,
+    "E_RMSE": 1.290234563711657,
+    "Spearman_mean": 0.9340550041556945
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03904452749855386
+  },
+  "aggregate_improvement": 0.03904452749855386,
+  "best_aggregate_improvement": 0.04091069092512666,
+  "best_attempt": 67
+ }
+}

@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-sol-n64-r1",
+  "task": "s42256-022-00447-x",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T07:41:53.027Z",
+  "attempts_recorded": 183,
+  "best_aggregate_improvement": 0.14874743421545605,
+  "best": {
+    "best_attempt": 183,
+    "best_aggregate_improvement": 0.14874743421545605,
+    "best_per_instance_improvement": {
+      "bbbp": 0.02605842391304352,
+      "tox21": -0.004018796992481231,
+      "clintox": 0.01235729613733896,
+      "hiv": 0.0029775840597759356,
+      "bace": -0.02214606741573038,
+      "sider": 0.02246487294469352,
+      "muv": -0.06532976190476195,
+      "freesolv": 0.18383000000000008,
+      "esol": 0.361191891891892,
+      "lipo": 0.028150769230769285,
+      "qm7": 0.36107884753901553,
+      "qm8": 0.16580459770114936,
+      "qm9": 0.8612969876962241
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.029
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 75.5179
+      },
+      "clintox": {
+        "ROC-AUC (%)": 94.3517
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.5391
+      },
+      "muv": {
+        "ROC-AUC (%)": 78.5123
+      },
+      "sider": {
+        "ROC-AUC (%)": 68.4029
+      },
+      "tox21": {
+        "ROC-AUC (%)": 79.4793
+      },
+      "esol": {
+        "RMSE": 0.709077
+      },
+      "freesolv": {
+        "RMSE": 1.795574
+      },
+      "lipo": {
+        "RMSE": 0.631702
+      },
+      "qm7": {
+        "MAE": 53.222132
+      },
+      "qm8": {
+        "MAE": 0.014515
+      },
+      "qm9": {
+        "MAE": 0.326923
+      }
+    },
+    "total_attempts": 183
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The SCORE_ATTEMPT was produced by fitted molecular models: immediately before attempt 183 the agents launched a QM9 `cv_auxiliary.py --refit` neural refit using train/valid data, learned vibration/bending features, and a 30% blend, and later verified the exact seed-71 cold refit matched the scored component and registered it in `reproduce_upgrades.py`. The broader pipeline in `run.py`/`reproduce_upgrades.py` calls many training scripts on the provided `DATA_DIR`, and the trace shows byte-match/cold-replay checks rather than target extraction or hard-coded benchmark answers.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 184220
+}

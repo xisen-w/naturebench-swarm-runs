@@ -1,0 +1,28 @@
+{
+ "attempt": 72,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend67_0.020",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2% numeric RBF KRR into best dual-head/raw-MLP blend",
+ "started": "2026-12-03T17:29:58Z",
+ "ended": "2026-12-03T17:30:02Z",
+ "answer": {
+  "attempt": 72,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0251206665294568,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9340956652402225
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04104708463100391
+  },
+  "aggregate_improvement": 0.04104708463100391,
+  "best_aggregate_improvement": 0.04250980055469083,
+  "best_attempt": 71
+ }
+}

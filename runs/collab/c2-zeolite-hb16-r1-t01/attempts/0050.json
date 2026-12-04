@@ -1,0 +1,28 @@
+{
+ "attempt": 50,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/blend85",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 17,
+ "note": "Blend 10 percent five-seed raw MLP 85 epoch predictions into best 75/25 profile ensemble",
+ "started": "2026-12-03T17:26:50Z",
+ "ended": "2026-12-03T17:26:53Z",
+ "answer": {
+  "attempt": 50,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0281074649900064,
+    "b_F1": 0.9279655722912473,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9364065453099205
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.038253072974736735
+  },
+  "aggregate_improvement": 0.038253072974736735,
+  "best_aggregate_improvement": 0.038253072974736735,
+  "best_attempt": 50
+ }
+}

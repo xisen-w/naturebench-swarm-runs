@@ -1,0 +1,41 @@
+{
+ "attempt": 121,
+ "who": "codex-10",
+ "host": "5321cd4f1ce1",
+ "folder": "/workspace/work/codex10/depth5_rs2/output",
+ "code_folder": "/workspace/work/codex10/depth5_rs2",
+ "code_files": 1,
+ "note": "codex10 full pipeline, depth 5 with random_strength 2 and assignment inputs",
+ "started": "2026-12-03T13:33:35Z",
+ "ended": "2026-12-03T13:33:37Z",
+ "answer": {
+  "attempt": 121,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.671366,
+    "Factual F1-Score": 0.63747
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19112530120481921
+  },
+  "aggregate_improvement": 0.019135468195037912,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

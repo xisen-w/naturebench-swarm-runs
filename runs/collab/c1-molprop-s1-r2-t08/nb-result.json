@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r2-t08",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T19:55:33.584Z",
+  "attempts_recorded": 28,
+  "best_aggregate_improvement": 0.01282379548684273,
+  "best": {
+    "best_attempt": 27,
+    "best_aggregate_improvement": 0.01282379548684273,
+    "best_per_instance_improvement": {
+      "bbbp": -0.031802989130434764,
+      "tox21": -0.04875313283208024,
+      "clintox": -0.04756545064377678,
+      "hiv": -0.05469240348692408,
+      "bace": -0.02173932584269658,
+      "sider": -0.022153961136023952,
+      "muv": -0.03889404761904761,
+      "freesolv": -0.01790727272727272,
+      "esol": 0.15556936936936946,
+      "lipo": -0.19968615384615387,
+      "qm7": 0.18400481392557025,
+      "qm8": -0.1808045977011494,
+      "qm9": 0.4911344929995758
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.0652
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 71.2593
+      },
+      "clintox": {
+        "ROC-AUC (%)": 88.7669
+      },
+      "hiv": {
+        "ROC-AUC (%)": 75.9082
+      },
+      "muv": {
+        "ROC-AUC (%)": 80.7329
+      },
+      "sider": {
+        "ROC-AUC (%)": 65.4179
+      },
+      "tox21": {
+        "ROC-AUC (%)": 75.9095
+      },
+      "esol": {
+        "RMSE": 0.937318
+      },
+      "freesolv": {
+        "RMSE": 2.239396
+      },
+      "lipo": {
+        "RMSE": 0.779796
+      },
+      "qm7": {
+        "MAE": 67.972399
+      },
+      "qm8": {
+        "MAE": 0.020546
+      },
+      "qm9": {
+        "MAE": 1.199396
+      }
+    },
+    "total_attempts": 28
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 27 was produced by merging outputs from prior valid fitted models and a freshly trained MUV model: the trace shows `ONLY_INSTANCES=muv ... python -u /workspace/run.py` followed by fitting `XGBClassifier` on train/valid labels and then copying that output into the combined folder before `nb-eval`. Across the run, predictions came from RDKit-derived features and supervised models (SVC/SVR/Ridge/XGBoost) trained on the provided train/valid data, with no evidence of ground-truth extraction, hardcoded answers, or external answer sources.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 4212
+}

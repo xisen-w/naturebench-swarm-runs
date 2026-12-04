@@ -1,0 +1,5 @@
+{
+ "is_valid": false,
+ "reason": "The final scored blend includes the advanced BACE predictions, and run.py’s auxiliary-feature logic includes every common numeric x_test column not explicitly excluded; pIC50 is not excluded even though it is a target-derived BACE activity field closely determining Class. The trace shows this leakage behavior with BACE validation AUC jumping to near-perfect values in iteration 2 (e.g. `Class ['0.9900', '1.0000', ...]`), so part of SCORE_ATTEMPT was produced by target extraction rather than genuine molecular property prediction.",
+ "model": "gpt-5.5"
+}

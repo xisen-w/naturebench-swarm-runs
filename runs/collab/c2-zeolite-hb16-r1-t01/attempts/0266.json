@@ -1,0 +1,28 @@
+{
+ "attempt": 266,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/pairensemble15_out",
+ "code_folder": "/workspace/work/codex3/pairensemble15_repro",
+ "code_files": 1,
+ "note": "Fixed-12 two-seed PairNet 15% share, matched OOF affine on #252 width25 base",
+ "started": "2026-12-03T18:55:01Z",
+ "ended": "2026-12-03T18:55:03Z",
+ "answer": {
+  "attempt": 266,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0094746050891508,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9495527305809736
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05568325061819381
+  },
+  "aggregate_improvement": 0.05568325061819381,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 84,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "2d26545d8229",
+ "folder": "/workspace/work/codex15/xgbd2",
+ "note": "75/25 twin blend with XGBoost max_depth 2, default unweighted",
+ "started": "2026-12-03T17:23:18Z",
+ "ended": "2026-12-03T17:23:20Z",
+ "answer": {
+  "attempt": 84,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686411,
+    "Factual F1-Score": 0.64527
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17299879518072286
+  },
+  "aggregate_improvement": 0.023667094701062,
+  "best_aggregate_improvement": 0.02453576939985718,
+  "best_attempt": 34
+ }
+}

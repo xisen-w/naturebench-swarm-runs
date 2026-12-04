@@ -1,0 +1,41 @@
+{
+ "attempt": 189,
+ "who": "codex-3",
+ "host": "7c438df30d12",
+ "folder": "/workspace/work/codex3/out_rs36",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 27,
+ "note": "Current assignment/RSM/Bernoulli model with random_strength=3.6",
+ "started": "2026-12-03T13:44:45Z",
+ "ended": "2026-12-03T13:44:47Z",
+ "answer": {
+  "attempt": 189,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684444,
+    "Factual F1-Score": 0.641172
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17536867469879508
+  },
+  "aggregate_improvement": 0.023074624821543946,
+  "best_aggregate_improvement": 0.02444299831551984,
+  "best_attempt": 142
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 60,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend56_0.025",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2.5% RBF KRR BE blend into dual-head neural model",
+ "started": "2026-12-03T17:28:42Z",
+ "ended": "2026-12-03T17:28:46Z",
+ "answer": {
+  "attempt": 60,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.027595771030209,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2602519989107648,
+    "Spearman_mean": 0.9313857766158343
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03873173898015987
+  },
+  "aggregate_improvement": 0.03873173898015987,
+  "best_aggregate_improvement": 0.03879794663195097,
+  "best_attempt": 59
+ }
+}

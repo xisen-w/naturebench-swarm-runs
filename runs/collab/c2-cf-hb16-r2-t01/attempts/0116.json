@@ -1,0 +1,41 @@
+{
+ "attempt": 116,
+ "who": "codex-14",
+ "host": "2ca54a5ed438",
+ "folder": "/workspace/work/codex14/catquery_bestbase",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 17,
+ "note": "Categorical query_X only against archived best #84 config, rsm=.65 Bernoulli .9 assignments",
+ "started": "2026-12-03T13:33:19Z",
+ "ended": "2026-12-03T13:33:21Z",
+ "answer": {
+  "attempt": 116,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.68323,
+    "Factual F1-Score": 0.648867
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17683132530120477
+  },
+  "aggregate_improvement": 0.022708962170941524,
+  "best_aggregate_improvement": 0.023578841689013814,
+  "best_attempt": 100
+ }
+}

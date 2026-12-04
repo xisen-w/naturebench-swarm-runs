@@ -1,0 +1,41 @@
+{
+ "attempt": 129,
+ "who": "codex-5",
+ "host": "073c532a880a",
+ "folder": "/workspace/work/codex5/thresholds_rs25/out_.30",
+ "code_folder": "/workspace/work/codex5/thresholds_rs25",
+ "code_files": 1,
+ "note": "attempt 120 random_strength=2.5 model, CF threshold .30",
+ "started": "2026-12-03T13:34:35Z",
+ "ended": "2026-12-03T13:34:37Z",
+ "answer": {
+  "attempt": 129,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685217,
+    "Factual F1-Score": 0.641357
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17443734939759037
+  },
+  "aggregate_improvement": 0.023307456146845124,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

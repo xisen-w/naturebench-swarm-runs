@@ -1,0 +1,24 @@
+{
+  "label": "b3-lasso-sol-n04-r1",
+  "task": "s41467-025-63412-3",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T19:48:44.445Z",
+  "attempts_recorded": 0,
+  "best_aggregate_improvement": null,
+  "best": {
+    "best_attempt": null,
+    "best_aggregate_improvement": null,
+    "best_per_instance_improvement": {},
+    "best_raw_scores": {},
+    "total_attempts": 0
+  },
+  "judge": {
+    "is_valid": null,
+    "reason": "judge_error: final score attempt metadata unavailable",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 5089
+}

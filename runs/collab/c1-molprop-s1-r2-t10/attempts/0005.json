@@ -1,0 +1,71 @@
+{
+ "attempt": 5,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "acc10057b634",
+ "folder": "/workspace/work/descriptor/output",
+ "note": "Blend Tanimoto SVM and ExtraTrees for SIDER and Tox21; ClinTox uses validation-selected SVM",
+ "started": "2026-12-02T19:47:15Z",
+ "ended": "2026-12-02T19:47:18Z",
+ "answer": {
+  "attempt": 5,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.6504
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.1581
+   },
+   "clintox": {
+    "ROC-AUC (%)": 89.0071
+   },
+   "hiv": {
+    "ROC-AUC (%)": 75.0607
+   },
+   "muv": {
+    "ROC-AUC (%)": 65.2165
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.756
+   },
+   "tox21": {
+    "ROC-AUC (%)": 74.4129
+   },
+   "esol": {
+    "RMSE": 0.781379
+   },
+   "freesolv": {
+    "RMSE": 2.093589
+   },
+   "lipo": {
+    "RMSE": 0.727518
+   },
+   "qm7": {
+    "MAE": 70.92874
+   },
+   "qm8": {
+    "MAE": 0.020185
+   },
+   "qm9": {
+    "MAE": 1.853762
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.03317798913043465,
+   "tox21": -0.06750751879699253,
+   "clintox": -0.044988197424892795,
+   "hiv": -0.06524657534246575,
+   "bace": -0.003928089887640396,
+   "sider": -0.0021524663677130857,
+   "muv": -0.22361309523809528,
+   "freesolv": 0.04836863636363638,
+   "esol": 0.296054954954955,
+   "lipo": -0.1192584615384615,
+   "qm7": 0.14851452581032404,
+   "qm8": -0.16005747126436798,
+   "qm9": 0.21350784896054317
+  },
+  "aggregate_improvement": -0.0010372229924311821,
+  "best_aggregate_improvement": -0.0010372229924311821,
+  "best_attempt": 5
+ }
+}

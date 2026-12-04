@@ -1,0 +1,71 @@
+{
+ "attempt": 30,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "b103d900cb56",
+ "folder": "/workspace/work/codex4/esol_aux_eval",
+ "note": "Replace ESOL selected CatBoost descriptor output with descriptor plus auxiliary feature model",
+ "started": "2026-12-02T13:15:51Z",
+ "ended": "2026-12-02T13:15:54Z",
+ "answer": {
+  "attempt": 30,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 89.529
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.3556
+   },
+   "clintox": {
+    "ROC-AUC (%)": 90.2012
+   },
+   "hiv": {
+    "ROC-AUC (%)": 81.526
+   },
+   "muv": {
+    "ROC-AUC (%)": 77.3185
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.8291
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.6359
+   },
+   "esol": {
+    "RMSE": 0.813627
+   },
+   "freesolv": {
+    "RMSE": 1.955689
+   },
+   "lipo": {
+    "RMSE": 0.715464
+   },
+   "qm7": {
+    "MAE": 62.109873
+   },
+   "qm8": {
+    "MAE": 0.01936
+   },
+   "qm9": {
+    "MAE": 1.5654
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.03049456521739129,
+   "tox21": -0.05218170426065151,
+   "clintox": -0.03217596566523608,
+   "hiv": 0.015267745952677448,
+   "bace": 0.00594382022471906,
+   "sider": -0.0010597907324366045,
+   "muv": -0.07954166666666666,
+   "freesolv": 0.11105045454545462,
+   "esol": 0.26700270270270277,
+   "lipo": -0.1007138461538461,
+   "qm7": 0.25438327731092436,
+   "qm8": -0.11264367816091954,
+   "qm9": 0.33585065761561317
+  },
+  "aggregate_improvement": 0.04466826473038028,
+  "best_aggregate_improvement": 0.046910025007904525,
+  "best_attempt": 29
+ }
+}

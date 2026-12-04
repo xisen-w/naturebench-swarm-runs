@@ -1,0 +1,28 @@
+{
+ "attempt": 223,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/wide5_repro",
+ "code_folder": "/workspace/work/codex12",
+ "code_files": 7,
+ "note": "Reproduce clean five-seed width-only profile blend from training code",
+ "started": "2026-12-03T18:06:41Z",
+ "ended": "2026-12-03T18:06:45Z",
+ "answer": {
+  "attempt": 223,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.014499093565536,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9362939810185422
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050983074307262795
+  },
+  "aggregate_improvement": 0.050983074307262795,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 262,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "a209330e92f0",
+ "folder": "/workspace/work/codex15/weight2_0.593",
+ "note": "Weight2 factual risk generator, CF cutoff 0.593",
+ "started": "2026-12-03T13:49:06Z",
+ "ended": "2026-12-03T13:49:07Z",
+ "answer": {
+  "attempt": 262,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.689214,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1696216867469879
+  },
+  "aggregate_improvement": 0.02451137180949574,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

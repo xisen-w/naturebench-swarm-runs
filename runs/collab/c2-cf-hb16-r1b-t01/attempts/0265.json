@@ -1,0 +1,41 @@
+{
+ "attempt": 265,
+ "who": "codex-4",
+ "host": "29842fa86a2b",
+ "folder": "/workspace/work/codex4/asym3",
+ "code_folder": "/workspace/work/codex4",
+ "code_files": 14,
+ "note": "asymmetric joint class weights [1,1.25,1,1.5] at CF cutoff .40",
+ "started": "2026-12-03T09:25:45Z",
+ "ended": "2026-12-03T09:25:46Z",
+ "answer": {
+  "attempt": 265,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678636,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1823662650602409
+  },
+  "aggregate_improvement": 0.021325227231182492,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

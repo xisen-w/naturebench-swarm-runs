@@ -1,0 +1,28 @@
+{
+ "attempt": 19,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/repro",
+ "code_folder": "/workspace",
+ "code_files": 192,
+ "note": "Reproduced best four-seed masked multi-output profile MLP",
+ "started": "2026-12-03T17:22:08Z",
+ "ended": "2026-12-03T17:22:12Z",
+ "answer": {
+  "attempt": 19,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0332943642069485,
+    "b_F1": 0.9263954116620257,
+    "E_RMSE": 1.295699153629909,
+    "Spearman_mean": 0.9388948737765381
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03340096893643725
+  },
+  "aggregate_improvement": 0.03340096893643725,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 277,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/blend269_20/output",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 29,
+ "note": "20% blend of source-backed #267 and #269 BE predictions",
+ "started": "2026-12-03T19:12:40Z",
+ "ended": "2026-12-03T19:12:43Z",
+ "answer": {
+  "attempt": 277,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0081026360950975,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3104104484678505,
+    "Spearman_mean": 0.9475748252136249
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.056966664083164094
+  },
+  "aggregate_improvement": 0.056966664083164094,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

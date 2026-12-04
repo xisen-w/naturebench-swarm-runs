@@ -1,0 +1,39 @@
+{
+ "attempt": 213,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "8fc83aca264f",
+ "folder": "/workspace/work/codex4/output_et_cf05",
+ "note": "5% ExtraTrees component only on twin counterfactual head",
+ "started": "2026-12-03T17:41:25Z",
+ "ended": "2026-12-03T17:41:27Z",
+ "answer": {
+  "attempt": 213,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691573,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16677951807228913
+  },
+  "aggregate_improvement": 0.025221913978170432,
+  "best_aggregate_improvement": 0.025241492291423438,
+  "best_attempt": 183
+ }
+}

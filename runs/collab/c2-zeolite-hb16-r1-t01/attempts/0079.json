@@ -1,0 +1,28 @@
+{
+ "attempt": 79,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/blend55",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 3,
+ "note": "55% raw-target MLP blend into two-head conditional model",
+ "started": "2026-12-03T17:30:41Z",
+ "ended": "2026-12-03T17:30:45Z",
+ "answer": {
+  "attempt": 79,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.021929719517575,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9339448336055892
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0440320678039523
+  },
+  "aggregate_improvement": 0.0440320678039523,
+  "best_aggregate_improvement": 0.04424554168321463,
+  "best_attempt": 77
+ }
+}

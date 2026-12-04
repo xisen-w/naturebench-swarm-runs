@@ -1,0 +1,41 @@
+{
+ "attempt": 284,
+ "who": "codex-12",
+ "host": "1c88bbc3219e",
+ "folder": "/workspace/work/codex12/seed73/output",
+ "code_folder": "/workspace/work/codex12/seed73",
+ "code_files": 1,
+ "note": "Current 30% ET blend and Uy-quartile CF thresholds with CatBoost seed 73",
+ "started": "2026-12-03T14:26:23Z",
+ "ended": "2026-12-03T14:26:24Z",
+ "answer": {
+  "attempt": 284,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674825,
+    "Factual F1-Score": 0.639225
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18695783132530117
+  },
+  "aggregate_improvement": 0.020177335664917424,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

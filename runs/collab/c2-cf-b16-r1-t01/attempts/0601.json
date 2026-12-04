@@ -1,0 +1,39 @@
+{
+ "attempt": 601,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "6a48f0229b7b",
+ "folder": "/workspace/work/codex16/stage_uy_mono_q598_output",
+ "note": "Monotone-decreasing Uy CF head at q=.598 per grouped CV optimum",
+ "started": "2026-12-03T15:07:17Z",
+ "ended": "2026-12-03T15:07:19Z",
+ "answer": {
+  "attempt": 601,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681481,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1789385542168674
+  },
+  "aggregate_improvement": 0.022182154942025863,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

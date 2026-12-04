@@ -1,0 +1,41 @@
+{
+ "attempt": 66,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/cf315_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 6,
+ "note": "Cross-fitted twin stacked counterfactual threshold .315",
+ "started": "2026-12-03T09:17:39Z",
+ "ended": "2026-12-03T09:17:40Z",
+ "answer": {
+  "attempt": 66,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.672072,
+    "Factual F1-Score": 0.647011
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1902746987951807
+  },
+  "aggregate_improvement": 0.019348118797447543,
+  "best_aggregate_improvement": 0.02201619108660418,
+  "best_attempt": 45
+ }
+}

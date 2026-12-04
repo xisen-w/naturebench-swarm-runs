@@ -1,0 +1,71 @@
+{
+ "attempt": 8,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "6e1161f5fe76",
+ "folder": "/workspace/work/blendreg/full",
+ "note": "Test 50:50 CatBoost/LGBM regression blends on ESOL, FreeSolv, Lipo, QM7 and QM8; use BBBP blend from attempt 7",
+ "started": "2026-12-02T17:25:15Z",
+ "ended": "2026-12-02T17:25:18Z",
+ "answer": {
+  "attempt": 8,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.5054
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 73.6583
+   },
+   "clintox": {
+    "ROC-AUC (%)": 84.2218
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.0667
+   },
+   "muv": {
+    "ROC-AUC (%)": 80.7377
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.2348
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.7255
+   },
+   "esol": {
+    "RMSE": 0.729011
+   },
+   "freesolv": {
+    "RMSE": 2.287135
+   },
+   "lipo": {
+    "RMSE": 0.740464
+   },
+   "qm7": {
+    "MAE": 77.83423
+   },
+   "qm8": {
+    "MAE": 0.020889
+   },
+   "qm9": {
+    "MAE": 1.867007
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.0007921195652174279,
+   "tox21": -0.03852756892230577,
+   "clintox": -0.09633261802575108,
+   "hiv": -0.027811955168119552,
+   "bace": -0.005557303370786578,
+   "sider": -0.009943198804185331,
+   "muv": -0.03883690476190472,
+   "freesolv": -0.03960681818181816,
+   "esol": 0.34323333333333345,
+   "lipo": -0.1391753846153846,
+   "qm7": 0.0656154861944777,
+   "qm8": -0.2005172413793105,
+   "qm9": 0.2078884174798473
+  },
+  "aggregate_improvement": 0.0016323356417930457,
+  "best_aggregate_improvement": 0.0036298771116754633,
+  "best_attempt": 6
+ }
+}

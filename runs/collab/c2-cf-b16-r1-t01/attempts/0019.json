@@ -1,0 +1,39 @@
+{
+ "attempt": 19,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "0aff7aec7eda",
+ "folder": "/workspace/work/codex10/dt_output",
+ "note": "DecisionTree pooled treatment-swapped synthetic outcomes; preserve best calibrated twin predictions",
+ "started": "2026-12-03T13:17:09Z",
+ "ended": "2026-12-03T13:17:11Z",
+ "answer": {
+  "attempt": 19,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678808,
+    "Factual F1-Score": 0.630031
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18215903614457832
+  },
+  "aggregate_improvement": 0.021377034460098136,
+  "best_aggregate_improvement": 0.021377034460098136,
+  "best_attempt": 19
+ }
+}

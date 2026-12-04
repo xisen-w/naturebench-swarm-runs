@@ -1,0 +1,28 @@
+{
+ "attempt": 261,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/pairnet10/output",
+ "code_folder": "/workspace/work/codex10/pairnet10",
+ "code_files": 1,
+ "note": "Matched #252 width25 plus fixed-14 PairNet at 10%, OOF affine map",
+ "started": "2026-12-03T18:37:16Z",
+ "ended": "2026-12-03T18:37:18Z",
+ "answer": {
+  "attempt": 261,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0119399879918172,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9492762988517464
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05337699907220092
+  },
+  "aggregate_improvement": 0.05337699907220092,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

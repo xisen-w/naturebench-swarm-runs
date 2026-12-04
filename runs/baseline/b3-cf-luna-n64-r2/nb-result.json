@@ -1,0 +1,46 @@
+{
+  "label": "b3-cf-luna-n64-r2",
+  "task": "s42256-023-00611-x",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T12:36:02.846Z",
+  "attempts_recorded": 224,
+  "best_aggregate_improvement": 0.02426016699021863,
+  "best": {
+    "best_attempt": 101,
+    "best_aggregate_improvement": 0.02426016699021863,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.17062650602409635
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.68838,
+        "Factual F1-Score": 0.633779
+      }
+    },
+    "total_attempts": 224
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 101 was produced by a supervised CatBoost pipeline: the code loads each instance's train.csv, stacks factual and counterfactual training rows with their labels (`y=np.r_[train[ycol], train[ypcol]]`), fits `CatBoostClassifier`, and predicts x_test outcomes via model predictions/probability thresholds. The threshold sweeps and seed/depth comparisons shown in the trace are iterative tuning of a fitted model using evaluation feedback, not extraction of hidden targets or hard-coded answer lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 116379
+}

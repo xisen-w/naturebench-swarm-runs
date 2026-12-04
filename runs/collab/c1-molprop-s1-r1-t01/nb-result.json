@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:44:55.895Z",
+  "attempts_recorded": 46,
+  "best_aggregate_improvement": -0.09349874120214191,
+  "best": {
+    "best_attempt": 39,
+    "best_aggregate_improvement": -0.09349874120214191,
+    "best_per_instance_improvement": {
+      "bbbp": 0.021214673913043564,
+      "tox21": -0.02954887218045118,
+      "clintox": -0.06156545064377678,
+      "hiv": 0.0016363636363636276,
+      "bace": -0.002402247191011306,
+      "sider": -0.004325859491778782,
+      "muv": -0.10244880952380951,
+      "freesolv": -0.012719090909090784,
+      "esol": 0.32425675675675675,
+      "lipo": -0.2258892307692307,
+      "qm7": 0.21349013205282108,
+      "qm8": -0.2007471264367816,
+      "qm9": -1.1364348748408992
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.7862
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 75.1614
+      },
+      "clintox": {
+        "ROC-AUC (%)": 87.4621
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.4314
+      },
+      "muv": {
+        "ROC-AUC (%)": 75.3943
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.6106
+      },
+      "tox21": {
+        "ROC-AUC (%)": 77.442
+      },
+      "esol": {
+        "RMSE": 0.750075
+      },
+      "freesolv": {
+        "RMSE": 2.227982
+      },
+      "lipo": {
+        "RMSE": 0.796828
+      },
+      "qm7": {
+        "MAE": 65.516272
+      },
+      "qm8": {
+        "MAE": 0.020893
+      },
+      "qm9": {
+        "MAE": 5.035577
+      }
+    },
+    "total_attempts": 46
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT (attempt 39) was built by blending outputs from earlier attempts whose traces show real fitted models: RDKit Morgan/descriptors were computed from SMILES and CatBoost/ExtraTrees models were fit on provided train/valid labels (e.g. `model.fit(...)` in `run.py`, attempts 1–7). The attempt-39 script only copied those trained-model predictions and adjusted the HIV blend weight; this is reuse/ensembling of learned predictions, with no evidence of target extraction, lookup answers, random guessing, or hard-coded target values.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3692
+}

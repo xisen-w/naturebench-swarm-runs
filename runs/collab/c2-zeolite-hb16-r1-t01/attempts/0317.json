@@ -1,0 +1,28 @@
+{
+ "attempt": 317,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7/postcal50/output",
+ "code_folder": "/workspace/work/codex7/postcal50",
+ "code_files": 1,
+ "note": "OOF-derived global post-blend affine calibration on cached #307; exploratory only",
+ "started": "2026-12-03T20:37:36Z",
+ "ended": "2026-12-03T20:37:38Z",
+ "answer": {
+  "attempt": 317,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073482233112991,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9557751088728614
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0576723823093553
+  },
+  "aggregate_improvement": 0.0576723823093553,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

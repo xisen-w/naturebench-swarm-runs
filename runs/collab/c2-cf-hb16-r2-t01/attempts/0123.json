@@ -1,0 +1,41 @@
+{
+ "attempt": 123,
+ "who": "codex-8",
+ "host": "b96630569fdd",
+ "folder": "/workspace/codex8/output",
+ "code_folder": "/workspace/codex8",
+ "code_files": 11,
+ "note": "Best rsm=.65 Bernoulli .9 CatBoost plus 50% RBF SVC",
+ "started": "2026-12-03T13:33:41Z",
+ "ended": "2026-12-03T13:33:43Z",
+ "answer": {
+  "attempt": 123,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673816,
+    "Factual F1-Score": 0.639399
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1881734939759036
+  },
+  "aggregate_improvement": 0.019873420002266814,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

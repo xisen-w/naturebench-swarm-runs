@@ -1,0 +1,41 @@
+{
+ "attempt": 179,
+ "who": "codex-3",
+ "host": "4d3d2d56cd9d",
+ "folder": "/workspace/work/codex3/refine800_0.380",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 7,
+ "note": "codex-3 depth5/800 joint CF threshold 0.380",
+ "started": "2026-12-03T09:21:44Z",
+ "ended": "2026-12-03T09:21:46Z",
+ "answer": {
+  "attempt": 179,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673644,
+    "Factual F1-Score": 0.638005
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1883807228915662
+  },
+  "aggregate_improvement": 0.019821612773351163,
+  "best_aggregate_improvement": 0.023714082652869242,
+  "best_attempt": 161
+ }
+}

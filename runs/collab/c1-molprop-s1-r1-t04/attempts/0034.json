@@ -1,0 +1,71 @@
+{
+ "attempt": 34,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "e6d5c9e66c05",
+ "folder": "/workspace/work/weightmix",
+ "note": "Tune CatBoost/tree and kernel blend weights for BBBP, ClinTox, Tox21, FreeSolv",
+ "started": "2026-12-02T14:06:54Z",
+ "ended": "2026-12-02T14:06:56Z",
+ "answer": {
+  "attempt": 34,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 89.5018
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 75.1228
+   },
+   "clintox": {
+    "ROC-AUC (%)": 89.2834
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.5875
+   },
+   "muv": {
+    "ROC-AUC (%)": 78.1677
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.7645
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.3052
+   },
+   "esol": {
+    "RMSE": 0.738352
+   },
+   "freesolv": {
+    "RMSE": 1.761378
+   },
+   "lipo": {
+    "RMSE": 0.714988
+   },
+   "qm7": {
+    "MAE": 74.740586
+   },
+   "qm8": {
+    "MAE": 0.020443
+   },
+   "qm9": {
+    "MAE": 1.484456
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.0206902173913044,
+   "tox21": -0.03126315789473682,
+   "clintox": -0.04202360515021462,
+   "hiv": -0.02132627646326266,
+   "bace": 0.005638202247191044,
+   "sider": -0.0169730941704037,
+   "muv": -0.0694321428571429,
+   "freesolv": 0.1993736363636364,
+   "esol": 0.3348180180180181,
+   "lipo": -0.09998153846153836,
+   "qm7": 0.10275406962785119,
+   "qm8": -0.1748850574712644,
+   "qm9": 0.3701926177344082
+  },
+  "aggregate_improvement": 0.04442937607029584,
+  "best_aggregate_improvement": 0.0448561133944742,
+  "best_attempt": 31
+ }
+}

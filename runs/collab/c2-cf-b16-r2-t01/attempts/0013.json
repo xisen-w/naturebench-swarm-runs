@@ -1,0 +1,39 @@
+{
+ "attempt": 13,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "2d26545d8229",
+ "folder": "/workspace/work/codex15/blendout",
+ "note": "Pooled paired twin CatBoost plus ExtraTrees probability blend; CV thresholds",
+ "started": "2026-12-03T17:16:07Z",
+ "ended": "2026-12-03T17:16:09Z",
+ "answer": {
+  "attempt": 13,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674632,
+    "Factual F1-Score": 0.636667
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18719036144578308
+  },
+  "aggregate_improvement": 0.020119203134796947,
+  "best_aggregate_improvement": 0.02296287783359214,
+  "best_attempt": 7
+ }
+}

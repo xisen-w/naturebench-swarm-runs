@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""nb-board                              show the unit board (/workspace/.nb/board.md, rewritten every minute)
+nb-board claim <unit> "<approach>"       say that you work on <unit> and how (shown on the board to everyone)
+nb-board release <unit>                  you stopped working on <unit>
+A claim is a note to the others, not a lock: anyone may still submit predictions for any unit."""
+import json, os, socket, sys, time
+box = '/workspace/.nb'
+units = list(json.load(open('/opt/nbh/units.json'))['units'])
+who = os.environ.get('NB_SEAT') or socket.gethostname()
+args = sys.argv[1:]
+if not args:
+    path = os.path.join(box, 'board.md')
+    print(open(path).read() if os.path.exists(path) else 'The board appears after the first minute of the run.')
+elif args[0] in ('claim', 'release') and len(args) >= 2:
+    unit = args[1]
+    if unit not in units:
+        sys.exit(f'unknown unit {unit}; units: {", ".join(units)}')
+    rec = {'time': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'who': who, 'action': args[0], 'unit': unit,
+           'approach': ' '.join(args[2:])[:200]}
+    os.makedirs(box, exist_ok=True)
+    with open(os.path.join(box, 'claims.jsonl'), 'a') as f:
+        f.write(json.dumps(rec) + '\n')
+    print(f'{args[0]}ed {unit} as {who}')
+else:
+    sys.exit(__doc__)

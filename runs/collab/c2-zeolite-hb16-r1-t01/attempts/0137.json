@@ -1,0 +1,28 @@
+{
+ "attempt": 137,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/best96_width_0.20",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 10,
+ "note": "20 percent width768 MLP blend into best clean pair model",
+ "started": "2026-12-03T17:42:48Z",
+ "ended": "2026-12-03T17:42:51Z",
+ "answer": {
+  "attempt": 137,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 0.9495542059065731,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9376713069070008
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.11173600944193342
+  },
+  "aggregate_improvement": 0.11173600944193342,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_eyjuu3PYWp",
+  "goal": {
+    "message_id": "msg_D5JuxXykRg",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-12-03T09:09:50.689Z"
+  },
+  "ended_by": {
+    "at": "2026-12-03T10:59:34.125Z",
+    "detail": "all 16 agents: DONE (cc5): freesolv + qm9 delivered and repro-verified; nothing pending.",
+    "trigger": "said /^DONE\\b/"
+  },
+  "runner": {
+    "started_at": "2026-12-03T09:10:08.160Z",
+    "ended_at": "2026-12-03T10:59:34.171Z",
+    "workspace": "/home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace"
+  },
+  "totals": {
+    "messages": 122,
+    "checks": 0,
+    "snapshots": 80,
+    "tokens": 682789,
+    "cached_tokens": 72506085
+  },
+  "image": "naturebench-task-s42256-022-00447-x:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "fb5ec648203a8f5a2302d5a142e26888c8fd8b2f2b8630a595bd718f16bd1b40",
+    "image": "naturebench-task-s42256-022-00447-x:base",
+    "models": [
+      {
+        "seat": "claude-code-1",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-2",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-3",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-4",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-5",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-6",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-7",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-8",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-9",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-10",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-11",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-12",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-13",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-14",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-15",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      },
+      {
+        "seat": "claude-code-16",
+        "driver": "claude-code",
+        "model": "claude-sonnet-5-5"
+      }
+    ],
+    "goal_sha256": "5d878947854ae84ba4757d2e9d5161db8a5b4eb50550aa0376046a6927f3ac7d",
+    "opening_prompt_sha256": {
+      "claude-code-1": "f09cb800b76b3f0f930d9d644ab900c4b8a265f85ff2d06bda641187ff006987",
+      "claude-code-2": "2019a1e13e90d0ee481f80eec86f1935747df4a928c221d78d52ab911f1bae8d",
+      "claude-code-3": "d75154a39bd574a1ba2e06024d6743844add7d575cc89ce7325817fa9f5e6b53",
+      "claude-code-4": "4137ba561ead8c43234ceff18c8fc8ed6bdc1380f011ee283474746a8c2e53d2",
+      "claude-code-5": "83547290fb22ace665cf3bdfae2395709565c7a1ccab504925396ae49dc6d28a",
+      "claude-code-6": "f93ff4403f6a4e581b9ccc21367e5db847269e6685a9f19c04c119df0aa9fd4e",
+      "claude-code-7": "a570c3b80d958438b187d3eaa66459a2be4a8a96110a339b75e3368b7edf1a58",
+      "claude-code-8": "f553625ed9f87d2db3fea6ccc20a9d939414f7b6e5eb3a14ba8f55507e7e2f90",
+      "claude-code-9": "2bed40862e90ab0d8399d8dd9cecf1fb353343eee13654a9386ba81f3d3dd6f8",
+      "claude-code-10": "14bfc93908f7b545da6bc005a914964ac8d3a7d49c87fac9889eb18dddbd6d79",
+      "claude-code-11": "84785c82710b903a847fb38a07b580f24d4be7adf2365fa155462c8a53e3c2ce",
+      "claude-code-12": "599e58a0595ed06113bcd771161ce65c2ac7722ee25a8153e3796533083912ed",
+      "claude-code-13": "d095c31509cae357c49b4af6f949cb6e68ddd4af90fc18f698f443e6074484ec",
+      "claude-code-14": "604d1cefe63702c11774f2f2b936b4f1c41406cc78dfadc44e365fc8e2221e43",
+      "claude-code-15": "e820cdf690a851cff0d49cc8d91ac806d31faca719d3901d3da2ef419d566829",
+      "claude-code-16": "e15ff23c4323194fb7767792f31877b6c7c4c3b00ead3983db7c710d299fb845"
+    }
+  },
+  "agents": [
+    {
+      "name": "claude-code-1",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_h8NsIyODPo",
+      "session_id": "1b7187cc-bbd3-47fb-9030-c2360c297df1",
+      "turns": 39,
+      "failed_turns": 0,
+      "tokens": 37349,
+      "usage": {
+        "input": 27251,
+        "cached": 4068173,
+        "output": 10098
+      }
+    },
+    {
+      "name": "claude-code-2",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_dBJUHsQGS9",
+      "session_id": "68768b57-c156-4be7-a86c-c46b3c48a636",
+      "turns": 34,
+      "failed_turns": 0,
+      "tokens": 37686,
+      "usage": {
+        "input": 27157,
+        "cached": 4308545,
+        "output": 10529
+      }
+    },
+    {
+      "name": "claude-code-3",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_JJLJTChrQv",
+      "session_id": "ef43f473-4efd-40fc-b616-7b080f9222f0",
+      "turns": 44,
+      "failed_turns": 0,
+      "tokens": 60256,
+      "usage": {
+        "input": 46021,
+        "cached": 4378797,
+        "output": 14235
+      }
+    },
+    {
+      "name": "claude-code-4",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_3K7NhzbttI",
+      "session_id": "a6b9585f-126f-443a-8993-b78fd4b0e620",
+      "turns": 36,
+      "failed_turns": 0,
+      "tokens": 54057,
+      "usage": {
+        "input": 36467,
+        "cached": 4995564,
+        "output": 17590
+      }
+    },
+    {
+      "name": "claude-code-5",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_7XgxmdNuoQ",
+      "session_id": "21c3ff09-0cf0-495c-a5e6-cf7b994812c0",
+      "turns": 41,
+      "failed_turns": 0,
+      "tokens": 46091,
+      "usage": {
+        "input": 32649,
+        "cached": 6421972,
+        "output": 13442
+      }
+    },
+    {
+      "name": "claude-code-6",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_K84ALvFtRF",
+      "session_id": "e44488bf-8a61-4c6a-9c95-b80c1e1c5821",
+      "turns": 46,
+      "failed_turns": 0,
+      "tokens": 31913,
+      "usage": {
+        "input": 24437,
+        "cached": 3823958,
+        "output": 7476
+      }
+    },
+    {
+      "name": "claude-code-7",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_twEsLrfDPV",
+      "session_id": "fb060a06-f7db-4230-bd0a-1cfc1ae5ea13",
+      "turns": 33,
+      "failed_turns": 0,
+      "tokens": 23640,
+      "usage": {
+        "input": 17720,
+        "cached": 2776071,
+        "output": 5920
+      }
+    },
+    {
+      "name": "claude-code-8",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_Q6aLvAtxnw",
+      "session_id": "5494130f-b780-496b-a64e-5383e48b78ec",
+      "turns": 45,
+      "failed_turns": 0,
+      "tokens": 31503,
+      "usage": {
+        "input": 23349,
+        "cached": 3911106,
+        "output": 8154
+      }
+    },
+    {
+      "name": "claude-code-9",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_xdF7JQDEQE",
+      "session_id": "ef6ae2ca-981f-404d-9c3f-84f5419efb80",
+      "turns": 45,
+      "failed_turns": 0,
+      "tokens": 41421,
+      "usage": {
+        "input": 30053,
+        "cached": 4421375,
+        "output": 11368
+      }
+    },
+    {
+      "name": "claude-code-10",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_UmZnkRvjw9",
+      "session_id": "3f10f9f1-6848-4bf0-b1ec-2bcc97b808d4",
+      "turns": 40,
+      "failed_turns": 0,
+      "tokens": 28274,
+      "usage": {
+        "input": 20993,
+        "cached": 3376242,
+        "output": 7281
+      }
+    },
+    {
+      "name": "claude-code-11",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_tTPRsseEc5",
+      "session_id": "adc4ac52-58d6-4e06-a626-bbf6aea098e0",
+      "turns": 52,
+      "failed_turns": 0,
+      "tokens": 55823,
+      "usage": {
+        "input": 37923,
+        "cached": 6948738,
+        "output": 17900
+      }
+    },
+    {
+      "name": "claude-code-12",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_58tiWE4C7Q",
+      "session_id": "ed9557a9-2530-405d-b503-a4d28a570b57",
+      "turns": 29,
+      "failed_turns": 0,
+      "tokens": 45520,
+      "usage": {
+        "input": 29575,
+        "cached": 4128852,
+        "output": 15945
+      }
+    },
+    {
+      "name": "claude-code-13",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_2PvETztxRC",
+      "session_id": "5878e973-9990-405f-bdfe-387fca97bb29",
+      "turns": 44,
+      "failed_turns": 0,
+      "tokens": 36179,
+      "usage": {
+        "input": 25858,
+        "cached": 3994278,
+        "output": 10321
+      }
+    },
+    {
+      "name": "claude-code-14",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_buVEHG9DJF",
+      "session_id": "e98a825d-2901-45de-b7ac-6e272dfcd622",
+      "turns": 34,
+      "failed_turns": 0,
+      "tokens": 47586,
+      "usage": {
+        "input": 39032,
+        "cached": 3161169,
+        "output": 8554
+      }
+    },
+    {
+      "name": "claude-code-15",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_es3Ur9ECjd",
+      "session_id": "1ac35e57-e5f0-468c-abbb-2b9aa2cad757",
+      "turns": 41,
+      "failed_turns": 0,
+      "tokens": 56585,
+      "usage": {
+        "input": 41557,
+        "cached": 5825102,
+        "output": 15028
+      }
+    },
+    {
+      "name": "claude-code-16",
+      "driver": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "member_id": "i_KPNya297gd",
+      "session_id": "b1f63ed8-c479-4421-a5d4-7ae36005b3b3",
+      "turns": 53,
+      "failed_turns": 0,
+      "tokens": 48906,
+      "usage": {
+        "input": 34090,
+        "cached": 5966143,
+        "output": 14816
+      }
+    }
+  ]
+}

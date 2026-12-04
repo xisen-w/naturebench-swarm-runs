@@ -1,0 +1,41 @@
+{
+ "attempt": 283,
+ "who": "codex-3",
+ "host": "7c438df30d12",
+ "folder": "/workspace/work/codex3/output_pcf_groupcut",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 55,
+ "note": "Cross-fitted CatBoost/ExtraTrees CF cutoff by predicted risk quantile, shrunk toward .31",
+ "started": "2026-12-03T14:26:17Z",
+ "ended": "2026-12-03T14:26:18Z",
+ "answer": {
+  "attempt": 283,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688671,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17027590361445774
+  },
+  "aggregate_improvement": 0.02434781759262828,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

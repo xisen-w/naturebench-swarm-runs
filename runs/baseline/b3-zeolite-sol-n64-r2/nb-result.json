@@ -1,0 +1,33 @@
+{
+  "label": "b3-zeolite-sol-n64-r2",
+  "task": "s43588-025-00842-5",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T14:02:04.023Z",
+  "attempts_recorded": 323,
+  "best_aggregate_improvement": 0.06867984832542122,
+  "best": {
+    "best_attempt": 321,
+    "best_aggregate_improvement": 0.06867984832542122,
+    "best_per_instance_improvement": {
+      "zeolite_osda_binding": 0.06867984832542122
+    },
+    "best_raw_scores": {
+      "zeolite_osda_binding": {
+        "BE_RMSE": 0.9955812421401247,
+        "b_F1": 0.9670196939121213,
+        "E_RMSE": 1.3746209062245909,
+        "Spearman_mean": 0.9635697244454392
+      }
+    },
+    "total_attempts": 323
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 321 was produced by combining previously generated model predictions: the trace shows `mix_dimensions.py` applied to the trained ensemble output from attempt 317 plus trained PLS component outputs, then `nb-eval` submitted that folder. The broader trace repeatedly verifies that attempts 317/320/323 were reproducible from 21–22 component models trained on the provided `train_data.csv`/descriptor files, with no evidence of test-target extraction, external answer sources, or random/hard-coded predictions.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 108659
+}

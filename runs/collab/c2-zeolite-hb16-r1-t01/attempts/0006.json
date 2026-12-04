@@ -1,0 +1,28 @@
+{
+ "attempt": 6,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/output",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 6,
+ "note": "Full-data molecule-profile multi-output Ridge alpha 1000",
+ "started": "2026-12-03T17:17:51Z",
+ "ended": "2026-12-03T17:17:55Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.3115214169664555,
+    "b_F1": 0.9623136041225511,
+    "E_RMSE": 1.6992583128059284,
+    "Spearman_mean": 0.9189778084275115
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.2268675556281156
+  },
+  "aggregate_improvement": -0.2268675556281156,
+  "best_aggregate_improvement": -0.2268675556281156,
+  "best_attempt": 6
+ }
+}

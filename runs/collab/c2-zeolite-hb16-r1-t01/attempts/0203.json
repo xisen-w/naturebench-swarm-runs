@@ -1,0 +1,28 @@
+{
+ "attempt": 203,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/threshold169_0.435",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 4,
+ "note": "Optimize binding threshold to 0.435 on width-only clean best",
+ "started": "2026-12-03T17:56:01Z",
+ "ended": "2026-12-03T17:56:04Z",
+ "answer": {
+  "attempt": 203,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0147203164327319,
+    "b_F1": 0.9689071652564937,
+    "E_RMSE": 1.3024988127977648,
+    "Spearman_mean": 0.9346998288046343
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050776130558716645
+  },
+  "aggregate_improvement": 0.050776130558716645,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

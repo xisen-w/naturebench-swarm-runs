@@ -1,0 +1,28 @@
+{
+ "attempt": 114,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/blend45_cw2",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 6,
+ "note": "45% raw MLP blend with 2x binding BCE dual-head",
+ "started": "2026-12-03T17:37:56Z",
+ "ended": "2026-12-03T17:37:59Z",
+ "answer": {
+  "attempt": 114,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0219718936181985,
+    "b_F1": 0.9684295494633621,
+    "E_RMSE": 1.3326144034021967,
+    "Spearman_mean": 0.9339807940554004
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0439926158856889
+  },
+  "aggregate_improvement": 0.0439926158856889,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 18 was produced by the supported-edge pipeline rebased on attempt 17, with trace evidence that the changed no-blink slice matched an independent replay and the other files matched the prior valid archive; later verification reports all 188 archived predictions matched a full raw-data replay. The active manifest/run.py invokes scenario scripts that fit or optimize from the provided training CSVs, and there is no evidence of target extraction, hardcoded test answers, or external answer sources.",
+ "model": "gpt-5.5"
+}

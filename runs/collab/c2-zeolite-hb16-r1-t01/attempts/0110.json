@@ -1,0 +1,28 @@
+{
+ "attempt": 110,
+ "who": "codex-16",
+ "host": "011d76b79c08",
+ "folder": "/workspace/work/codex16/blend38_cb15/output",
+ "code_folder": "/workspace/work/codex16/blend38_cb15",
+ "code_files": 0,
+ "note": "15 percent safe static CatBoost added to #38 75/25 raw-standard MLP",
+ "started": "2026-12-03T17:37:14Z",
+ "ended": "2026-12-03T17:37:17Z",
+ "answer": {
+  "attempt": 110,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0235416701911804,
+    "b_F1": 0.9279655722912473,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9350141244945477
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04252416259010251
+  },
+  "aggregate_improvement": 0.04252416259010251,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

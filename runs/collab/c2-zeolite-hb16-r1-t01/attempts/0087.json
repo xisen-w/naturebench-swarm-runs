@@ -1,0 +1,28 @@
+{
+ "attempt": 87,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/repro77",
+ "code_folder": "/workspace",
+ "code_files": 626,
+ "note": "Reproduced 45-percent conditional-model blend with trained loading head",
+ "started": "2026-12-03T17:31:56Z",
+ "ended": "2026-12-03T17:31:59Z",
+ "answer": {
+  "attempt": 87,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.027913380596756,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2602519989107648,
+    "Spearman_mean": 0.9312037986220488
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03843462993755284
+  },
+  "aggregate_improvement": 0.03843462993755284,
+  "best_aggregate_improvement": 0.044246166972298835,
+  "best_attempt": 84
+ }
+}

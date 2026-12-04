@@ -1,0 +1,41 @@
+{
+ "attempt": 586,
+ "who": "codex-4",
+ "host": "29842fa86a2b",
+ "folder": "/workspace/work/codex4/mrblend_.38",
+ "code_folder": "/workspace/work/codex4",
+ "code_files": 41,
+ "note": "80% MultiRMSE blend threshold .38",
+ "started": "2026-12-03T10:35:53Z",
+ "ended": "2026-12-03T10:35:54Z",
+ "answer": {
+  "attempt": 586,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674482,
+    "Factual F1-Score": 0.648515
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18737108433734934
+  },
+  "aggregate_improvement": 0.02007402241190538,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

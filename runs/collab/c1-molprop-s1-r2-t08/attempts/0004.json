@@ -1,0 +1,71 @@
+{
+ "attempt": 4,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fdabf37bf92d",
+ "folder": "/workspace/work/svr",
+ "note": "Tanimoto SVR for small regression datasets and physchem descriptor augmentation",
+ "started": "2026-12-02T16:40:07Z",
+ "ended": "2026-12-02T16:40:10Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "hiv": {
+    "ROC-AUC (%)": 71.1904
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4614
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.6692
+   },
+   "esol": {
+    "RMSE": 1.186676
+   },
+   "freesolv": {
+    "RMSE": 2.788591
+   },
+   "lipo": {
+    "RMSE": 0.782904
+   },
+   "qm7": {
+    "MAE": 82.963537
+   },
+   "qm8": {
+    "MAE": 0.025892
+   },
+   "qm9": {
+    "MAE": 8.204842
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.07682706766917285,
+   "clintox": -0.07729184549356233,
+   "hiv": -0.11344458281444583,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08974523809523813,
+   "freesolv": -0.26754136363636344,
+   "esol": -0.06907747747747744,
+   "lipo": -0.20446769230769232,
+   "qm7": 0.0040391716686674056,
+   "qm8": -0.48804597701149427,
+   "qm9": -2.481053033517182
+  },
+  "aggregate_improvement": -0.3030116448048551,
+  "best_aggregate_improvement": -0.3030116448048551,
+  "best_attempt": 4
+ }
+}

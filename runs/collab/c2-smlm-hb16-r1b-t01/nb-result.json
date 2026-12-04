@@ -1,0 +1,66 @@
+{
+  "label": "c2-smlm-hb16-r1b-t01",
+  "task": "s41467-025-65557-7",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T13:09:42.085Z",
+  "attempts_recorded": 69,
+  "best_aggregate_improvement": 0.1341085381366983,
+  "best": {
+    "best_attempt": 36,
+    "best_aggregate_improvement": 0.1341085381366983,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.02593734939759035,
+      "scenario_8_blinking": 0.0372142857142858,
+      "scenario_5_blinking": 0.42369661016949156,
+      "scenario_6_blinking": 0.1014606060606061
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.839981,
+        "IoU": 0.265899,
+        "JL_c": 0.108543,
+        "RMSE_N": 8.501653,
+        "AMI": 0.408205,
+        "ARI_c": 0.13899,
+        "ARI": -0.018816
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.726964,
+        "IoU": 0.548196,
+        "JL_c": 0.517583,
+        "RMSE_N": 1.149991,
+        "AMI": 0.671005,
+        "ARI_c": 0.668028,
+        "ARI": 0.500972
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.87126,
+        "IoU": 0.524187,
+        "JL_c": 0.427827,
+        "RMSE_N": 0.503091,
+        "AMI": 0.681512,
+        "ARI_c": 0.869946,
+        "ARI": 0.363796
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.808472,
+        "IoU": 0.652981,
+        "JL_c": 0.808095,
+        "RMSE_N": 0.277172,
+        "AMI": 0.827712,
+        "ARI_c": 0.903144,
+        "ARI": 0.799169
+      }
+    },
+    "total_attempts": 69
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #36 was the live codex-11 full-current-root evaluation; immediately before it, /workspace/run.py used DBSCAN with fixed parameters (S5 34/35, S6 50/35, S8b 50/12, no-blink 50/4) that the trace documents as selected from labeled-FOV parameter sweeps and prior scored comparisons, producing cluster labels from the test coordinates. The trace also shows the team explicitly rejected switching S5 to the eps35/min8 hidden-metric-signature hypothesis for this attempt and restored the train-supported 34/35 setting, so there is no evidence the submitted #36 output came from target extraction or a hard-coded answer shortcut.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 99401
+}

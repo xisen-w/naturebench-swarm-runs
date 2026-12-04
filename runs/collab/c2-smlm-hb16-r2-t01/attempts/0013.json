@@ -1,0 +1,61 @@
+{
+ "attempt": 13,
+ "who": "codex-13",
+ "host": "f5d50a1f036d",
+ "folder": "/workspace/work/codex13/output",
+ "code_folder": "/workspace/work/codex13",
+ "code_files": 3,
+ "note": "complete output with train-tuned scenario_8_blinking DBSCAN eps44 min26",
+ "started": "2026-12-03T12:01:51Z",
+ "ended": "2026-12-03T12:08:23Z",
+ "answer": {
+  "attempt": 13,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.355724,
+    "IoU": 0.019646,
+    "JL_c": 0.069703,
+    "RMSE_N": 0.462183,
+    "AMI": 0.086886,
+    "ARI_c": 0.001598,
+    "ARI": 0.040565
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.250435,
+    "IoU": 0.126827,
+    "JL_c": 0.523002,
+    "RMSE_N": 0.477934,
+    "AMI": 0.369554,
+    "ARI_c": 0.055923,
+    "ARI": 0.241511
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.828471,
+    "IoU": 0.565059,
+    "JL_c": 0.509565,
+    "RMSE_N": 0.288513,
+    "AMI": 0.738443,
+    "ARI_c": 0.67385,
+    "ARI": 0.623111
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.807535,
+    "IoU": 0.644972,
+    "JL_c": 0.793117,
+    "RMSE_N": 0.223749,
+    "AMI": 0.813581,
+    "ARI_c": 0.84192,
+    "ARI": 0.783605
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.027066265060240912,
+   "scenario_8_blinking": -0.013725000000000015,
+   "scenario_5_blinking": -0.39707796610169493,
+   "scenario_6_blinking": -0.6205530303030303
+  },
+  "aggregate_improvement": -0.2646055653662416,
+  "best_aggregate_improvement": -0.2646055653662416,
+  "best_attempt": 11
+ }
+}

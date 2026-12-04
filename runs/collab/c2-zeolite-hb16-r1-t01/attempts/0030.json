@@ -1,0 +1,28 @@
+{
+ "attempt": 30,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/output",
+ "code_folder": "/workspace",
+ "code_files": 279,
+ "note": "LightGBM BE fit using 180k sampled rows and 2,079 numeric descriptor features",
+ "started": "2026-12-03T17:24:53Z",
+ "ended": "2026-12-03T17:24:57Z",
+ "answer": {
+  "attempt": 30,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0572151172586195,
+    "b_F1": 0.8722324843249993,
+    "E_RMSE": 1.2837859533881693,
+    "Spearman_mean": 0.9314859880376039
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.011024212106062165
+  },
+  "aggregate_improvement": 0.011024212106062165,
+  "best_aggregate_improvement": 0.03526803069406599,
+  "best_attempt": 28
+ }
+}

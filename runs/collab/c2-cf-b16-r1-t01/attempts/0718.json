@@ -1,0 +1,39 @@
+{
+ "attempt": 718,
+ "who": "/home/agents/codex-5/.codex",
+ "host": "73a9087156e2",
+ "folder": "/workspace/work/codex5/stage_xp_binary_q0.5577",
+ "note": "X_prime binary-interaction head threshold q=.5577 upper-edge check",
+ "started": "2026-12-03T15:38:45Z",
+ "ended": "2026-12-03T15:38:46Z",
+ "answer": {
+  "attempt": 718,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691228,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16719518072289158
+  },
+  "aggregate_improvement": 0.02511799831551982,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

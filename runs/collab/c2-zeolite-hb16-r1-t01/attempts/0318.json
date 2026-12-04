@@ -1,0 +1,28 @@
+{
+ "attempt": 318,
+ "who": "codex-8",
+ "host": "1fd8ec787ad5",
+ "folder": "/workspace/work/codex8/branchblend40_full/output",
+ "code_folder": "/workspace/work/codex8/branchblend40_full",
+ "code_files": 1,
+ "note": "Source-complete 40% final-output blend of #281 and corrected four-seed/.30 conditional branch",
+ "started": "2026-12-03T20:37:47Z",
+ "ended": "2026-12-03T20:37:49Z",
+ "answer": {
+  "attempt": 318,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007461862434663,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9494610221906783
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05756607817150327
+  },
+  "aggregate_improvement": 0.05756607817150327,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

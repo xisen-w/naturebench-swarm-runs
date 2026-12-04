@@ -1,0 +1,41 @@
+{
+ "attempt": 311,
+ "who": "codex-7",
+ "host": "79c36b264def",
+ "folder": "/workspace/work/codex7/wtgain/output",
+ "code_folder": "/workspace/work/codex7/wtgain",
+ "code_files": 1,
+ "note": "Add query_X \u00d7 maternal weight-gain per gestational week to pooled response learners",
+ "started": "2026-12-03T14:43:24Z",
+ "ended": "2026-12-03T14:43:25Z",
+ "answer": {
+  "attempt": 311,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674847,
+    "Factual F1-Score": 0.641234
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18693132530120482
+  },
+  "aggregate_improvement": 0.02018396217094151,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

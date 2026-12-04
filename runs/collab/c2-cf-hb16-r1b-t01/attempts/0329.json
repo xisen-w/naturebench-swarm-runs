@@ -1,0 +1,41 @@
+{
+ "attempt": 329,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/blend_direct_output",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 17,
+ "note": "blend joint four-class weighted model and direct counterfactual Y_prime model 80/20, cutoff .40",
+ "started": "2026-12-03T09:28:42Z",
+ "ended": "2026-12-03T09:28:44Z",
+ "answer": {
+  "attempt": 329,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684112,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17576867469879506
+  },
+  "aggregate_improvement": 0.02297462482154395,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

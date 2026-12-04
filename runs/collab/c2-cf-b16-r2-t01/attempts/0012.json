@@ -1,0 +1,39 @@
+{
+ "attempt": 12,
+ "who": "/home/agents/codex-3/.codex",
+ "host": "a0dc4b9a7832",
+ "folder": "/workspace/work/codex3/d5",
+ "note": "twin pooled CatBoost depth5 500 iterations",
+ "started": "2026-12-03T17:15:54Z",
+ "ended": "2026-12-03T17:15:56Z",
+ "answer": {
+  "attempt": 12,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674783,
+    "Factual F1-Score": 0.641379
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1870084337349397
+  },
+  "aggregate_improvement": 0.020164685062507792,
+  "best_aggregate_improvement": 0.02296287783359214,
+  "best_attempt": 7
+ }
+}

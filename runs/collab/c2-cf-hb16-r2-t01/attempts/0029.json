@@ -1,0 +1,41 @@
+{
+ "attempt": 29,
+ "who": "codex-16",
+ "host": "5d986d772dfa",
+ "folder": "/workspace/work/codex16/output_thr32",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 4,
+ "note": "threshold 0.32 for pooled twin CatBoost; latent response surfaces",
+ "started": "2026-12-03T13:17:59Z",
+ "ended": "2026-12-03T13:18:01Z",
+ "answer": {
+  "attempt": 29,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675579,
+    "Factual F1-Score": 0.647009
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18604939759036135
+  },
+  "aggregate_improvement": 0.02040444409865238,
+  "best_aggregate_improvement": 0.02275745614684513,
+  "best_attempt": 16
+ }
+}

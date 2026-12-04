@@ -1,0 +1,28 @@
+{
+ "attempt": 17,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/mlp8",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 11,
+ "note": "Eight-seed masked profile MLP ensemble",
+ "started": "2026-12-03T17:21:41Z",
+ "ended": "2026-12-03T17:21:45Z",
+ "answer": {
+  "attempt": 17,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0339745044331654,
+    "b_F1": 0.9283214841146412,
+    "E_RMSE": 1.300052706729263,
+    "Spearman_mean": 0.9388631468876381
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.032764729248675906
+  },
+  "aggregate_improvement": 0.032764729248675906,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

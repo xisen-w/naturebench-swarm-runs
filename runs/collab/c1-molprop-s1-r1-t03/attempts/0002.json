@@ -1,0 +1,71 @@
+{
+ "attempt": 2,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "63a471d429c9",
+ "folder": "/workspace/work/attempt2",
+ "note": "Morgan plus composition features, more trees for quantum tasks and LightGBM; QM7 ExtraTrees validated",
+ "started": "2026-12-02T13:26:40Z",
+ "ended": "2026-12-02T13:26:42Z",
+ "answer": {
+  "attempt": 2,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.337
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.4155
+   },
+   "clintox": {
+    "ROC-AUC (%)": 79.8838
+   },
+   "hiv": {
+    "ROC-AUC (%)": 74.9802
+   },
+   "muv": {
+    "ROC-AUC (%)": 74.8066
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.2528
+   },
+   "tox21": {
+    "ROC-AUC (%)": 74.8783
+   },
+   "esol": {
+    "RMSE": 1.093089
+   },
+   "freesolv": {
+    "RMSE": 2.955322
+   },
+   "lipo": {
+    "RMSE": 0.754
+   },
+   "qm7": {
+    "MAE": 71.887724
+   },
+   "qm8": {
+    "MAE": 0.022582
+   },
+   "qm9": {
+    "MAE": 7.248987
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.01609375,
+   "tox21": -0.061675438596491244,
+   "clintox": -0.14287768240343357,
+   "hiv": -0.06624906600249067,
+   "bace": -0.01868539325842693,
+   "sider": -0.024621823617339493,
+   "muv": -0.10944523809523805,
+   "freesolv": -0.3433281818181816,
+   "esol": 0.015235135135135242,
+   "lipo": -0.15999999999999998,
+   "qm7": 0.13700211284513797,
+   "qm8": -0.29781609195402314,
+   "qm9": -2.0755142129826045
+  },
+  "aggregate_improvement": -0.2433899715959966,
+  "best_aggregate_improvement": -0.2433899715959966,
+  "best_attempt": 2
+ }
+}

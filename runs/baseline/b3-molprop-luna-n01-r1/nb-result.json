@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-luna-n01-r1",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T06:27:10.402Z",
+  "attempts_recorded": 54,
+  "best_aggregate_improvement": 0.0553089523289146,
+  "best": {
+    "best_attempt": 50,
+    "best_aggregate_improvement": 0.0553089523289146,
+    "best_per_instance_improvement": {
+      "bbbp": 0.009301630434782653,
+      "tox21": -0.06081954887218037,
+      "clintox": -0.06053540772532196,
+      "hiv": -0.05337235367372347,
+      "bace": 0.11952471910112354,
+      "sider": 0.006064275037369147,
+      "muv": -0.07533333333333336,
+      "freesolv": 0.030783636363636416,
+      "esol": 0.33810090090090095,
+      "lipo": -0.09112153846153842,
+      "qm7": 0.22150953181272498,
+      "qm8": -0.09712643678160923,
+      "qm9": 0.432040305473059
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 99.6377
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 74.2846
+      },
+      "clintox": {
+        "ROC-AUC (%)": 87.5581
+      },
+      "hiv": {
+        "ROC-AUC (%)": 76.0142
+      },
+      "muv": {
+        "ROC-AUC (%)": 77.672
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.3057
+      },
+      "tox21": {
+        "ROC-AUC (%)": 74.9466
+      },
+      "esol": {
+        "RMSE": 0.734708
+      },
+      "freesolv": {
+        "RMSE": 2.132276
+      },
+      "lipo": {
+        "RMSE": 0.709229
+      },
+      "qm7": {
+        "MAE": 64.848256
+      },
+      "qm8": {
+        "MAE": 0.01909
+      },
+      "qm9": {
+        "MAE": 1.338681
+      }
+    },
+    "total_attempts": 54
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT was produced by trained ML pipelines: the trace shows `run.py` featurizing SMILES with RDKit/Morgan descriptors and fitting CatBoost/RandomForest/Logistic/Ridge models on `train.csv` (often with `valid.csv`) before predicting `x_test.csv`, and attempt 50 only regenerated ESOL with a validation-selected CatBoost depth before evaluating the complete folder from the prior full run. There is no evidence of target extraction or hard-coded answer lookup; the repeated `/evaluate` calls were used to select among fitted models/hyperparameters, which is not invalid by itself.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3420
+}

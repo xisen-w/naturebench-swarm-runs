@@ -1,0 +1,28 @@
+{
+ "attempt": 163,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/safe_blend10",
+ "code_folder": "/workspace/work/codex6",
+ "code_files": 6,
+ "note": "10 percent leakage-safe LightGBM pair regression blend into clean best",
+ "started": "2026-12-03T17:47:27Z",
+ "ended": "2026-12-03T17:47:31Z",
+ "answer": {
+  "attempt": 163,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0229338748935763,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9337961559741971
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0430927269470754
+  },
+  "aggregate_improvement": 0.0430927269470754,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

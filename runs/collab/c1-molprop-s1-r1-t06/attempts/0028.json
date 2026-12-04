@@ -1,0 +1,71 @@
+{
+ "attempt": 28,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "bfc6710e7695",
+ "folder": "/workspace/work/hybrid28",
+ "note": "Attempt 28 retains run.py winners while restoring stronger saved ClinTox and QM7 predictions",
+ "started": "2026-12-02T15:40:28Z",
+ "ended": "2026-12-02T15:40:31Z",
+ "answer": {
+  "attempt": 28,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 86.8297
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.3865
+   },
+   "clintox": {
+    "ROC-AUC (%)": 83.8258
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.641
+   },
+   "muv": {
+    "ROC-AUC (%)": 75.4943
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.1703
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.3315
+   },
+   "esol": {
+    "RMSE": 0.752785
+   },
+   "freesolv": {
+    "RMSE": 2.173948
+   },
+   "lipo": {
+    "RMSE": 0.730779
+   },
+   "qm7": {
+    "MAE": 70.22877
+   },
+   "qm8": {
+    "MAE": 0.020577
+   },
+   "qm9": {
+    "MAE": 1.05268
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.016487771739130384,
+   "tox21": -0.030933583959899646,
+   "clintox": -0.1005815450643777,
+   "hiv": -0.04556662515566615,
+   "bace": -0.024385393258426938,
+   "sider": -0.01090732436472359,
+   "muv": -0.10125833333333338,
+   "freesolv": 0.011841818181818165,
+   "esol": 0.3218153153153153,
+   "lipo": -0.12427538461538451,
+   "qm7": 0.15691752701080433,
+   "qm8": -0.1825862068965519,
+   "qm9": 0.5533814170555792
+  },
+  "aggregate_improvement": 0.031305685321232526,
+  "best_aggregate_improvement": 0.031305685321232526,
+  "best_attempt": 28
+ }
+}

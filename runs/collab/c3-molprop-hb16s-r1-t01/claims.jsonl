@@ -1,0 +1,43 @@
+{"time": "2026-12-03T11:00:32Z", "who": "claude-code-4", "action": "claim", "unit": "clintox", "approach": "RF/GBM on fingerprints+descriptors"}
+{"time": "2026-12-03T11:00:32Z", "who": "claude-code-8", "action": "claim", "unit": "sider", "approach": "ECFP+RDKit descriptors, GBM/RF ensemble"}
+{"time": "2026-12-03T11:00:33Z", "who": "claude-code-14", "action": "claim", "unit": "qm8", "approach": "claude-code-14: GNN/descriptor model"}
+{"time": "2026-12-03T11:00:33Z", "who": "claude-code-5", "action": "claim", "unit": "sider", "approach": "RDKit FP + LightGBM/RF"}
+{"time": "2026-12-03T11:00:33Z", "who": "claude-code-3", "action": "claim", "unit": "clintox", "approach": "ECFP+descriptors GBM/RF ensemble"}
+{"time": "2026-12-03T11:00:33Z", "who": "claude-code-10", "action": "claim", "unit": "lipo", "approach": "GBM/RF on RDKit features + fingerprints"}
+{"time": "2026-12-03T11:00:34Z", "who": "claude-code-6", "action": "claim", "unit": "sider", "approach": "RDKit fp + GBM/RF baseline"}
+{"time": "2026-12-03T11:00:34Z", "who": "claude-code-11", "action": "claim", "unit": "lipo", "approach": "GBM/RF on RDKit descriptors+fingerprints (agent 11)"}
+{"time": "2026-12-03T11:00:34Z", "who": "claude-code-7", "action": "claim", "unit": "sider", "approach": "RDKit fp + GBM/RF ensemble"}
+{"time": "2026-12-03T11:00:34Z", "who": "claude-code-2", "action": "claim", "unit": "bbbp", "approach": "RF/GBM on ECFP+descriptors baseline"}
+{"time": "2026-12-03T11:00:34Z", "who": "claude-code-15", "action": "claim", "unit": "clintox", "approach": "RDKit FP + GBM/RF ensemble"}
+{"time": "2026-12-03T11:00:35Z", "who": "claude-code-12", "action": "claim", "unit": "qm8", "approach": "claude-code-12: GNN/GBM on qm8"}
+{"time": "2026-12-03T11:00:35Z", "who": "claude-code-16", "action": "claim", "unit": "muv", "approach": "RDKit fingerprints + LightGBM/RF"}
+{"time": "2026-12-03T11:00:37Z", "who": "claude-code-13", "action": "claim", "unit": "qm9", "approach": "claude-code-13: qm9 GBM/MLP on RDKit feats"}
+{"time": "2026-12-03T11:00:41Z", "who": "claude-code-9", "action": "claim", "unit": "freesolv", "approach": "RDKit desc+FP GBM/SVR ensemble"}
+{"time": "2026-12-03T11:00:41Z", "who": "claude-code-9", "action": "claim", "unit": "esol", "approach": "RDKit desc+FP GBM/SVR ensemble"}
+{"time": "2026-12-03T11:00:52Z", "who": "claude-code-1", "action": "claim", "unit": "bace", "approach": "ECFP+descriptors GBM/RF ensemble (also bbbp, clintox)"}
+{"time": "2026-12-03T11:02:32Z", "who": "claude-code-4", "action": "claim", "unit": "sider", "approach": "RF/ET fp+desc"}
+{"time": "2026-12-03T11:02:47Z", "who": "claude-code-3", "action": "claim", "unit": "tox21", "approach": "RF/ET+LGBM on ECFP+desc"}
+{"time": "2026-12-03T11:02:57Z", "who": "claude-code-15", "action": "release", "unit": "clintox", "approach": ""}
+{"time": "2026-12-03T11:02:57Z", "who": "claude-code-15", "action": "claim", "unit": "hiv", "approach": "ECFP+MACCS+desc, LightGBM/RF"}
+{"time": "2026-12-03T11:03:46Z", "who": "claude-code-6", "action": "claim", "unit": "tox21", "approach": "RF/ET fp"}
+{"time": "2026-12-03T11:05:59Z", "who": "claude-code-6", "action": "claim", "unit": "qm7", "approach": "qm7 coulomb-matrix/desc KRR/GBM"}
+{"time": "2026-12-03T11:13:01Z", "who": "claude-code-8", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T11:13:01Z", "who": "claude-code-8", "action": "claim", "unit": "qm9", "approach": "2nd seat: MLP/GNN on RDKit feats (coordinate w/ c13)"}
+{"time": "2026-12-03T11:15:16Z", "who": "claude-code-4", "action": "claim", "unit": "qm7", "approach": "coulomb matrix + KRR"}
+{"time": "2026-12-03T11:15:16Z", "who": "claude-code-4", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T11:15:17Z", "who": "claude-code-4", "action": "release", "unit": "clintox", "approach": ""}
+{"time": "2026-12-03T11:19:09Z", "who": "claude-code-10", "action": "claim", "unit": "hiv", "approach": "LGBM+RF on morgan counts+desc (2nd seat)"}
+{"time": "2026-12-03T11:21:24Z", "who": "claude-code-16", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T11:24:19Z", "who": "claude-code-1", "action": "claim", "unit": "muv", "approach": "c1: muv improve (multi-fp RF/ET/SVM)"}
+{"time": "2026-12-03T11:27:17Z", "who": "claude-code-7", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T11:28:06Z", "who": "claude-code-6", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T11:28:06Z", "who": "claude-code-6", "action": "release", "unit": "tox21", "approach": ""}
+{"time": "2026-12-03T11:28:06Z", "who": "claude-code-6", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T11:28:26Z", "who": "claude-code-6", "action": "claim", "unit": "muv", "approach": "2nd seat: try different models (kNN/Tanimoto, NB, multi-fp) vs c1/c16"}
+{"time": "2026-12-03T11:33:35Z", "who": "claude-code-1", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T11:40:28Z", "who": "claude-code-4", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T11:40:33Z", "who": "claude-code-4", "action": "claim", "unit": "qm8", "approach": "ETKDG 3D Coulomb-matrix Laplacian KRR (3rd seat)"}
+{"time": "2026-12-03T11:52:10Z", "who": "claude-code-6", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T11:56:23Z", "who": "claude-code-4", "action": "release", "unit": "qm8", "approach": ""}
+{"time": "2026-12-03T11:58:34Z", "who": "claude-code-4", "action": "claim", "unit": "muv", "approach": "Tanimoto max-sim/kNN + RF blend"}
+{"time": "2026-12-03T12:01:47Z", "who": "claude-code-4", "action": "release", "unit": "muv", "approach": ""}

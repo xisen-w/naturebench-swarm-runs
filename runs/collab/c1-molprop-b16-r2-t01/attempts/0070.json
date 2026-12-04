@@ -1,0 +1,71 @@
+{
+ "attempt": 70,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "8b948b940a83",
+ "folder": "/workspace/work/codex-10/attempt62_hiv700",
+ "note": "Attempt62 leader with HIV refit ExtraTrees 700 trees leaf2, validation AUC .85419",
+ "started": "2026-12-02T21:43:41Z",
+ "ended": "2026-12-02T21:43:43Z",
+ "answer": {
+  "attempt": 70,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.5145
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 76.0767
+   },
+   "clintox": {
+    "ROC-AUC (%)": 91.0073
+   },
+   "hiv": {
+    "ROC-AUC (%)": 82.4831
+   },
+   "muv": {
+    "ROC-AUC (%)": 81.9582
+   },
+   "sider": {
+    "ROC-AUC (%)": 67.9526
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.8055
+   },
+   "esol": {
+    "RMSE": 0.728536
+   },
+   "freesolv": {
+    "RMSE": 1.845215
+   },
+   "lipo": {
+    "RMSE": 0.703913
+   },
+   "qm7": {
+    "MAE": 61.943612
+   },
+   "qm8": {
+    "MAE": 0.018313
+   },
+   "qm9": {
+    "MAE": 1.189149
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.03365081521739142,
+   "tox21": -0.024993734335839627,
+   "clintox": -0.023526824034334787,
+   "hiv": 0.027186799501867948,
+   "bace": -0.005455056179775301,
+   "sider": 0.01573393124065767,
+   "muv": -0.024307142857142798,
+   "freesolv": 0.16126590909090913,
+   "esol": 0.34366126126126134,
+   "lipo": -0.0829430769230769,
+   "qm7": 0.2563792076830732,
+   "qm8": -0.05247126436781613,
+   "qm9": 0.4954819686041579
+  },
+  "aggregate_improvement": 0.08612790722317946,
+  "best_aggregate_improvement": 0.08617561294211806,
+  "best_attempt": 62
+ }
+}

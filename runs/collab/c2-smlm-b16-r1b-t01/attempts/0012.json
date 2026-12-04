@@ -1,0 +1,59 @@
+{
+ "attempt": 12,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "fdc7e109b609",
+ "folder": "/workspace/work/codex13/split5_raw6",
+ "note": "Scenario5 RF gate plus train-size component split, raw scenario6 DBSCAN, RF-gated scenario8",
+ "started": "2026-12-03T09:50:33Z",
+ "ended": "2026-12-03T09:59:15Z",
+ "answer": {
+  "attempt": 12,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.472386,
+    "IoU": 0.450325,
+    "JL_c": 0.662273,
+    "RMSE_N": 0.34996,
+    "AMI": 0.565845,
+    "ARI_c": 0.147086,
+    "ARI": 0.419775
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.641605,
+    "IoU": 0.591823,
+    "JL_c": 0.726989,
+    "RMSE_N": 0.597045,
+    "AMI": 0.700102,
+    "ARI_c": 0.629948,
+    "ARI": 0.653684
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.798774,
+    "IoU": 0.599893,
+    "JL_c": 0.539743,
+    "RMSE_N": 0.351403,
+    "AMI": 0.739425,
+    "ARI_c": 0.702077,
+    "ARI": 0.637197
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.793327,
+    "IoU": 0.671067,
+    "JL_c": 0.815136,
+    "RMSE_N": 0.281894,
+    "AMI": 0.831276,
+    "ARI_c": 0.880616,
+    "ARI": 0.816057
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.044184337349397536,
+   "scenario_8_blinking": -0.04907857142857141,
+   "scenario_5_blinking": -0.1993457627118644,
+   "scenario_6_blinking": -0.027871212121212196
+  },
+  "aggregate_improvement": -0.08011997090276139,
+  "best_aggregate_improvement": -0.023679552996268578,
+  "best_attempt": 5
+ }
+}

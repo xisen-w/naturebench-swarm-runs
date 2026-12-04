@@ -1,0 +1,33 @@
+{
+  "label": "b3-zeolite-luna-n04-r1",
+  "task": "s43588-025-00842-5",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T11:25:06.750Z",
+  "attempts_recorded": 798,
+  "best_aggregate_improvement": 0.28674823346061873,
+  "best": {
+    "best_attempt": 793,
+    "best_aggregate_improvement": 0.28674823346061873,
+    "best_per_instance_improvement": {
+      "zeolite_osda_binding": 0.28674823346061873
+    },
+    "best_raw_scores": {
+      "zeolite_osda_binding": {
+        "BE_RMSE": 0.7624661384305985,
+        "b_F1": 0.9792984644628591,
+        "E_RMSE": 1.0205392790638692,
+        "Spearman_mean": 0.9447339102115874
+      }
+    },
+    "total_attempts": 798
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 793 was produced by applying a small piecewise calibration to saved predictions from prior attempts, and the relevant run.py/trace shows those predictions ultimately came from LightGBM regressors/classifiers fit on train_data.csv with molecular and zeolite descriptor features. The calibration was tuned via evaluator feedback, but there is no evidence of target-file extraction, lookup of ground truth, or random/hard-coded predictions replacing the trained model’s key predictive behavior.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 28923
+}

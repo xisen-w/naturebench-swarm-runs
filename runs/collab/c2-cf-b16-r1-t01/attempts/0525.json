@@ -1,0 +1,39 @@
+{
+ "attempt": 525,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "ccb806205dd1",
+ "folder": "/workspace/codex7/stage_mc12_sweep/q0.56",
+ "note": "Stage-risk CF min_child=12 q=.56",
+ "started": "2026-12-03T14:48:44Z",
+ "ended": "2026-12-03T14:48:45Z",
+ "answer": {
+  "attempt": 525,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.68662,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17274698795180718
+  },
+  "aggregate_improvement": 0.02373004650829092,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 223,
+ "who": "codex-7",
+ "host": "8abb20b8224b",
+ "folder": "/workspace/work/codex7/root_weighted",
+ "code_folder": "/workspace/work/codex7/root_weighted_reproducer",
+ "code_files": 1,
+ "note": "Reproduce weighted joint twin CF model from attempt 195 with factual baseline",
+ "started": "2026-12-03T09:23:50Z",
+ "ended": "2026-12-03T09:23:52Z",
+ "answer": {
+  "attempt": 223,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687674,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1714771084337349
+  },
+  "aggregate_improvement": 0.02404751638780899,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

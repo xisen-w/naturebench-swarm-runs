@@ -1,0 +1,28 @@
+{
+ "attempt": 123,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/w10/output",
+ "code_folder": "/workspace/work/codex10/w10",
+ "code_files": 1,
+ "note": "10 percent power-target model blend",
+ "started": "2026-12-03T17:40:03Z",
+ "ended": "2026-12-03T17:40:06Z",
+ "answer": {
+  "attempt": 123,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0287893377549435,
+    "b_F1": 0.9308880255114119,
+    "E_RMSE": 1.2951342593102237,
+    "Spearman_mean": 0.9384721161683681
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03761521257722772
+  },
+  "aggregate_improvement": 0.03761521257722772,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

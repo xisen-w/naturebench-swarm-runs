@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-b16-r2-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T00:05:05.238Z",
+  "attempts_recorded": 173,
+  "best_aggregate_improvement": 0.09586505980424802,
+  "best": {
+    "best_attempt": 173,
+    "best_aggregate_improvement": 0.09586505980424802,
+    "best_per_instance_improvement": {
+      "bbbp": 0.035351902173913055,
+      "tox21": -0.009175438596491125,
+      "clintox": -0.023526824034334787,
+      "hiv": 0.02780697384806975,
+      "bace": 0.004111235955056139,
+      "sider": 0.04914200298953658,
+      "muv": -0.024307142857142798,
+      "freesolv": 0.16126590909090913,
+      "esol": 0.34366126126126134,
+      "lipo": -0.08228307692307689,
+      "qm7": 0.27156157262905156,
+      "qm8": -0.04408045977011497,
+      "qm9": 0.5367178616885873
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 89.3659
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 76.2019
+      },
+      "clintox": {
+        "ROC-AUC (%)": 91.0073
+      },
+      "hiv": {
+        "ROC-AUC (%)": 82.5329
+      },
+      "muv": {
+        "ROC-AUC (%)": 81.9582
+      },
+      "sider": {
+        "ROC-AUC (%)": 70.1876
+      },
+      "tox21": {
+        "ROC-AUC (%)": 79.0678
+      },
+      "esol": {
+        "RMSE": 0.728536
+      },
+      "freesolv": {
+        "RMSE": 1.845215
+      },
+      "lipo": {
+        "RMSE": 0.703484
+      },
+      "qm7": {
+        "MAE": 60.678921
+      },
+      "qm8": {
+        "MAE": 0.018167
+      },
+      "qm9": {
+        "MAE": 1.091956
+      }
+    },
+    "total_attempts": 173
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 173 was produced by copying the prior best attempt171 artifact and replacing only BACE with predictions from a script that loaded the provided train/valid/test files, fit ExtraTrees and SVC models on train+valid labels, and blended their test probabilities after validation screening. The trace also documents that the attempt171 components were validation-selected/refit model outputs (e.g. QM8 seed ensembles, Tox21 RF400, BBBP blend), with no evidence of test-label extraction or hard-coded answer lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 92268
+}

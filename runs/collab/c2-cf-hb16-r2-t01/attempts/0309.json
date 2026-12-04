@@ -1,0 +1,41 @@
+{
+ "attempt": 309,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/role_flag_shift/output",
+ "code_folder": "/workspace/work/codex9/role_flag_shift/code",
+ "code_files": 1,
+ "note": "Twin role-flag response model with validation-supported +0.02 CF threshold shift",
+ "started": "2026-12-03T14:41:58Z",
+ "ended": "2026-12-03T14:42:00Z",
+ "answer": {
+  "attempt": 309,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679348,
+    "Factual F1-Score": 0.636728
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18150843373493977
+  },
+  "aggregate_improvement": 0.021539685062507773,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

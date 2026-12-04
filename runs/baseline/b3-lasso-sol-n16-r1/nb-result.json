@@ -1,0 +1,36 @@
+{
+  "label": "b3-lasso-sol-n16-r1",
+  "task": "s41467-025-63412-3",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T20:25:07.974Z",
+  "attempts_recorded": 21,
+  "best_aggregate_improvement": 0.10359906276741694,
+  "best": {
+    "best_attempt": 21,
+    "best_aggregate_improvement": 0.10359906276741694,
+    "best_per_instance_improvement": {
+      "cyclase_peptide_pair": 0.12739571589627957,
+      "ubonodin_rnap_inhibition": 0.07980240963855431
+    },
+    "best_raw_scores": {
+      "cyclase_peptide_pair": {
+        "Accuracy": 1
+      },
+      "ubonodin_rnap_inhibition": {
+        "Pearson Correlation": 0.896236,
+        "Spearman Correlation": 0.874038,
+        "MAE": 1.022295
+      }
+    },
+    "total_attempts": 21
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 21 was assembled from previously generated fitted-model outputs (attempt 20) plus a newly trained low-count specialist component (`specialist_test.npy`), as shown by the trace constructing `preds=base+.4*np.where(mask,new-old,0)` before `nb-eval`; reusing earlier valid trained outputs is permitted. The final `run.py` and trace show the components are trained from the provided train/val data and supplied RODEO cores (CatBoost/neighborhood models, likelihood stack, GP subprocess), with later end-to-end verification reproducing attempt 21 rather than evidence of target extraction or hard-coded answers.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 16880
+}

@@ -1,0 +1,71 @@
+{
+ "attempt": 20,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "e6d5c9e66c05",
+ "folder": "/workspace/work/regmixfp1",
+ "note": "Add Morgan fingerprint CatBoost ESOL predictions to best per-instance model mix",
+ "started": "2026-12-02T13:53:10Z",
+ "ended": "2026-12-02T13:53:13Z",
+ "answer": {
+  "attempt": 20,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 89.5018
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.955
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.9634
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.5875
+   },
+   "muv": {
+    "ROC-AUC (%)": 78.1677
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.7645
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.535
+   },
+   "esol": {
+    "RMSE": 0.738352
+   },
+   "freesolv": {
+    "RMSE": 2.079006
+   },
+   "lipo": {
+    "RMSE": 0.776768
+   },
+   "qm7": {
+    "MAE": 74.740586
+   },
+   "qm8": {
+    "MAE": 0.020443
+   },
+   "qm9": {
+    "MAE": 1.484456
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.008763586956521685,
+   "tox21": -0.07850877192982457,
+   "clintox": -0.04545708154506448,
+   "hiv": -0.02132627646326266,
+   "bace": 0.005638202247191044,
+   "sider": -0.0169730941704037,
+   "muv": -0.0694321428571429,
+   "freesolv": 0.05499727272727274,
+   "esol": 0.3348180180180181,
+   "lipo": -0.1950276923076923,
+   "qm7": 0.10275406962785119,
+   "qm8": -0.1748850574712644,
+   "qm9": 0.3701926177344082
+  },
+  "aggregate_improvement": 0.01984819051181266,
+  "best_aggregate_improvement": 0.01984819051181266,
+  "best_attempt": 20
+ }
+}

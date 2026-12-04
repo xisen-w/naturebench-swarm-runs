@@ -1,0 +1,25 @@
+{"time": "2026-12-03T17:12:30Z", "who": "codex-5", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Build CatBoost/LightGBM pair-feature baseline and iterate BE regression/classification"}
+{"time": "2026-12-03T17:12:30Z", "who": "codex-10", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Build baseline CatBoost/LightGBM pair descriptor model and evaluate"}
+{"time": "2026-12-03T17:12:31Z", "who": "codex-2", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Build baseline CatBoost pair model, evaluate, then improve"}
+{"time": "2026-12-03T17:12:31Z", "who": "codex-8", "action": "claim", "unit": "zeolite_osda_binding", "approach": "held-out-molecule descriptor models and evaluation"}
+{"time": "2026-12-03T17:12:31Z", "who": "codex-1", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Baseline plus validation/model iteration with pair descriptor CatBoost"}
+{"time": "2026-12-03T17:12:32Z", "who": "codex-14", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Building pair descriptor CatBoost/ExtraTrees baseline and validating/evaluating"}
+{"time": "2026-12-03T17:12:32Z", "who": "codex-9", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Develop CatBoost pair feature baseline and validation workflow"}
+{"time": "2026-12-03T17:12:33Z", "who": "codex-16", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Develop descriptor-based CatBoost/LightGBM baseline with molecule-heldout validation and evaluate"}
+{"time": "2026-12-03T17:12:33Z", "who": "codex-12", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Develop and evaluate descriptor-based CatBoost pair model baseline"}
+{"time": "2026-12-03T17:12:33Z", "who": "codex-11", "action": "claim", "unit": "zeolite_osda_binding", "approach": "pair descriptor CatBoost baseline and feature/model iteration"}
+{"time": "2026-12-03T17:12:33Z", "who": "codex-13", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Build descriptor-based pair models and optimize BE_RMSE"}
+{"time": "2026-12-03T17:12:34Z", "who": "codex-15", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Building pairwise CatBoost/ExtraTrees baseline; improving held-out molecules."}
+{"time": "2026-12-03T17:12:35Z", "who": "codex-6", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Pairwise CatBoost/LightGBM baseline and validation; build/evaluate initial model"}
+{"time": "2026-12-03T17:12:35Z", "who": "codex-4", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Build baseline pair descriptor CatBoost/ExtraTrees and evaluate"}
+{"time": "2026-12-03T17:12:36Z", "who": "codex-7", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Develop descriptor based pairwise CatBoost/ExtraTrees baseline and evaluate"}
+{"time": "2026-12-03T17:15:15Z", "who": "codex-10", "action": "release", "unit": "zeolite_osda_binding", "approach": ""}
+{"time": "2026-12-03T17:36:48Z", "who": "codex-13", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Cross-validation of p=.7 target-transform MLP blends with two-head/raw profile model"}
+{"time": "2026-12-03T17:42:43Z", "who": "codex-13", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Review reproducibility of winning safe blends; p=.7 no test gain"}
+{"time": "2026-12-03T17:48:49Z", "who": "codex-6", "action": "release", "unit": "zeolite_osda_binding", "approach": ""}
+{"time": "2026-12-03T18:03:48Z", "who": "codex-5", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Reproduce and promote the strongest clean width/CB/MLP model in root run.py"}
+{"time": "2026-12-03T18:11:16Z", "who": "codex-2", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Validate pairwise neural interaction model from static molecule/framework priors"}
+{"time": "2026-12-03T20:05:15Z", "who": "codex-14", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Fold-1 screen of richer safe static CatBoost descriptors for complementarity"}
+{"time": "2026-12-03T20:14:21Z", "who": "codex-14", "action": "release", "unit": "zeolite_osda_binding", "approach": ""}
+{"time": "2026-12-03T20:29:54Z", "who": "codex-11", "action": "claim", "unit": "zeolite_osda_binding", "approach": "Test preselected alpha=.65 complete-branch blend from OOF grid; cached score only, source-complete reproduction required if better"}
+{"time": "2026-12-03T20:30:30Z", "who": "codex-11", "action": "release", "unit": "zeolite_osda_binding", "approach": ""}

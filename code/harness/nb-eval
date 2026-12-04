@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# nb-eval <folder> ["one line: what this attempt is"] [<code folder>]      (series c1, harness "units")
+# Scores the prediction files in <folder>. The Evaluation Service reads one folder for the whole team
+# (/workspace/output), so this command takes a lock, copies <folder> there, calls /evaluate and prints the JSON answer.
+# Every attempt is recorded in /workspace/.nb/attempts/ (answer + a copy of the files), and the source files of
+# <code folder> (default: the folder above <folder>) are kept in /workspace/.nb/code/<attempt>/ so the environment can
+# rebuild any unit's predictions from the code that made them.
+set -u
+src=${1:-}; note=${2:-}; code=${3:-}
+if [ -z "$src" ] || [ ! -d "$src" ]; then echo 'usage: nb-eval <folder with the prediction files> ["what this attempt is"] [<code folder>]' >&2; exit 2; fi
+src=$(cd "$src" && pwd)
+[ -z "$code" ] && code=$(dirname "$src")
+[ -d "$code" ] && code=$(cd "$code" && pwd) || code=''
+: "${EVAL_SERVICE_URL:?EVAL_SERVICE_URL is not set}" "${NB_EVAL_TOKEN:?NB_EVAL_TOKEN is not set}"
+box=/workspace/.nb; mkdir -p "$box/attempts" "$box/code" 2>/dev/null; chmod 777 "$box" "$box/attempts" "$box/code" 2>/dev/null
+exec 9>>"$box/lock"
+if ! flock -w 5400 9; then echo 'nb-eval: no turn within 90 minutes; try again' >&2; exit 3; fi
+if [ "$src" != /workspace/output ]; then
+  rm -rf /workspace/output && mkdir -p /workspace/output && cp -a "$src"/. /workspace/output/ || { echo 'nb-eval: could not copy the folder to /workspace/output' >&2; exit 4; }
+fi
+started=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+answer=$(curl -s -m 4000 -X POST "$EVAL_SERVICE_URL/evaluate" -H 'Content-Type: application/json' -d "{\"eval_token\": \"$NB_EVAL_TOKEN\"}")
+rc=$?
+NB_ANSWER=$answer NB_SRC=$src NB_CODE=$code NB_NOTE=$note NB_STARTED=$started NB_WHO=${NB_SEAT:-$(hostname)} python - "$box" <<'PY' 2>/dev/null
+import json, os, shutil, sys, time
+box = sys.argv[1]
+try: answer = json.loads(os.environ['NB_ANSWER'])
+except Exception: answer = {'unparsed': os.environ['NB_ANSWER'][:2000]}
+n = answer.get('attempt') if isinstance(answer, dict) else None
+name = f"{int(n):04d}" if isinstance(n, int) else f"x{int(time.time())}"
+src, code = os.environ['NB_SRC'], os.environ['NB_CODE']
+kept = []
+if code:
+    keep_ext = ('.py', '.sh', '.yaml', '.yml', '.json', '.toml', '.cfg', '.txt', '.md', '.ipynb', '.r', '.R', '.jl')
+    skip_dirs = {'__pycache__', '.git', 'node_modules', 'wandb', '.ipynb_checkpoints'}
+    total = 0
+    for root, dirs, files in os.walk(code):
+        dirs[:] = [d for d in dirs if d not in skip_dirs and not d.startswith('output') and os.path.join(root, d) != src
+                   and os.path.relpath(os.path.join(root, d), code).count(os.sep) < 4]
+        for f in files:
+            p = os.path.join(root, f)
+            if not f.endswith(keep_ext) or os.path.islink(p): continue
+            size = os.path.getsize(p)
+            if size > 2 * 1024 * 1024 or total + size > 50 * 1024 * 1024: continue
+            rel = os.path.relpath(p, code); dst = os.path.join(box, 'code', name, rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(p, dst); total += size; kept.append(rel)
+record = {'attempt': n, 'who': os.environ['NB_WHO'], 'host': os.uname().nodename, 'folder': src, 'code_folder': code, 'code_files': len(kept),
+          'note': os.environ['NB_NOTE'], 'started': os.environ['NB_STARTED'], 'ended': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'answer': answer}
+with open(os.path.join(box, 'attempts', name + '.json'), 'w') as f: json.dump(record, f, indent=1)
+size = sum(os.path.getsize(os.path.join(d, x)) for d, _, fs in os.walk('/workspace/output') for x in fs)
+if size <= 50 * 1024 * 1024: shutil.copytree('/workspace/output', os.path.join(box, 'attempts', name + '.output'), dirs_exist_ok=True)
+PY
+flock -u 9
+if [ $rc -ne 0 ] || [ -z "$answer" ]; then echo "nb-eval: the Evaluation Service did not answer (curl exit $rc)" >&2; exit 5; fi
+printf '%s\n' "$answer"

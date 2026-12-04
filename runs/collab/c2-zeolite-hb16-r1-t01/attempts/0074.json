@@ -1,0 +1,28 @@
+{
+ "attempt": 74,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/dualhead_repro",
+ "code_folder": "/workspace",
+ "code_files": 552,
+ "note": "Reproduce best dual-head multi-output neural model with in-script load head",
+ "started": "2026-12-03T17:30:10Z",
+ "ended": "2026-12-03T17:30:14Z",
+ "answer": {
+  "attempt": 74,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0279133885120626,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2602520061706812,
+    "Spearman_mean": 0.9312037986220488
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.038434622533150005
+  },
+  "aggregate_improvement": 0.038434622533150005,
+  "best_aggregate_improvement": 0.043115905341264096,
+  "best_attempt": 73
+ }
+}

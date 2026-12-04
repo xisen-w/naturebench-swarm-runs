@@ -1,0 +1,28 @@
+{
+ "attempt": 257,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/pairwise_nn/full_candidate/output",
+ "code_folder": "/workspace/work/codex2/pairwise_nn/full_candidate",
+ "code_files": 1,
+ "note": "Full-data PairNet blended 25% with affine root using five-fold OOF affine coefficients",
+ "started": "2026-12-03T18:31:36Z",
+ "ended": "2026-12-03T18:31:38Z",
+ "answer": {
+  "attempt": 257,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.01065162936265,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9492095763843259
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.054582198912394755
+  },
+  "aggregate_improvement": 0.054582198912394755,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

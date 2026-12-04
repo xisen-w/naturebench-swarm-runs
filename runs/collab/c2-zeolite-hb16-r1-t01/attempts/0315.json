@@ -1,0 +1,28 @@
+{
+ "attempt": 315,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/postcal307/output",
+ "code_folder": "/workspace/work/codex11/postcal307",
+ "code_files": 1,
+ "note": "Exploratory pooled train-OOF affine calibration of #307 BE predictions; map from matched four-seed/.30 final alpha=.50 OOF",
+ "started": "2026-12-03T20:35:43Z",
+ "ended": "2026-12-03T20:35:45Z",
+ "answer": {
+  "attempt": 315,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073482233112967,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9557751088728614
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05767238230935758
+  },
+  "aggregate_improvement": 0.05767238230935758,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

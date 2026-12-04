@@ -1,0 +1,28 @@
+{
+ "attempt": 254,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/intwidth15/output",
+ "code_folder": "/workspace/work/codex12/intwidth15",
+ "code_files": 1,
+ "note": "Interaction-CatBoost clean root with 15% width-profile blend, end-to-end",
+ "started": "2026-12-03T18:24:13Z",
+ "ended": "2026-12-03T18:24:15Z",
+ "answer": {
+  "attempt": 254,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.014288080679774,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3002405891591022,
+    "Spearman_mean": 0.9359083126464693
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05118046709095033
+  },
+  "aggregate_improvement": 0.05118046709095033,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

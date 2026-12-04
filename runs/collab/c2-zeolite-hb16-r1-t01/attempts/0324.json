@@ -1,0 +1,28 @@
+{
+ "attempt": 324,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/affine313/output",
+ "code_folder": "/workspace/work/codex12/affine313",
+ "code_files": 1,
+ "note": "Cached #313 post-blend affine OOF transfer probe; preserves auxiliary outputs",
+ "started": "2026-12-03T20:43:55Z",
+ "ended": "2026-12-03T20:43:57Z",
+ "answer": {
+  "attempt": 324,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0071420664230866,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9556473627493582
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.057865232532192126
+  },
+  "aggregate_improvement": 0.057865232532192126,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

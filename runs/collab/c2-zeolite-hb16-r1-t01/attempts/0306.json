@@ -1,0 +1,28 @@
+{
+ "attempt": 306,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/branch_blend303/out90",
+ "code_folder": "/workspace/work/codex1/branch_blend303",
+ "code_files": 1,
+ "note": "cached 90% complete calibrated #303 branch BE blend into #281; preserve auxiliary outputs",
+ "started": "2026-12-03T20:21:38Z",
+ "ended": "2026-12-03T20:21:40Z",
+ "answer": {
+  "attempt": 306,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.008444437582432,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9495062678861382
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05664692461886622
+  },
+  "aggregate_improvement": 0.05664692461886622,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 56,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/twohead_output",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 3,
+ "note": "four-seed neural dual head probability times conditional energy",
+ "started": "2026-12-03T17:28:09Z",
+ "ended": "2026-12-03T17:28:12Z",
+ "answer": {
+  "attempt": 56,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.027913380596756,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2602519989107648,
+    "Spearman_mean": 0.9312037986220488
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03843462993755284
+  },
+  "aggregate_improvement": 0.03843462993755284,
+  "best_aggregate_improvement": 0.03843462993755284,
+  "best_attempt": 56
+ }
+}

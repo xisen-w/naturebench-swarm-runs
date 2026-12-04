@@ -1,0 +1,46 @@
+{
+  "label": "b2-cf-luna-n04-r1",
+  "task": "s42256-023-00611-x",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T03:31:40.933Z",
+  "attempts_recorded": 346,
+  "best_aggregate_improvement": 0.026063480243230665,
+  "best": {
+    "best_attempt": 303,
+    "best_aggregate_improvement": 0.026063480243230665,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.1634132530120482
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.694367,
+        "Factual F1-Score": 0.64729
+      }
+    },
+    "total_attempts": 346
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 303 was produced by modifying a prior valid output with twin counterfactual predictions from a fitted CatBoost probability ensemble blended with a Gower KNN risk estimate computed from the provided training data, then applying a selected top-k cutoff (`z=.9*...best_twin_cf_prob + .1*...twin_gower_test`, `k=547`). The final `run.py`/`models.py` also shows the same genuine training pipeline: CatBoost models for semisynthetic and twin outcomes plus a training-label Gower KNN blend, with no evidence of test-label extraction or external answer lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 26100
+}

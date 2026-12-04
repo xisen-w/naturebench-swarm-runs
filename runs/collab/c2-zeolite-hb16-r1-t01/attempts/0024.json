@@ -1,0 +1,28 @@
+{
+ "attempt": 24,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/output",
+ "code_folder": "/workspace/work/codex12",
+ "code_files": 4,
+ "note": "Five-seed masked MLP profile ensemble; split heldout indicates slight gain over four seeds",
+ "started": "2026-12-03T17:23:40Z",
+ "ended": "2026-12-03T17:23:44Z",
+ "answer": {
+  "attempt": 24,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0315125609637075,
+    "b_F1": 0.9248906846737145,
+    "E_RMSE": 1.295849290865898,
+    "Spearman_mean": 0.9379388791301959
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03506776336416509
+  },
+  "aggregate_improvement": 0.03506776336416509,
+  "best_aggregate_improvement": 0.03519282304370976,
+  "best_attempt": 22
+ }
+}

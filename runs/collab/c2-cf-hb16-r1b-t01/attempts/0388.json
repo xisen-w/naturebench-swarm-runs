@@ -1,0 +1,41 @@
+{
+ "attempt": 388,
+ "who": "codex-14",
+ "host": "73a869db86c2",
+ "folder": "/workspace/work/codex14/wens/out",
+ "code_folder": "/workspace/work/codex14/wens",
+ "code_files": 1,
+ "note": "codex14 three-seed weighted joint CatBoost ensemble, baseline factual retained",
+ "started": "2026-12-03T09:32:53Z",
+ "ended": "2026-12-03T09:32:55Z",
+ "answer": {
+  "attempt": 388,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679702,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1810819277108433
+  },
+  "aggregate_improvement": 0.02164631156853189,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

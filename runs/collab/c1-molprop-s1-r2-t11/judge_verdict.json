@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT (attempt 14) was assembled from earlier outputs produced by valid fitted models: attempt 4 used validation-selected Morgan-fingerprint SVC/logistic models, and attempts 11/13 used RDKit descriptor/fingerprint LightGBM/ExtraTrees models trained on train+valid data. The trace shows the agent discovered the canvasUID identifier leakage in attempt 6, excluded it, and attempt 14 uses the clean BACE/HIV fingerprint outputs rather than the leaked descriptor model.",
+ "model": "gpt-5.5"
+}

@@ -1,0 +1,81 @@
+{
+ "attempt": 1,
+ "who": "b7c7c0021041",
+ "host": "b7c7c0021041",
+ "folder": "/workspace/work/claude-code-2/out",
+ "note": "claude-code-2 qm7/8/9 count-feature ridge+lgbm only",
+ "started": "2026-12-03T09:22:52Z",
+ "ended": "2026-12-03T09:22:54Z",
+ "answer": {
+  "attempt": 1,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/bace/output.csv"
+   },
+   "bbbp": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/bbbp/output.csv"
+   },
+   "clintox": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/clintox/output.csv"
+   },
+   "hiv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/hiv/output.csv"
+   },
+   "muv": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/muv/output.csv"
+   },
+   "sider": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/sider/output.csv"
+   },
+   "tox21": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/tox21/output.csv"
+   },
+   "esol": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/esol/output.csv"
+   },
+   "freesolv": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/freesolv/output.csv"
+   },
+   "lipo": {
+    "RMSE": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c3-molprop-b16s-r1b-t01/workspace/output/lipo/output.csv"
+   },
+   "qm7": {
+    "MAE": 65.74219
+   },
+   "qm8": {
+    "MAE": 0.019897
+   },
+   "qm9": {
+    "MAE": 9.517805
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -1.0,
+   "tox21": -1.0,
+   "clintox": -1.0,
+   "hiv": -1.0,
+   "bace": -1.0,
+   "sider": -1.0,
+   "muv": -1.0,
+   "freesolv": -1.0,
+   "esol": -1.0,
+   "lipo": -1.0,
+   "qm7": 0.21077803121248503,
+   "qm8": -0.14350574712643693,
+   "qm9": -3.038101400084853
+  },
+  "aggregate_improvement": -0.9977560858460619,
+  "best_aggregate_improvement": -0.9977560858460619,
+  "best_attempt": 1
+ }
+}

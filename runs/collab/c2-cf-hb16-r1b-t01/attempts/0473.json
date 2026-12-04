@@ -1,0 +1,41 @@
+{
+ "attempt": 473,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/factor_out",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 20,
+ "note": "pair death-count and discordance-direction CatBoost factorization, CF threshold .375",
+ "started": "2026-12-03T09:48:19Z",
+ "ended": "2026-12-03T09:48:20Z",
+ "answer": {
+  "attempt": 473,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.671741,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19067349397590352
+  },
+  "aggregate_improvement": 0.019248420002266835,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

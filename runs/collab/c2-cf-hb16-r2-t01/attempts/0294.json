@@ -1,0 +1,41 @@
+{
+ "attempt": 294,
+ "who": "codex-6",
+ "host": "49defa198837",
+ "folder": "/workspace/work/codex-6/mvs_full/output",
+ "code_folder": "/workspace/work/codex-6/mvs_full/code",
+ "code_files": 1,
+ "note": "CatBoost MVS bootstrap mvs_reg=5 with current 30 percent ET blend and Uy thresholds",
+ "started": "2026-12-03T14:30:18Z",
+ "ended": "2026-12-03T14:30:20Z",
+ "answer": {
+  "attempt": 294,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680141,
+    "Factual F1-Score": 0.65004
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18055301204819274
+  },
+  "aggregate_improvement": 0.02177854048419453,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

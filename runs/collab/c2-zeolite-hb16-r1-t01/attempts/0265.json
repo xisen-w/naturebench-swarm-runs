@@ -1,0 +1,28 @@
+{
+ "attempt": 265,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/pairensemble20_out",
+ "code_folder": "/workspace/work/codex3/pairensemble20_repro",
+ "code_files": 1,
+ "note": "Matched fixed-12 two-seed PairNet 20% blend on #252 width25 base with OOF affine",
+ "started": "2026-12-03T18:49:16Z",
+ "ended": "2026-12-03T18:49:18Z",
+ "answer": {
+  "attempt": 265,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0087085002528255,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9494021103614777
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05639990621812386
+  },
+  "aggregate_improvement": 0.05639990621812386,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

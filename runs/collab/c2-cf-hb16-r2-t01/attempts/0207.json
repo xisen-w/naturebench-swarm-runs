@@ -1,0 +1,41 @@
+{
+ "attempt": 207,
+ "who": "codex-5",
+ "host": "073c532a880a",
+ "folder": "/workspace/work/codex5/tlearnerblend_full/output",
+ "code_folder": "/workspace/work/codex5/tlearnerblend_full",
+ "code_files": 1,
+ "note": "25 percent T-learner blend with RS3.5 pooled outcome model",
+ "started": "2026-12-03T13:50:57Z",
+ "ended": "2026-12-03T13:50:59Z",
+ "answer": {
+  "attempt": 207,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686673,
+    "Factual F1-Score": 0.644641
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17268313253012046
+  },
+  "aggregate_improvement": 0.0237460103637126,
+  "best_aggregate_improvement": 0.02444299831551984,
+  "best_attempt": 142
+ }
+}

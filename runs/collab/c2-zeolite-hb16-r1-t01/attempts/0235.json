@@ -1,0 +1,28 @@
+{
+ "attempt": 235,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/full_interaction/output",
+ "code_folder": "/workspace/work/codex10/full_interaction",
+ "code_files": 1,
+ "note": "Safe CatBoost with physical pore-fit interactions in clean neural ensemble",
+ "started": "2026-12-03T18:11:13Z",
+ "ended": "2026-12-03T18:11:17Z",
+ "answer": {
+  "attempt": 235,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0142980506376071,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3002405891591022,
+    "Spearman_mean": 0.9361303212942661
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.051171140657055955
+  },
+  "aggregate_improvement": 0.051171140657055955,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "attempt": 39,
+ "who": "codex-3",
+ "host": "6e8181a22646",
+ "folder": "/workspace/work/codex3/s5_kmeans_only_output",
+ "code_folder": "/workspace/work/codex3/s5_kmeans",
+ "code_files": 1,
+ "note": "S5 DBSCAN34/35, split components >180 with KMeans target size 80",
+ "started": "2026-12-03T10:06:36Z",
+ "ended": "2026-12-03T10:11:44Z",
+ "answer": {
+  "attempt": 39,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.52781,
+    "IoU": 0.482864,
+    "JL_c": 0.646452,
+    "RMSE_N": 0.637732,
+    "AMI": 0.58954,
+    "ARI_c": 0.198655,
+    "ARI": 0.418912
+   },
+   "scenario_6_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_6_blinking"
+   },
+   "scenario_8_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_8_blinking"
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": null,
+    "IoU": null,
+    "JL_c": null,
+    "RMSE_N": null,
+    "AMI": null,
+    "ARI_c": null,
+    "ARI": null,
+    "error": "Validation: Output directory not found: /home/operator/nb/runs/c2-smlm-hb16-r1b-t01/workspace/output/scenario_8_no_blinking"
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -1.0,
+   "scenario_8_blinking": -1.0,
+   "scenario_5_blinking": -0.1054067796610169,
+   "scenario_6_blinking": -1.0
+  },
+  "aggregate_improvement": -0.7763516949152542,
+  "best_aggregate_improvement": 0.1341085381366983,
+  "best_attempt": 36
+ }
+}

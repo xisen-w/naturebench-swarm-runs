@@ -1,0 +1,41 @@
+{
+ "attempt": 46,
+ "who": "codex-5",
+ "host": "f344ffc0b57b",
+ "folder": "/workspace/work/codex5/direct_out",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 8,
+ "note": "paired CatBoost direct factual/counterfactual treatment mapping instead of conditional swap",
+ "started": "2026-12-03T09:17:04Z",
+ "ended": "2026-12-03T09:17:06Z",
+ "answer": {
+  "attempt": 46,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679965,
+    "Factual F1-Score": 0.646531
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18076506024096375
+  },
+  "aggregate_improvement": 0.021725528436001777,
+  "best_aggregate_improvement": 0.02201619108660418,
+  "best_attempt": 45
+ }
+}

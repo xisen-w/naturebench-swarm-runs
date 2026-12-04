@@ -1,0 +1,28 @@
+{
+ "attempt": 196,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/catweight0.180",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 15,
+ "note": "Test 18% static CatBoost weight near the best 17.5% result",
+ "started": "2026-12-03T17:54:37Z",
+ "ended": "2026-12-03T17:54:40Z",
+ "answer": {
+  "attempt": 196,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.015360671522057,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9341885930849217
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05017710802426854
+  },
+  "aggregate_improvement": 0.05017710802426854,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

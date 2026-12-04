@@ -1,0 +1,41 @@
+{
+ "attempt": 408,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/feat20_34_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 24,
+ "note": "Weighted joint CatBoost with top-20 feature selection; cutoff .34",
+ "started": "2026-12-03T09:36:05Z",
+ "ended": "2026-12-03T09:36:06Z",
+ "answer": {
+  "attempt": 408,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673629,
+    "Factual F1-Score": 0.647011
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1883987951807228
+  },
+  "aggregate_improvement": 0.019817094701062014,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

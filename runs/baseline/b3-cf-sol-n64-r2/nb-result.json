@@ -1,0 +1,46 @@
+{
+  "label": "b3-cf-sol-n64-r2",
+  "task": "s42256-023-00611-x",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T13:20:38.291Z",
+  "attempts_recorded": 78,
+  "best_aggregate_improvement": 0.025545709158893343,
+  "best": {
+    "best_attempt": 77,
+    "best_aggregate_improvement": 0.025545709158893343,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.1654843373493975
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.692648,
+        "Factual F1-Score": 0.639936
+      }
+    },
+    "total_attempts": 78
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 77 was produced by the integrated run.py pipeline using trained models: semisynthetic instances fit HistGradientBoostingClassifier on train factual/counterfactual labels, and twin_mortality imports subsample.predict, which calls discordance.choose/predict_probabilities and average_fit to fit logistic models and CV-selected thresholds from the training data. The trace around attempt 77 shows the subsample-averaged predictor was generated and evaluated, then many replays matched it byte-for-byte; there is no evidence of test-target extraction, hardcoded answer lookup, or per-row evaluator probing.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 22609
+}

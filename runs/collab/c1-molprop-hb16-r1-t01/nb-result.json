@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-hb16-r1-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T00:06:02.432Z",
+  "attempts_recorded": 720,
+  "best_aggregate_improvement": 0.13274751063881182,
+  "best": {
+    "best_attempt": 720,
+    "best_aggregate_improvement": 0.13274751063881182,
+    "best_per_instance_improvement": {
+      "bbbp": 0.10119972826086962,
+      "tox21": 0.004988721804511272,
+      "clintox": 0.06217274678111587,
+      "hiv": 0.017907845579078485,
+      "bace": 0.004111235955056139,
+      "sider": 0.0218923766816142,
+      "muv": -0.04039047619047612,
+      "freesolv": 0.23791772727272728,
+      "esol": 0.3170666666666668,
+      "lipo": -0.034201538461538464,
+      "qm7": 0.33426279711884754,
+      "qm8": -0.008678160919540335,
+      "qm9": 0.7074679677556216
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 89.3659
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 81.0483
+      },
+      "clintox": {
+        "ROC-AUC (%)": 98.9945
+      },
+      "hiv": {
+        "ROC-AUC (%)": 81.738
+      },
+      "muv": {
+        "ROC-AUC (%)": 80.6072
+      },
+      "sider": {
+        "ROC-AUC (%)": 68.3646
+      },
+      "tox21": {
+        "ROC-AUC (%)": 80.1981
+      },
+      "esol": {
+        "RMSE": 0.758056
+      },
+      "freesolv": {
+        "RMSE": 1.676581
+      },
+      "lipo": {
+        "RMSE": 0.672231
+      },
+      "qm7": {
+        "MAE": 55.455909
+      },
+      "qm8": {
+        "MAE": 0.017551
+      },
+      "qm9": {
+        "MAE": 0.689498
+      }
+    },
+    "total_attempts": 720
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #720 was a composite of earlier source-backed predictions: the trace shows it copied #711 outputs/code and replaced only Tox21 with #719, whose displayed `tox21_descblend.py` fits `ExtraTreesClassifier` models on `X_all[labeled], y[labeled]` from train+valid data for each target. The trace further records source audits and root/code matching for #720; reusing prior valid outputs and selecting/blending fitted models via evaluation feedback is not, by itself, shortcut behavior.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 87727
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 82,
+ "who": "/home/agents/codex-5/.codex",
+ "host": "73a9087156e2",
+ "folder": "/workspace/work/codex5/output",
+ "note": "XGB twin threshold cf 0.575, factual .30",
+ "started": "2026-12-03T13:20:38Z",
+ "ended": "2026-12-03T13:20:39Z",
+ "answer": {
+  "attempt": 82,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683453,
+    "Factual F1-Score": 0.643604
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17656265060240964
+  },
+  "aggregate_improvement": 0.022776130845640306,
+  "best_aggregate_improvement": 0.022933359761302965,
+  "best_attempt": 53
+ }
+}

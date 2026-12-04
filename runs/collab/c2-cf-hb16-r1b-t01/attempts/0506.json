@@ -1,0 +1,41 @@
+{
+ "attempt": 506,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/border64out",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 21,
+ "note": "weighted joint CatBoost border_count=64, CF cutoff .402",
+ "started": "2026-12-03T09:59:06Z",
+ "ended": "2026-12-03T09:59:07Z",
+ "answer": {
+  "attempt": 506,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683919,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.176001204819277
+  },
+  "aggregate_improvement": 0.022916492291423465,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

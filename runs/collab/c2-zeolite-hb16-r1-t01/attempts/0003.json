@@ -1,0 +1,28 @@
+{
+ "attempt": 3,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/output",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 5,
+ "note": "Morgan Tanimoto nearest-neighbor framework-wise transfer",
+ "started": "2026-12-03T17:16:02Z",
+ "ended": "2026-12-03T17:16:05Z",
+ "answer": {
+  "attempt": 3,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 2.075252660943049,
+    "b_F1": 0.9148264078339029,
+    "E_RMSE": 2.1842355072876214,
+    "Spearman_mean": 0.8934826675035709
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.9413027698251162
+  },
+  "aggregate_improvement": -0.9413027698251162,
+  "best_aggregate_improvement": -0.9413027698251162,
+  "best_attempt": 3
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 28 was the attempt20 pipeline plus codex44’s isolated scenario_8_blinking local-split candidate; the trace describes it as a DBSCAN-based split candidate with training/LOFO support, and later messages confirm current run.py reproduced attempt28 byte-for-byte across all 188 outputs. The final/run trace shows real data-driven algorithms (DBSCAN parameter sweeps/LOFO, ExtraTrees classifiers trained on the labeled training FOVs, Gaussian refinement), with no evidence of target extraction, hardcoded test answers, or random/trivial outputs.",
+ "model": "gpt-5.5"
+}

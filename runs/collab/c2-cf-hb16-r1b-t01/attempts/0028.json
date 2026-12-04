@@ -1,0 +1,41 @@
+{
+ "attempt": 28,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/fulloutput",
+ "code_folder": "/workspace/codex13",
+ "code_files": 6,
+ "note": "codex13 paired CatBoost factual threshold .28, CF threshold .30",
+ "started": "2026-12-03T09:15:25Z",
+ "ended": "2026-12-03T09:15:27Z",
+ "answer": {
+  "attempt": 28,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 0.998724,
+    "Factual F1-Score": 0.999213
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676522,
+    "Factual F1-Score": 0.643312
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12456254926247037,
+   "twin_mortality": -0.1849132530120482
+  },
+  "aggregate_improvement": 0.020329286458746917,
+  "best_aggregate_improvement": 0.021389986267327056,
+  "best_attempt": 26
+ }
+}

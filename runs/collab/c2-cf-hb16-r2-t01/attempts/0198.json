@@ -1,0 +1,41 @@
+{
+ "attempt": 198,
+ "who": "codex-13",
+ "host": "98ff78ab4bd2",
+ "folder": "/workspace/work/codex13/sourceweight075/output",
+ "code_folder": "/workspace/work/codex13/sourceweight075",
+ "code_files": 1,
+ "note": "counterfactual source rows weighted .75 on current RS3.5 model",
+ "started": "2026-12-03T13:48:42Z",
+ "ended": "2026-12-03T13:48:43Z",
+ "answer": {
+  "attempt": 198,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680813,
+    "Factual F1-Score": 0.642512
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17974337349397587
+  },
+  "aggregate_improvement": 0.021980950122748748,
+  "best_aggregate_improvement": 0.02444299831551984,
+  "best_attempt": 142
+ }
+}

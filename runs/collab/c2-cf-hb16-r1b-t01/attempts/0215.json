@@ -1,0 +1,41 @@
+{
+ "attempt": 215,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/repro_best",
+ "code_folder": "/workspace",
+ "code_files": 1616,
+ "note": "verify root best run: 800-iteration joint twin CatBoost, cutoff .355",
+ "started": "2026-12-03T09:23:28Z",
+ "ended": "2026-12-03T09:23:30Z",
+ "answer": {
+  "attempt": 215,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687674,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1714771084337349
+  },
+  "aggregate_improvement": 0.02404751638780899,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

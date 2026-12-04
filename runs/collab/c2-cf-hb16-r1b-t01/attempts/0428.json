@@ -1,0 +1,41 @@
+{
+ "attempt": 428,
+ "who": "codex-7",
+ "host": "8abb20b8224b",
+ "folder": "/workspace/work/codex7/rsm09",
+ "code_folder": "/workspace/work/codex7/rsm09",
+ "code_files": 1,
+ "note": "Weighted joint CatBoost rsm=.9, validation cutoff .32",
+ "started": "2026-12-03T09:38:27Z",
+ "ended": "2026-12-03T09:38:29Z",
+ "answer": {
+  "attempt": 428,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682472,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17774457831325302
+  },
+  "aggregate_improvement": 0.02248064891792946,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

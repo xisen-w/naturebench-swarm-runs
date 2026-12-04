@@ -1,0 +1,28 @@
+{
+ "attempt": 10,
+ "who": "codex-8",
+ "host": "1fd8ec787ad5",
+ "folder": "/workspace/work/codex8/output",
+ "code_folder": "/workspace/work/codex8",
+ "code_files": 4,
+ "note": "five split numeric molecule-profile Ridge ensemble",
+ "started": "2026-12-03T17:19:27Z",
+ "ended": "2026-12-03T17:19:31Z",
+ "answer": {
+  "attempt": 10,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.2326130041682957,
+    "b_F1": 0.8616547755744495,
+    "E_RMSE": 1.5050296123936806,
+    "Spearman_mean": 0.9271935259565001
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.15305238930617
+  },
+  "aggregate_improvement": -0.15305238930617,
+  "best_aggregate_improvement": 0.0196327663323177,
+  "best_attempt": 8
+ }
+}

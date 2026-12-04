@@ -1,0 +1,41 @@
+{
+ "attempt": 241,
+ "who": "codex-5",
+ "host": "f344ffc0b57b",
+ "folder": "/workspace/work/codex5/weighted15/output",
+ "code_folder": "/workspace/work/codex5/weighted15",
+ "code_files": 1,
+ "note": "joint CatBoost counterfactual-positive class weight 1.5 with heldout-selected threshold .36",
+ "started": "2026-12-03T09:24:55Z",
+ "ended": "2026-12-03T09:24:56Z",
+ "answer": {
+  "attempt": 241,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678511,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1825168674698795
+  },
+  "aggregate_improvement": 0.021287576628772842,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

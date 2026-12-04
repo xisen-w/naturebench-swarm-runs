@@ -1,0 +1,39 @@
+{
+ "attempt": 334,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "7d3de2a5ed60",
+ "folder": "/workspace/work/codex8/factual_q_sweep/q_0.298900",
+ "note": "factual cutoff 0.2989 fine threshold probe",
+ "started": "2026-12-03T14:16:10Z",
+ "ended": "2026-12-03T14:16:11Z",
+ "answer": {
+  "attempt": 334,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691743,
+    "Factual F1-Score": 0.649038
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1665746987951807
+  },
+  "aggregate_improvement": 0.025273118797447543,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

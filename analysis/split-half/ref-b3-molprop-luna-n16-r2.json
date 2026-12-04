@@ -1,0 +1,75 @@
+{
+ "arm": "b3-molprop-luna-n16-r2",
+ "runs": [
+  "b3-molprop-luna-n16-r2"
+ ],
+ "attempts_with_files": 222,
+ "excluded": 0,
+ "exclude": {
+  "who": [],
+  "note": null
+ },
+ "unique_predictions_per_unit": {
+  "bace": 22,
+  "bbbp": 15,
+  "clintox": 4,
+  "hiv": 29,
+  "muv": 8,
+  "sider": 13,
+  "tox21": 21,
+  "esol": 7,
+  "freesolv": 6,
+  "lipo": 7,
+  "qm7": 24,
+  "qm8": 8,
+  "qm9": 14
+ },
+ "best_single_full": 0.1105,
+ "merged_full": 0.1105,
+ "single_half": 0.1102,
+ "merged_half": 0.0939,
+ "merge_gain_half": -0.0163,
+ "merge_gain_half_sd": 0.0219,
+ "splits": 40,
+ "unit_owner_share": {
+  "bace": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "bbbp": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "clintox": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "hiv": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "muv": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "sider": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "tox21": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "esol": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "freesolv": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "lipo": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "qm7": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "qm8": {
+   "b3-molprop-luna-n16-r2": 1.0
+  },
+  "qm9": {
+   "b3-molprop-luna-n16-r2": 1.0
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 236,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/blend_output",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 15,
+ "note": "blend weighted and unweighted 800-tree joint CatBoost probabilities, cutoff .37",
+ "started": "2026-12-03T09:24:34Z",
+ "ended": "2026-12-03T09:24:36Z",
+ "answer": {
+  "attempt": 236,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683287,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17676265060240962
+  },
+  "aggregate_improvement": 0.022726130845640312,
+  "best_aggregate_improvement": 0.02404751638780899,
+  "best_attempt": 195
+ }
+}

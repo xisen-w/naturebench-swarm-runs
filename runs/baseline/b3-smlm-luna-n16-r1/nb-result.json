@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-luna-n16-r1",
+  "task": "s41467-025-65557-7",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T15:27:41.265Z",
+  "attempts_recorded": 42,
+  "best_aggregate_improvement": 0.015494953349608015,
+  "best": {
+    "best_attempt": 41,
+    "best_aggregate_improvement": 0.015494953349608015,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.01592048192771078,
+      "scenario_8_blinking": 0.019558333333333365,
+      "scenario_5_blinking": 0.04838135593220346,
+      "scenario_6_blinking": 0.009960606060606014
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.618545,
+        "IoU": 0.572114,
+        "JL_c": 0.540967,
+        "RMSE_N": 1.559008,
+        "AMI": 0.605469,
+        "ARI_c": 0.448323,
+        "ARI": 0.3638
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.666574,
+        "IoU": 0.626057,
+        "JL_c": 0.710133,
+        "RMSE_N": 0.724492,
+        "AMI": 0.710645,
+        "ARI_c": 0.681901,
+        "ARI": 0.647023
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.856429,
+        "IoU": 0.60255,
+        "JL_c": 0.521133,
+        "RMSE_N": 0.329534,
+        "AMI": 0.734975,
+        "ARI_c": 0.83455,
+        "ARI": 0.55622
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.816786,
+        "IoU": 0.710792,
+        "JL_c": 0.87922,
+        "RMSE_N": 0.211534,
+        "AMI": 0.845085,
+        "ARI_c": 0.92361,
+        "ARI": 0.826833
+      }
+    },
+    "total_attempts": 42
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 41 was produced by an algorithmic clustering pipeline: the trace shows codex7 staged a DBSCAN-seeded 20-Gaussian plus uniform-background no-blink overlay after train LOO selection of sigma/background settings, while the other scenarios reused the validated attempt35 DBSCAN outputs. There is no evidence of target extraction or lookup; final run.py reproduces the same DBSCAN/mixing-based predictions from coordinates rather than copying ground truth.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 74497
+}

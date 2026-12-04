@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r2-t07",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T19:57:48.478Z",
+  "attempts_recorded": 17,
+  "best_aggregate_improvement": 0.035309991586875804,
+  "best": {
+    "best_attempt": 17,
+    "best_aggregate_improvement": 0.035309991586875804,
+    "best_per_instance_improvement": {
+      "bbbp": 0.025403532608695774,
+      "tox21": -0.03225187969924815,
+      "clintox": -0.019815450643776843,
+      "hiv": -0.032630136986301336,
+      "bace": -0.015632584269662932,
+      "sider": 0.02102840059790717,
+      "muv": -0.031697619047619016,
+      "freesolv": -0.1582295454545454,
+      "esol": 0.30730090090090095,
+      "lipo": -0.1270230769230769,
+      "qm7": 0.1537387274909963,
+      "qm8": -0.07304597701149433,
+      "qm9": 0.44188459906661015
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.6087
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 75.4697
+      },
+      "clintox": {
+        "ROC-AUC (%)": 91.3532
+      },
+      "hiv": {
+        "ROC-AUC (%)": 77.6798
+      },
+      "muv": {
+        "ROC-AUC (%)": 81.3374
+      },
+      "sider": {
+        "ROC-AUC (%)": 68.3068
+      },
+      "tox21": {
+        "ROC-AUC (%)": 77.2263
+      },
+      "esol": {
+        "RMSE": 0.768896
+      },
+      "freesolv": {
+        "RMSE": 2.548105
+      },
+      "lipo": {
+        "RMSE": 0.732565
+      },
+      "qm7": {
+        "MAE": 70.493564
+      },
+      "qm8": {
+        "MAE": 0.018671
+      },
+      "qm9": {
+        "MAE": 1.315478
+      }
+    },
+    "total_attempts": 17
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 17 was produced by trained molecular models: the trace shows `run.py` building RDKit Morgan/descriptor features and fitting XGBoost/CatBoost/SVC models on `train.csv`/`valid.csv`, with prior valid outputs reused and blended for BACE/BBBP. The final blending in `final_blends90` combined predictions from earlier fitted models, and there is no evidence of target extraction, hard-coded answers, external benchmark lookup, or random/trivial outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3397
+}

@@ -1,0 +1,44 @@
+{
+ "attempt": 6,
+ "who": "codex-7",
+ "host": "8abb20b8224b",
+ "folder": "/workspace/work/codex7/output",
+ "code_folder": "/workspace/work/codex7",
+ "code_files": 3,
+ "note": "CatBoost fits semisynthetic heparin outcomes from latent and treatment features",
+ "started": "2026-12-03T09:11:44Z",
+ "ended": "2026-12-03T09:11:45Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/german_credit/predictions.csv"
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/ist_aspirin/predictions.csv"
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 0.998724,
+    "Factual F1-Score": 0.999213
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/twin_mortality/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": -1.0,
+   "ist_aspirin": -1.0,
+   "ist_heparin": 0.12456254926247037,
+   "twin_mortality": -1.0
+  },
+  "aggregate_improvement": -0.7188593626843824,
+  "best_aggregate_improvement": 0.021030792482843307,
+  "best_attempt": 5
+ }
+}

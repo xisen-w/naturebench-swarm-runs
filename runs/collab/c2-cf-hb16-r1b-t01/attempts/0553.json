@@ -1,0 +1,41 @@
+{
+ "attempt": 553,
+ "who": "codex-7",
+ "host": "8abb20b8224b",
+ "folder": "/workspace/work/codex7/ohe_joint_output",
+ "code_folder": "/workspace/work/codex7",
+ "code_files": 51,
+ "note": "Weighted joint CatBoost with one-hot indicators for low-cardinality covariates plus raw features; CF cutoff .402",
+ "started": "2026-12-03T10:17:27Z",
+ "ended": "2026-12-03T10:17:28Z",
+ "answer": {
+  "attempt": 553,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678406,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1826433734939759
+  },
+  "aggregate_improvement": 0.021255950122748737,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

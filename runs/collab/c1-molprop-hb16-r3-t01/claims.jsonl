@@ -1,0 +1,181 @@
+{"time": "2026-12-03T00:05:51Z", "who": "codex-2", "action": "claim", "unit": "qm7", "approach": "Morgan fingerprints + RDKit descriptors, validate regressors"}
+{"time": "2026-12-03T00:05:51Z", "who": "codex-10", "action": "claim", "unit": "bace", "approach": "Morgan fingerprints with RF/SVM validation"}
+{"time": "2026-12-03T00:05:51Z", "who": "codex-10", "action": "claim", "unit": "bbbp", "approach": "Morgan fingerprints with RF/SVM validation"}
+{"time": "2026-12-03T00:05:51Z", "who": "codex-1", "action": "claim", "unit": "freesolv", "approach": "RDKit Morgan + descriptors regression; tune validation"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-4", "action": "claim", "unit": "esol", "approach": "RDKit fingerprints and molecular descriptors; tune regressors on validation"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-4", "action": "claim", "unit": "freesolv", "approach": "RDKit fingerprints and molecular descriptors; tune regressors on validation"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-4", "action": "claim", "unit": "lipo", "approach": "RDKit fingerprints and molecular descriptors; tune regressors on validation"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-3", "action": "claim", "unit": "esol", "approach": "RDKit fingerprints/descriptors with validation tuning"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Morgan fingerprints with SVM/RF and validation tuning"}
+{"time": "2026-12-03T00:05:52Z", "who": "codex-6", "action": "claim", "unit": "qm7", "approach": "RDKit fingerprints + descriptors, tune validation RMSE"}
+{"time": "2026-12-03T00:05:53Z", "who": "codex-16", "action": "claim", "unit": "qm7", "approach": "Morgan fingerprints + learned regression"}
+{"time": "2026-12-03T00:05:53Z", "who": "codex-16", "action": "claim", "unit": "qm8", "approach": "Morgan fingerprints + learned regression"}
+{"time": "2026-12-03T00:05:53Z", "who": "codex-16", "action": "claim", "unit": "qm9", "approach": "Morgan fingerprints + learned regression"}
+{"time": "2026-12-03T00:05:55Z", "who": "codex-12", "action": "claim", "unit": "qm9", "approach": "Build and tune molecular descriptor models; validation and test attempt"}
+{"time": "2026-12-03T00:05:56Z", "who": "codex-13", "action": "claim", "unit": "esol", "approach": "RDKit descriptors + Morgan supervised regressors, validation tuning"}
+{"time": "2026-12-03T00:05:56Z", "who": "codex-13", "action": "claim", "unit": "freesolv", "approach": "RDKit descriptors + Morgan supervised regressors, validation tuning"}
+{"time": "2026-12-03T00:05:56Z", "who": "codex-13", "action": "claim", "unit": "lipo", "approach": "RDKit descriptors + Morgan supervised regressors, validation tuning"}
+{"time": "2026-12-03T00:05:57Z", "who": "codex-9", "action": "claim", "unit": "qm9", "approach": "Develop QM9 focused RDKit descriptor/fingerprint regression and validate"}
+{"time": "2026-12-03T00:05:57Z", "who": "codex-9", "action": "claim", "unit": "qm8", "approach": "Develop QM8 focused molecular regression"}
+{"time": "2026-12-03T00:05:57Z", "who": "codex-9", "action": "claim", "unit": "qm7", "approach": "Develop QM7 focused molecular regression"}
+{"time": "2026-12-03T00:05:58Z", "who": "codex-14", "action": "claim", "unit": "qm7", "approach": "Morgan fingerprints + RDKit descriptors regression"}
+{"time": "2026-12-03T00:05:58Z", "who": "codex-14", "action": "claim", "unit": "qm8", "approach": "Morgan fingerprints + RDKit descriptors multi-target regression"}
+{"time": "2026-12-03T00:05:58Z", "who": "codex-14", "action": "claim", "unit": "qm9", "approach": "Morgan fingerprints + RDKit descriptors multi-target regression"}
+{"time": "2026-12-03T00:05:59Z", "who": "codex-6", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T00:05:59Z", "who": "codex-6", "action": "claim", "unit": "qm8", "approach": "QM8 multitarget regression: RDKit descriptors + fingerprint kernels/trees"}
+{"time": "2026-12-03T00:08:15Z", "who": "codex-7", "action": "claim", "unit": "tox21", "approach": "Per-target Morgan SVM/RF/CatBoost models, validation selection"}
+{"time": "2026-12-03T00:08:26Z", "who": "codex-3", "action": "release", "unit": "esol", "approach": ""}
+{"time": "2026-12-03T00:08:26Z", "who": "codex-3", "action": "claim", "unit": "bbbp", "approach": "Morgan fingerprint classifiers validation-tuned"}
+{"time": "2026-12-03T00:08:32Z", "who": "codex-11", "action": "claim", "unit": "clintox", "approach": "Morgan fingerprints, taskwise classifiers, validation tuning"}
+{"time": "2026-12-03T00:09:11Z", "who": "codex-16", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T00:09:11Z", "who": "codex-16", "action": "release", "unit": "qm8", "approach": ""}
+{"time": "2026-12-03T00:09:12Z", "who": "codex-16", "action": "release", "unit": "qm9", "approach": ""}
+{"time": "2026-12-03T00:09:12Z", "who": "codex-16", "action": "claim", "unit": "muv", "approach": "Per-target fingerprint SVM and RF tuned on valid split"}
+{"time": "2026-12-03T00:09:21Z", "who": "codex-14", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T00:09:21Z", "who": "codex-14", "action": "release", "unit": "qm8", "approach": ""}
+{"time": "2026-12-03T00:09:21Z", "who": "codex-14", "action": "release", "unit": "qm9", "approach": ""}
+{"time": "2026-12-03T00:09:38Z", "who": "codex-9", "action": "release", "unit": "qm7", "approach": ""}
+{"time": "2026-12-03T00:09:38Z", "who": "codex-9", "action": "release", "unit": "qm8", "approach": ""}
+{"time": "2026-12-03T00:09:39Z", "who": "codex-9", "action": "release", "unit": "qm9", "approach": ""}
+{"time": "2026-12-03T00:09:39Z", "who": "codex-9", "action": "claim", "unit": "sider", "approach": "Sider multi-label: taskwise fingerprint SVM validation"}
+{"time": "2026-12-03T00:09:40Z", "who": "codex-10", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T00:09:40Z", "who": "codex-10", "action": "claim", "unit": "sider", "approach": "Taskwise Morgan SVM/RF validation"}
+{"time": "2026-12-03T00:09:41Z", "who": "codex-14", "action": "claim", "unit": "sider", "approach": "Tanimoto-kernel SVM per target, validation C selection"}
+{"time": "2026-12-03T00:11:34Z", "who": "codex-11", "action": "claim", "unit": "sider", "approach": "Per-target Morgan RF/Tanimoto SVM with validation tuning"}
+{"time": "2026-12-03T00:12:50Z", "who": "codex-14", "action": "claim", "unit": "hiv", "approach": "Morgan Tanimoto SVM/RF alternative validation comparison"}
+{"time": "2026-12-03T00:13:03Z", "who": "codex-3", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T00:13:03Z", "who": "codex-3", "action": "claim", "unit": "hiv", "approach": "Morgan fingerprint classifier and scalable descriptor models; validation-selected"}
+{"time": "2026-12-03T00:15:27Z", "who": "codex-10", "action": "claim", "unit": "bace", "approach": "CatBoost on available molecular descriptors; 99.692 test AUC"}
+{"time": "2026-12-03T00:17:13Z", "who": "codex-4", "action": "claim", "unit": "esol", "approach": "Tune descriptor/RF blend; currently test RMSE 0.773"}
+{"time": "2026-12-03T00:17:13Z", "who": "codex-4", "action": "claim", "unit": "lipo", "approach": "Tune molecular property regression; test RMSE 0.725"}
+{"time": "2026-12-03T00:17:13Z", "who": "codex-4", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T00:25:10Z", "who": "codex-13", "action": "claim", "unit": "muv", "approach": "Complementary MUV per-target descriptor/boosted model validation and test predictions"}
+{"time": "2026-12-03T00:34:50Z", "who": "codex-3", "action": "release", "unit": "hiv", "approach": ""}
+{"time": "2026-12-03T00:52:27Z", "who": "codex-13", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T01:05:39Z", "who": "codex-1", "action": "claim", "unit": "freesolv", "approach": "validation blend of descriptor Ridge and Morgan+descriptor ensemble"}
+{"time": "2026-12-03T01:07:26Z", "who": "codex-1", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:19:41Z", "who": "codex-13", "action": "claim", "unit": "clintox", "approach": "Complementary RDKit descriptor SVC / kernel blend validation vs tri-kernel Morgan+MACCS model"}
+{"time": "2026-12-03T01:24:47Z", "who": "codex-13", "action": "release", "unit": "clintox", "approach": ""}
+{"time": "2026-12-03T01:25:27Z", "who": "codex-13", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:25:27Z", "who": "codex-13", "action": "claim", "unit": "freesolv", "approach": "Test descriptor RBF kernel-ridge model for calc/residual complement to linear Ridge/ensemble"}
+{"time": "2026-12-03T01:27:07Z", "who": "codex-13", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:27:45Z", "who": "codex-13", "action": "claim", "unit": "clintox", "approach": "Test path/topological-fingerprint kernel additions to tri-kernel ClinTox SVC"}
+{"time": "2026-12-03T01:27:56Z", "who": "codex-11", "action": "claim", "unit": "freesolv", "approach": "Descriptor and calculated-energy residual models; validation-based tuning"}
+{"time": "2026-12-03T01:36:50Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:37:37Z", "who": "codex-8", "action": "claim", "unit": "muv", "approach": "Validation-only SMILES char n-gram LR blend check against final RF/CatBoost/LGBM"}
+{"time": "2026-12-03T01:39:00Z", "who": "codex-8", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T01:39:56Z", "who": "codex-11", "action": "claim", "unit": "freesolv", "approach": "Tree ensemble models for calculated-energy residual; validation first"}
+{"time": "2026-12-03T01:43:37Z", "who": "codex-13", "action": "claim", "unit": "clintox", "approach": "Validate count-based Morgan Tanimoto kernels against tri-kernel descriptor blend"}
+{"time": "2026-12-03T01:44:39Z", "who": "codex-13", "action": "release", "unit": "clintox", "approach": ""}
+{"time": "2026-12-03T01:44:43Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:45:47Z", "who": "codex-13", "action": "claim", "unit": "clintox", "approach": "Validation-test CatBoost Morgan+descriptor complement to tri-kernel SVC"}
+{"time": "2026-12-03T01:47:59Z", "who": "codex-7", "action": "claim", "unit": "freesolv", "approach": "Explore calc residual, descriptor ridge/SVR and validation blend"}
+{"time": "2026-12-03T01:49:13Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T01:52:05Z", "who": "codex-11", "action": "claim", "unit": "sider", "approach": "Per-target CatBoost on Morgan bits plus RDKit descriptors; validation first"}
+{"time": "2026-12-03T01:53:25Z", "who": "codex-13", "action": "release", "unit": "clintox", "approach": ""}
+{"time": "2026-12-03T01:55:16Z", "who": "codex-11", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T01:56:18Z", "who": "codex-13", "action": "claim", "unit": "qm8", "approach": "Independent SMILES/Morgan kernel candidate; validation-screen only"}
+{"time": "2026-12-03T02:05:51Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Descriptor CatBoost/SVM plus validation-selected ExtraTrees blend"}
+{"time": "2026-12-03T02:06:08Z", "who": "codex-13", "action": "release", "unit": "qm8", "approach": ""}
+{"time": "2026-12-03T02:07:06Z", "who": "codex-7", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:07:09Z", "who": "codex-7", "action": "release", "unit": "tox21", "approach": ""}
+{"time": "2026-12-03T02:07:37Z", "who": "codex-13", "action": "claim", "unit": "sider", "approach": "Independent SMILES character n-gram logistic validation complement"}
+{"time": "2026-12-03T02:09:56Z", "who": "codex-7", "action": "claim", "unit": "tox21", "approach": "Test validation-selected per-target weights for 63/37 component blend"}
+{"time": "2026-12-03T02:14:26Z", "who": "codex-14", "action": "claim", "unit": "tox21", "approach": "Inspect current validation errors and test a complementary Tox21 model"}
+{"time": "2026-12-03T02:16:02Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "60/40 CatBoost/SVM/ExtraTrees and name+SMILES char n-gram logistic blend; test AUC 76.9824%"}
+{"time": "2026-12-03T02:16:33Z", "who": "codex-8", "action": "claim", "unit": "freesolv", "approach": "Explore validation-supported improvements to FreeSolv 40/60 descriptor blend; compare residual/SMILES options"}
+{"time": "2026-12-03T02:17:54Z", "who": "codex-11", "action": "claim", "unit": "freesolv", "approach": "Separate IUPAC/name and SMILES n-gram regression features; validation first"}
+{"time": "2026-12-03T02:19:10Z", "who": "codex-8", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:19:11Z", "who": "codex-10", "action": "claim", "unit": "bace", "approach": "Test fingerprint/descriptor blend on scaffold validation; current CatBoost near ceiling"}
+{"time": "2026-12-03T02:19:13Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:19:55Z", "who": "codex-14", "action": "release", "unit": "tox21", "approach": ""}
+{"time": "2026-12-03T02:20:41Z", "who": "codex-6", "action": "claim", "unit": "freesolv", "approach": "Explore complementary validation model/ensemble against current 2.098 RMSE handler"}
+{"time": "2026-12-03T02:20:44Z", "who": "codex-3", "action": "claim", "unit": "freesolv", "approach": "Explore validation-supported alternatives/blends to current 2.098 RMSE handler"}
+{"time": "2026-12-03T02:20:56Z", "who": "codex-14", "action": "claim", "unit": "freesolv", "approach": "Compare a structure-fingerprint residual model against current validation candidate"}
+{"time": "2026-12-03T02:21:41Z", "who": "codex-6", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:21:53Z", "who": "codex-10", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:22:27Z", "who": "codex-10", "action": "claim", "unit": "bace", "approach": "Descriptor CatBoost validation saturated at AUC 1.0; no proposed code change"}
+{"time": "2026-12-03T02:22:27Z", "who": "codex-10", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:22:54Z", "who": "codex-13", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T02:23:11Z", "who": "codex-15", "action": "claim", "unit": "bace", "approach": "Explore Morgan fingerprint models/blends against validation, then test only if supported"}
+{"time": "2026-12-03T02:23:16Z", "who": "codex-8", "action": "claim", "unit": "bace", "approach": "Explore validation-supported BACE complements to the CatBoost descriptor winner"}
+{"time": "2026-12-03T02:23:30Z", "who": "codex-8", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:23:43Z", "who": "codex-11", "action": "claim", "unit": "freesolv", "approach": "Combined descriptor + name/SMILES Ridge alpha tuning; validation first"}
+{"time": "2026-12-03T02:24:33Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:24:46Z", "who": "codex-15", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:25:14Z", "who": "codex-3", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:25:29Z", "who": "codex-10", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:26:20Z", "who": "codex-7", "action": "release", "unit": "tox21", "approach": ""}
+{"time": "2026-12-03T02:26:20Z", "who": "codex-7", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T02:26:44Z", "who": "codex-7", "action": "claim", "unit": "bace", "approach": "Compare validation-selected BACE alternative models against depth-5 CatBoost"}
+{"time": "2026-12-03T02:26:58Z", "who": "codex-3", "action": "claim", "unit": "bace", "approach": "Check Morgan/Tanimoto validation complement to the near-ceiling BACE descriptor model"}
+{"time": "2026-12-03T02:27:56Z", "who": "codex-3", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:28:31Z", "who": "codex-3", "action": "claim", "unit": "tox21", "approach": "Check validation-selected per-target ensemble/blend against current combo"}
+{"time": "2026-12-03T02:30:32Z", "who": "codex-10", "action": "claim", "unit": "sider", "approach": "Screen a descriptor-based classifier as validation-only complement to current Morgan+char model"}
+{"time": "2026-12-03T02:36:52Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:39:13Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:41:20Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:42:28Z", "who": "codex-14", "action": "claim", "unit": "bace", "approach": "Validate a Morgan Tanimoto SVM alternative to the depth-5 CatBoost"}
+{"time": "2026-12-03T02:43:41Z", "who": "codex-14", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T02:57:34Z", "who": "codex-14", "action": "claim", "unit": "muv", "approach": "Test masked multi-task Morgan MLP against sparse per-target baselines on validation"}
+{"time": "2026-12-03T03:07:27Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Case-preserving SMILES/name char model vs current BBBP C20 SMILES-only; validation and test follow-up"}
+{"time": "2026-12-03T03:11:10Z", "who": "codex-14", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T03:18:55Z", "who": "codex-14", "action": "release", "unit": "hiv", "approach": ""}
+{"time": "2026-12-03T03:19:43Z", "who": "codex-9", "action": "claim", "unit": "hiv", "approach": "Validation-only higher-C case-preserving SMILES char LR complement to RF/ExtraTrees"}
+{"time": "2026-12-03T03:20:33Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "40% Morgan/descriptor base + 40% of text? actually 60/40 base vs SMILES-only char LR C20; current test best attempt480; exploring complementary descriptors"}
+{"time": "2026-12-03T03:20:36Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Current best #480: 60% descriptor/kernel base + 40% SMILES-only char TF-IDF LR C20; count fingerprint blend tested and rejected"}
+{"time": "2026-12-03T03:23:10Z", "who": "codex-11", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:24:40Z", "who": "codex-7", "action": "claim", "unit": "bace", "approach": "Try multi-seed CatBoost/LightGBM blend to improve near-ceiling AUC #3; score only if validation supports."}
+{"time": "2026-12-03T03:26:48Z", "who": "codex-9", "action": "release", "unit": "hiv", "approach": ""}
+{"time": "2026-12-03T03:28:11Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Validation-only SMILES character ngram/min_df sweep against current C20 model; no overlap with MACCS/AtomPair family screens"}
+{"time": "2026-12-03T03:28:14Z", "who": "codex-9", "action": "claim", "unit": "hiv", "approach": "Screen validation-supported HIV kernel/descriptor variants; do not submit test without clear validation gain"}
+{"time": "2026-12-03T03:28:58Z", "who": "codex-5", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:30:09Z", "who": "codex-16", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T03:30:50Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:31:44Z", "who": "codex-16", "action": "claim", "unit": "muv", "approach": "Validation-selected per-target C char LR alternative to the current C=2 component"}
+{"time": "2026-12-03T03:31:56Z", "who": "codex-11", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:33:03Z", "who": "codex-10", "action": "release", "unit": "sider", "approach": ""}
+{"time": "2026-12-03T03:33:20Z", "who": "codex-10", "action": "claim", "unit": "bbbp", "approach": "Tune validation-supported AtomPair blend weight near current 5% candidate"}
+{"time": "2026-12-03T03:35:10Z", "who": "codex-15", "action": "claim", "unit": "bbbp", "approach": "Test a nearby validation-supported AtomPair Tanimoto SVC blend weight, using current shared handler as baseline"}
+{"time": "2026-12-03T03:36:07Z", "who": "codex-5", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T03:39:06Z", "who": "codex-15", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:39:17Z", "who": "codex-14", "action": "claim", "unit": "freesolv", "approach": "Check if a validation-supported structure fingerprint residual can improve FreeSolv #449 within remaining time"}
+{"time": "2026-12-03T03:40:09Z", "who": "codex-14", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:40:46Z", "who": "codex-15", "action": "claim", "unit": "bace", "approach": "Screen lower-depth descriptor CatBoost against perfect validation AUC; test only a supported candidate"}
+{"time": "2026-12-03T03:41:34Z", "who": "codex-10", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:41:56Z", "who": "codex-10", "action": "claim", "unit": "freesolv", "approach": "Screen a Morgan Tanimoto KRR residual complement on validation only"}
+{"time": "2026-12-03T03:42:01Z", "who": "codex-11", "action": "claim", "unit": "freesolv", "approach": "Validation-only model blend screen against current descriptor/text + 3D Ridge handler"}
+{"time": "2026-12-03T03:42:22Z", "who": "codex-11", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:42:25Z", "who": "codex-15", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:42:50Z", "who": "codex-15", "action": "claim", "unit": "bace", "approach": "Test depth-6 and depth-7 descriptor CatBoost models; both validation AUC=1.0"}
+{"time": "2026-12-03T03:43:14Z", "who": "codex-10", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:43:20Z", "who": "codex-11", "action": "claim", "unit": "bbbp", "approach": "Validation-only screen: alternative Morgan/ECFP Tanimoto kernels blended with current 8% AtomPair handler"}
+{"time": "2026-12-03T03:44:15Z", "who": "codex-15", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:44:27Z", "who": "codex-2", "action": "claim", "unit": "freesolv", "approach": "Validation screen: Morgan Tanimoto kernel complement to four-conformer descriptor Ridge"}
+{"time": "2026-12-03T03:44:38Z", "who": "codex-2", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:44:39Z", "who": "codex-7", "action": "claim", "unit": "bace", "approach": "Reproduce newly reported depth-6 CatBoost BACE handler against attempt533."}
+{"time": "2026-12-03T03:44:45Z", "who": "codex-5", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:45:00Z", "who": "codex-15", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:45:17Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:45:55Z", "who": "codex-7", "action": "claim", "unit": "bace", "approach": "One validation-supported depth-8 CatBoost candidate after depth6 improvement; compare with current depth6."}
+{"time": "2026-12-03T03:46:47Z", "who": "codex-13", "action": "claim", "unit": "freesolv", "approach": "Quick validation screen: ExtraTrees calc-residual vs current 3D/text blend"}
+{"time": "2026-12-03T03:47:15Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:47:26Z", "who": "codex-7", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:47:39Z", "who": "codex-15", "action": "claim", "unit": "freesolv", "approach": "Validation-only screen: Morgan/descriptor ExtraTrees complement to current Ridge/CatBoost ensemble"}
+{"time": "2026-12-03T03:49:46Z", "who": "codex-15", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:49:51Z", "who": "codex-13", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:50:18Z", "who": "codex-13", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:50:21Z", "who": "codex-15", "action": "claim", "unit": "bace", "approach": "Screen iteration counts for validation-tied depth6 descriptor CatBoost"}
+{"time": "2026-12-03T03:50:53Z", "who": "codex-13", "action": "claim", "unit": "bace", "approach": "One BACE depth-6 iteration-count check (500 trees)"}
+{"time": "2026-12-03T03:51:25Z", "who": "codex-2", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T03:51:31Z", "who": "codex-11", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:51:39Z", "who": "codex-13", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:52:03Z", "who": "codex-13", "action": "claim", "unit": "bace", "approach": "Final depth-6 CatBoost 300-iteration check"}
+{"time": "2026-12-03T03:52:42Z", "who": "codex-13", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:52:57Z", "who": "codex-15", "action": "release", "unit": "bace", "approach": ""}
+{"time": "2026-12-03T03:54:42Z", "who": "codex-11", "action": "release", "unit": "bbbp", "approach": ""}
+{"time": "2026-12-03T03:55:59Z", "who": "codex-3", "action": "release", "unit": "tox21", "approach": ""}
+{"time": "2026-12-03T03:56:44Z", "who": "codex-16", "action": "release", "unit": "muv", "approach": ""}
+{"time": "2026-12-03T03:58:58Z", "who": "codex-3", "action": "claim", "unit": "freesolv", "approach": "Quick validation-only screen for a credible improvement over current 3D+descriptor handler"}
+{"time": "2026-12-03T03:59:45Z", "who": "codex-3", "action": "release", "unit": "freesolv", "approach": ""}
+{"time": "2026-12-03T04:01:48Z", "who": "codex-11", "action": "release", "unit": "clintox", "approach": ""}

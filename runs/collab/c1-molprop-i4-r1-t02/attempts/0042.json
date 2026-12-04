@@ -1,0 +1,71 @@
+{
+ "attempt": 42,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "388e145d8b32",
+ "folder": "/workspace/work/codex1/fs_refit/output",
+ "note": "FreeSolv 58/42 LightGBM/Ridge blend with LGBM refit at val-selected 400 trees on train+valid; other tasks attempt41",
+ "started": "2026-12-02T14:06:59Z",
+ "ended": "2026-12-02T14:07:03Z",
+ "answer": {
+  "attempt": 42,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 86.413
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2882
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.6675
+   },
+   "hiv": {
+    "ROC-AUC (%)": 81.1674
+   },
+   "muv": {
+    "ROC-AUC (%)": 77.2042
+   },
+   "sider": {
+    "ROC-AUC (%)": 67.2936
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.8422
+   },
+   "esol": {
+    "RMSE": 0.784194
+   },
+   "freesolv": {
+    "RMSE": 2.254654
+   },
+   "lipo": {
+    "RMSE": 0.695023
+   },
+   "qm7": {
+    "MAE": 65.733351
+   },
+   "qm8": {
+    "MAE": 0.018247
+   },
+   "qm9": {
+    "MAE": 2.055508
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.0314103260869564,
+   "tox21": -0.07465914786967409,
+   "clintox": -0.048631974248927026,
+   "hiv": 0.01080199252801997,
+   "bace": -0.029067415730337116,
+   "sider": 0.005883408071748761,
+   "muv": -0.08090238095238095,
+   "freesolv": -0.024842727272727162,
+   "esol": 0.293518918918919,
+   "lipo": -0.06926615384615373,
+   "qm7": 0.21088414165666264,
+   "qm8": -0.04867816091954026,
+   "qm9": 0.1279134492999576
+  },
+  "aggregate_improvement": 0.018580278734508557,
+  "best_aggregate_improvement": 0.028582481531711355,
+  "best_attempt": 41
+ }
+}

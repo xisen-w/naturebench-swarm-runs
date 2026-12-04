@@ -1,0 +1,41 @@
+{
+ "attempt": 354,
+ "who": "codex-12",
+ "host": "1c88bbc3219e",
+ "folder": "/workspace/work/codex12/query_dmage_gestat_rank/output",
+ "code_folder": "/workspace/work/codex12/query_dmage_gestat_rank",
+ "code_files": 1,
+ "note": "#318 rank-only CatBoost query_X\u00d7dmage\u00d7gestat signal",
+ "started": "2026-12-03T15:45:18Z",
+ "ended": "2026-12-03T15:45:20Z",
+ "answer": {
+  "attempt": 354,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682498,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1777132530120481
+  },
+  "aggregate_improvement": 0.02248848024323069,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

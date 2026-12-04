@@ -1,0 +1,39 @@
+{
+ "attempt": 226,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "48a040e6c51d",
+ "folder": "/workspace/work/codex11/meta_et_eval",
+ "note": "ExtraTrees leaf5 CF meta-head with leakage-safe factual-risk feature",
+ "started": "2026-12-03T13:42:58Z",
+ "ended": "2026-12-03T13:43:00Z",
+ "answer": {
+  "attempt": 226,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.665511,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19817951807228917
+  },
+  "aggregate_improvement": 0.017371913978170422,
+  "best_aggregate_improvement": 0.024114986267327068,
+  "best_attempt": 196
+ }
+}

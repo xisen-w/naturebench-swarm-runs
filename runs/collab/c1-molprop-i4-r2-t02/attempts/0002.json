@@ -1,0 +1,71 @@
+{
+ "attempt": 2,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "70dbaad2c244",
+ "folder": "/workspace/work/codex4/output3",
+ "note": "Add fixed-count Morgan SVC on SIDER/Tox21 and validated GINE regressors for ESOL/FreeSolv/Lipo",
+ "started": "2026-12-02T17:15:27Z",
+ "ended": "2026-12-02T17:15:30Z",
+ "answer": {
+  "attempt": 2,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 85.8062
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.527
+   },
+   "clintox": {
+    "ROC-AUC (%)": 87.5813
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.6059
+   },
+   "muv": {
+    "ROC-AUC (%)": 68.6916
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.0624
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.7854
+   },
+   "esol": {
+    "RMSE": 0.913613
+   },
+   "freesolv": {
+    "RMSE": 2.628102
+   },
+   "lipo": {
+    "RMSE": 0.81605
+   },
+   "qm7": {
+    "MAE": 61.780973
+   },
+   "qm8": {
+    "MAE": 0.019076
+   },
+   "qm9": {
+    "MAE": 1.129507
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.04175271739130426,
+   "tox21": -0.025245614035087738,
+   "clintox": -0.06028648068669532,
+   "hiv": -0.04600373599003726,
+   "bace": -0.03588539325842692,
+   "sider": -0.027467862481315528,
+   "muv": -0.1822428571428572,
+   "freesolv": -0.19459181818181817,
+   "esol": 0.1769252252252253,
+   "lipo": -0.2554615384615385,
+   "qm7": 0.258331656662665,
+   "qm8": -0.0963218390804598,
+   "qm9": 0.5207861688587188
+  },
+  "aggregate_improvement": -0.0007089850740716544,
+  "best_aggregate_improvement": 0.03320565816367374,
+  "best_attempt": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 49,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/best38_repro",
+ "code_folder": "/workspace",
+ "code_files": 408,
+ "note": "Reproduced 75-percent raw plus 25-percent standardized MLP ensemble",
+ "started": "2026-12-03T17:26:47Z",
+ "ended": "2026-12-03T17:26:50Z",
+ "answer": {
+  "attempt": 49,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0285098275328435,
+    "b_F1": 0.9279655722912473,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9385393421986336
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03787668144729324
+  },
+  "aggregate_improvement": 0.03787668144729324,
+  "best_aggregate_improvement": 0.03805020435960912,
+  "best_attempt": 47
+ }
+}

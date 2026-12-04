@@ -1,0 +1,41 @@
+{
+ "attempt": 125,
+ "who": "codex-4",
+ "host": "be26fcd9be40",
+ "folder": "/workspace/work/codex-4/output_rs2_iter300_thr028",
+ "code_folder": "/workspace/work/codex-4",
+ "code_files": 20,
+ "note": "random_strength=2 model with 300 iterations and CF cutoff .28",
+ "started": "2026-12-03T13:34:12Z",
+ "ended": "2026-12-03T13:34:14Z",
+ "answer": {
+  "attempt": 125,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678053,
+    "Factual F1-Score": 0.640523
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18306867469879512
+  },
+  "aggregate_improvement": 0.021149624821543936,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

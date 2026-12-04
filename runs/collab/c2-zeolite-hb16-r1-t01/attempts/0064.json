@@ -1,0 +1,28 @@
+{
+ "attempt": 64,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/rbf_mix/rbf_0.100",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 8,
+ "note": "75/25 raw-standard MLP plus 10% numeric RBF profile",
+ "started": "2026-12-03T17:29:06Z",
+ "ended": "2026-12-03T17:29:10Z",
+ "answer": {
+  "attempt": 64,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0268693545467749,
+    "b_F1": 0.9262828501010772,
+    "E_RMSE": 1.290234563711657,
+    "Spearman_mean": 0.9344741552471513
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03941126796372787
+  },
+  "aggregate_improvement": 0.03941126796372787,
+  "best_aggregate_improvement": 0.03941126796372787,
+  "best_attempt": 64
+ }
+}

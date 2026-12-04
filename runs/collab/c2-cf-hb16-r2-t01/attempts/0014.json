@@ -1,0 +1,44 @@
+{
+ "attempt": 14,
+ "who": "codex-14",
+ "host": "2ca54a5ed438",
+ "folder": "/workspace/work/codex14/hep_output",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 4,
+ "note": "codex-14 heparin paired treatment rows decision tree; heldout F1=1.0 both",
+ "started": "2026-12-03T13:13:00Z",
+ "ended": "2026-12-03T13:13:02Z",
+ "answer": {
+  "attempt": 14,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/german_credit/predictions.csv"
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/ist_aspirin/predictions.csv"
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/twin_mortality/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": -1.0,
+   "ist_aspirin": -1.0,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -1.0
+  },
+  "aggregate_improvement": -0.7185001688998987,
+  "best_aggregate_improvement": -0.43857630819001175,
+  "best_attempt": 12
+ }
+}

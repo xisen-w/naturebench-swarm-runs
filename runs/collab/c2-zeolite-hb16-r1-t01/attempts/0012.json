@@ -1,0 +1,28 @@
+{
+ "attempt": 12,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/output",
+ "code_folder": "/workspace",
+ "code_files": 121,
+ "note": "Neural molecular descriptor energy and loading profiles, full-data supervised fit",
+ "started": "2026-12-03T17:19:45Z",
+ "ended": "2026-12-03T17:19:48Z",
+ "answer": {
+  "attempt": 12,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0480125727907523,
+    "b_F1": 0.9148936170212766,
+    "E_RMSE": 1.3200706369342114,
+    "Spearman_mean": 0.9364319174064829
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0196327663323177
+  },
+  "aggregate_improvement": 0.0196327663323177,
+  "best_aggregate_improvement": 0.0196327663323177,
+  "best_attempt": 8
+ }
+}

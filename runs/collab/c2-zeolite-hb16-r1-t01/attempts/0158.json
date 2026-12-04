@@ -1,0 +1,28 @@
+{
+ "attempt": 158,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/p065_output",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 14,
+ "note": "Self-contained 20% safe CatBoost plus 55/45 raw/dual-head MLP with p^0.65 binding calibration",
+ "started": "2026-12-03T17:47:02Z",
+ "ended": "2026-12-03T17:47:06Z",
+ "answer": {
+  "attempt": 158,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0155322363764954,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3276073095354084,
+    "Spearman_mean": 0.9346604653961222
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0500166170472447
+  },
+  "aggregate_improvement": 0.0500166170472447,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

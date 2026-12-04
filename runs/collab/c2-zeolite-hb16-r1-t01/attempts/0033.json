@@ -1,0 +1,28 @@
+{
+ "attempt": 33,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/mlp_rbf/output",
+ "code_folder": "/workspace/work/codex7_knn/mlp_rbf",
+ "code_files": 1,
+ "note": "four-seed masked profile MLP blended 20 percent with descriptor RBF KRR",
+ "started": "2026-12-03T17:25:15Z",
+ "ended": "2026-12-03T17:25:18Z",
+ "answer": {
+  "attempt": 33,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0365892507676773,
+    "b_F1": 0.9238309563584653,
+    "E_RMSE": 1.2983924268967233,
+    "Spearman_mean": 0.9325186898795547
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.030318755128459007
+  },
+  "aggregate_improvement": 0.030318755128459007,
+  "best_aggregate_improvement": 0.03667740847278634,
+  "best_attempt": 32
+ }
+}

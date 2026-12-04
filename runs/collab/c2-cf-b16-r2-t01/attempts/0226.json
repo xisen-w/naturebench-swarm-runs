@@ -1,0 +1,39 @@
+{
+ "attempt": 226,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "32e62666ee79",
+ "folder": "/workspace/work/codex-11/cfFine0302",
+ "note": "codex11 CF-only ET cutoff 0302",
+ "started": "2026-12-03T17:42:31Z",
+ "ended": "2026-12-03T17:42:33Z",
+ "answer": {
+  "attempt": 226,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690497,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16807590361445776
+  },
+  "aggregate_improvement": 0.024897817592628275,
+  "best_aggregate_improvement": 0.025402938074555965,
+  "best_attempt": 219
+ }
+}

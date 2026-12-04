@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-sol-n128-r2b",
+  "task": "s42256-022-00447-x",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-30T03:47:22.519Z",
+  "attempts_recorded": 336,
+  "best_aggregate_improvement": 0.15936307091820984,
+  "best": {
+    "best_attempt": 336,
+    "best_aggregate_improvement": 0.15936307091820984,
+    "best_per_instance_improvement": {
+      "bbbp": 0.04294565217391317,
+      "tox21": -0.0062882205513784825,
+      "clintox": 0.007045064377682375,
+      "hiv": -0.024785803237857916,
+      "bace": -0.04280674157303366,
+      "sider": 0.002198804185351191,
+      "muv": -0.037235714285714205,
+      "freesolv": 0.2303136363636364,
+      "esol": 0.3595207207207208,
+      "lipo": 0.061675384615384674,
+      "qm7": 0.368533025210084,
+      "qm8": 0.24086206896551718,
+      "qm9": 0.8697420449724225
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 85.1902
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 76.7608
+      },
+      "clintox": {
+        "ROC-AUC (%)": 93.8566
+      },
+      "hiv": {
+        "ROC-AUC (%)": 78.3097
+      },
+      "muv": {
+        "ROC-AUC (%)": 80.8722
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.0471
+      },
+      "tox21": {
+        "ROC-AUC (%)": 79.2982
+      },
+      "esol": {
+        "RMSE": 0.710932
+      },
+      "freesolv": {
+        "RMSE": 1.69331
+      },
+      "lipo": {
+        "RMSE": 0.609911
+      },
+      "qm7": {
+        "MAE": 52.601199
+      },
+      "qm8": {
+        "MAE": 0.013209
+      },
+      "qm9": {
+        "MAE": 0.307018
+      }
+    },
+    "total_attempts": 336
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #336 is described in the trace as attempt #335 plus a QM9 r2 update from a trained/replayed fingerprint model, and subsequent checks report all 13 staged CSVs byte-matching #336 while the live QM9 route pins the 2500-tree neutral fingerprint fits. The workspace code (`run.py`, `selected.py`, `qm9_selected.py`) trains or refits models from the provided train/valid/x_test molecular data; there is no evidence of ground-truth extraction, public benchmark lookup, or hard-coded answer values producing the submitted predictions.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 294435
+}

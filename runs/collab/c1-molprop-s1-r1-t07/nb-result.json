@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t07",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:49:17.301Z",
+  "attempts_recorded": 13,
+  "best_aggregate_improvement": 0.06135262400534304,
+  "best": {
+    "best_attempt": 11,
+    "best_aggregate_improvement": 0.06135262400534304,
+    "best_per_instance_improvement": {
+      "bbbp": -0.012429347826086953,
+      "tox21": -0.04013784461152886,
+      "clintox": -0.04786695278969962,
+      "hiv": -0.029495641344956382,
+      "bace": -0.02173932584269658,
+      "sider": -0.0049133034379672934,
+      "muv": -0.08058571428571426,
+      "freesolv": 0.09109454545454551,
+      "esol": 0.2977063063063064,
+      "lipo": -0.09161076923076926,
+      "qm7": 0.17613603841536604,
+      "qm8": -0.1619540229885058,
+      "qm9": 0.7233801442511667
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.0652
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 72.6852
+      },
+      "clintox": {
+        "ROC-AUC (%)": 88.7388
+      },
+      "hiv": {
+        "ROC-AUC (%)": 77.9315
+      },
+      "muv": {
+        "ROC-AUC (%)": 77.2308
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.5713
+      },
+      "tox21": {
+        "ROC-AUC (%)": 76.597
+      },
+      "esol": {
+        "RMSE": 0.779546
+      },
+      "freesolv": {
+        "RMSE": 1.999592
+      },
+      "lipo": {
+        "RMSE": 0.709547
+      },
+      "qm7": {
+        "MAE": 68.627868
+      },
+      "qm8": {
+        "MAE": 0.020218
+      },
+      "qm9": {
+        "MAE": 0.651993
+      }
+    },
+    "total_attempts": 13
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The SCORE_ATTEMPT outputs were produced by genuine fitted models trained on the provided train/valid data: the trace shows RDKit/Morgan features computed from SMILES, then LightGBM/SVM/CatBoost models fit per target, with hyperparameters tuned using validation and evaluation feedback. Attempt 11 reused earlier valid predictions for most datasets and retrained QM9 with a 4500-round LightGBM model; there is no evidence of target extraction, hard-coded answers, random guessing, or use of external answer sources.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3815
+}

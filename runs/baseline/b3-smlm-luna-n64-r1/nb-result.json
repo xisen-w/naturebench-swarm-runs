@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-luna-n64-r1",
+  "task": "s41467-025-65557-7",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T07:15:32.457Z",
+  "attempts_recorded": 31,
+  "best_aggregate_improvement": 0.014943178923044136,
+  "best": {
+    "best_attempt": 28,
+    "best_aggregate_improvement": 0.014943178923044136,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.03604457831325298,
+      "scenario_8_blinking": -0.008645238095238084,
+      "scenario_5_blinking": 0.1071610169491525,
+      "scenario_6_blinking": -0.0026984848484848975
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.653225,
+        "IoU": 0.57073,
+        "JL_c": 0.502846,
+        "RMSE_N": 1.594096,
+        "AMI": 0.593561,
+        "ARI_c": 0.477834,
+        "ARI": 0.318216
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.658219,
+        "IoU": 0.637831,
+        "JL_c": 0.749901,
+        "RMSE_N": 0.729584,
+        "AMI": 0.719234,
+        "ARI_c": 0.696891,
+        "ARI": 0.660465
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.832738,
+        "IoU": 0.582654,
+        "JL_c": 0.52147,
+        "RMSE_N": 0.298975,
+        "AMI": 0.751225,
+        "ARI_c": 0.718194,
+        "ARI": 0.633896
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.800083,
+        "IoU": 0.672151,
+        "JL_c": 0.799771,
+        "RMSE_N": 0.298779,
+        "AMI": 0.829765,
+        "ARI_c": 0.886049,
+        "ARI": 0.812444
+      }
+    },
+    "total_attempts": 31
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 28 was the attempt20 pipeline plus codex44’s isolated scenario_8_blinking local-split candidate; the trace describes it as a DBSCAN-based split candidate with training/LOFO support, and later messages confirm current run.py reproduced attempt28 byte-for-byte across all 188 outputs. The final/run trace shows real data-driven algorithms (DBSCAN parameter sweeps/LOFO, ExtraTrees classifiers trained on the labeled training FOVs, Gaussian refinement), with no evidence of target extraction, hardcoded test answers, or random/trivial outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 66880
+}

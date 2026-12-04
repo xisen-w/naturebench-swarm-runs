@@ -1,0 +1,71 @@
+{
+ "attempt": 34,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fa8c4fca2110",
+ "folder": "/workspace/work/full_qm9_chemprop",
+ "note": "Full selected solution with Chemprop QM9 graph model instead of LightGBM",
+ "started": "2026-12-02T15:12:37Z",
+ "ended": "2026-12-02T15:12:39Z",
+ "answer": {
+  "attempt": 34,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 97.5181
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 73.5331
+   },
+   "clintox": {
+    "ROC-AUC (%)": 87.8943
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.1666
+   },
+   "muv": {
+    "ROC-AUC (%)": 77.3269
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.8967
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.4588
+   },
+   "esol": {
+    "RMSE": 0.75279
+   },
+   "freesolv": {
+    "RMSE": 2.137549
+   },
+   "lipo": {
+    "RMSE": 0.736881
+   },
+   "qm7": {
+    "MAE": 65.960461
+   },
+   "qm8": {
+    "MAE": 0.017125
+   },
+   "qm9": {
+    "MAE": 3.906766
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.0009089673913042085,
+   "tox21": -0.029338345864661663,
+   "clintox": -0.056928111587982846,
+   "hiv": -0.02656787048567864,
+   "bace": 0.09570898876404499,
+   "sider": -0.014997010463378325,
+   "muv": -0.07944166666666673,
+   "freesolv": 0.028386818181818298,
+   "esol": 0.3218108108108109,
+   "lipo": -0.13366307692307688,
+   "qm7": 0.20815773109243701,
+   "qm8": 0.01580459770114928,
+   "qm9": -0.6575163343232923
+  },
+  "aggregate_improvement": -0.025345572088906233,
+  "best_aggregate_improvement": 0.032988362856399826,
+  "best_attempt": 31
+ }
+}

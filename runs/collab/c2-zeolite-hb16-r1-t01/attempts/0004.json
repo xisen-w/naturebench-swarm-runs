@@ -1,0 +1,28 @@
+{
+ "attempt": 4,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/output",
+ "code_folder": "/workspace/work/codex7_knn",
+ "code_files": 3,
+ "note": "multi-output ridge profiles, molecular descriptors, alpha=1000",
+ "started": "2026-12-03T17:16:20Z",
+ "ended": "2026-12-03T17:16:24Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.3176210213716073,
+    "b_F1": 0.9618664140217906,
+    "E_RMSE": 1.709560026219584,
+    "Spearman_mean": 0.9186263095533974
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.2325734531072099
+  },
+  "aggregate_improvement": -0.2325734531072099,
+  "best_aggregate_improvement": -0.2325734531072099,
+  "best_attempt": 4
+ }
+}

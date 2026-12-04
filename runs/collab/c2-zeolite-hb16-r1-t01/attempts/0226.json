@@ -1,0 +1,28 @@
+{
+ "attempt": 226,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/width5_0.150",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 17,
+ "note": "Test 15% five-seed width768 component blended into clean p^.72 base",
+ "started": "2026-12-03T18:06:57Z",
+ "ended": "2026-12-03T18:07:01Z",
+ "answer": {
+  "attempt": 226,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0145974127088624,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9346643547255088
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05089110130134478
+  },
+  "aggregate_improvement": 0.05089110130134478,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

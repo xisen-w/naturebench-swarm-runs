@@ -1,0 +1,39 @@
+{
+ "attempt": 277,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "d0625399648f",
+ "folder": "/workspace/work/codex8/out_et_uyquantile",
+ "note": "codex8 quantile-transform Uy in CF-only 3.25% ET component",
+ "started": "2026-12-03T17:49:44Z",
+ "ended": "2026-12-03T17:49:45Z",
+ "answer": {
+  "attempt": 277,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.692776,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16533012048192774
+  },
+  "aggregate_improvement": 0.02558426337576078,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 157,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/verify_output",
+ "code_folder": "/workspace",
+ "code_files": 1278,
+ "note": "Verified root run.py: safe CatBoost plus dual-head/raw neural profile blend",
+ "started": "2026-12-03T17:46:58Z",
+ "ended": "2026-12-03T17:47:02Z",
+ "answer": {
+  "attempt": 157,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0161648652718618,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3276073095354084,
+    "Spearman_mean": 0.9353554375794649
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04942482200948379
+  },
+  "aggregate_improvement": 0.04942482200948379,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

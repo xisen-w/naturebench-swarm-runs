@@ -1,0 +1,28 @@
+{
+ "attempt": 193,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/catweight0.150",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 15,
+ "note": "Reduce static CatBoost blend to 15% based on pooled five-fold validation evidence",
+ "started": "2026-12-03T17:54:09Z",
+ "ended": "2026-12-03T17:54:11Z",
+ "answer": {
+  "attempt": 193,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0154701704759486,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9341100741423567
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05007467682324732
+  },
+  "aggregate_improvement": 0.05007467682324732,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 45,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/mlpraw85_5",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 17,
+ "note": "Five-seed raw-target profile MLP ensemble trained 85 epochs",
+ "started": "2026-12-03T17:26:30Z",
+ "ended": "2026-12-03T17:26:32Z",
+ "answer": {
+  "attempt": 45,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0303944496701933,
+    "b_F1": 0.9198081442491376,
+    "E_RMSE": 1.2947328124490793,
+    "Spearman_mean": 0.9382946062982227
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.036113704705151184
+  },
+  "aggregate_improvement": 0.036113704705151184,
+  "best_aggregate_improvement": 0.03798164112932181,
+  "best_attempt": 44
+ }
+}

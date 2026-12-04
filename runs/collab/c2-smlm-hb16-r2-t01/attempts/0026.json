@@ -1,0 +1,61 @@
+{
+ "attempt": 26,
+ "who": "codex-3",
+ "host": "383cab5f757c",
+ "folder": "/workspace/work/codex3/s8_bic52_on_s5v22/output",
+ "code_folder": "/workspace/work/codex3/s8_bic52_on_s5v22/code",
+ "code_files": 2,
+ "note": "S8 blinking eps52 min22 BIC split cap2 on current #22/#20/#19 unit mix",
+ "started": "2026-12-03T13:34:53Z",
+ "ended": "2026-12-03T13:44:45Z",
+ "answer": {
+  "attempt": 26,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.616456,
+    "IoU": 0.420316,
+    "JL_c": 0.578413,
+    "RMSE_N": 1.060658,
+    "AMI": 0.560755,
+    "ARI_c": 0.687771,
+    "ARI": 0.114262
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.658481,
+    "IoU": 0.662528,
+    "JL_c": 0.863586,
+    "RMSE_N": 0.325631,
+    "AMI": 0.739387,
+    "ARI_c": 0.783013,
+    "ARI": 0.686934
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.835432,
+    "IoU": 0.608691,
+    "JL_c": 0.564134,
+    "RMSE_N": 0.340375,
+    "AMI": 0.761869,
+    "ARI_c": 0.850406,
+    "ARI": 0.616848
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.841827,
+    "IoU": 0.72815,
+    "JL_c": 0.851848,
+    "RMSE_N": 0.199308,
+    "AMI": 0.843236,
+    "ARI_c": 0.944342,
+    "ARI": 0.811982
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": 0.014249397590361484,
+   "scenario_8_blinking": -0.005438095238095258,
+   "scenario_5_blinking": 0.04484067796610176,
+   "scenario_6_blinking": -0.0023015151515152245
+  },
+  "aggregate_improvement": 0.012837616291713191,
+  "best_aggregate_improvement": 0.012837616291713191,
+  "best_attempt": 26
+ }
+}

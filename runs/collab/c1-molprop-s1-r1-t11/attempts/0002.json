@@ -1,0 +1,71 @@
+{
+ "attempt": 2,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fe1e17222f85",
+ "folder": "/workspace/work/improved/output",
+ "note": "Tanimoto SVM for BBBP ClinTox Tox21 plus molecular descriptors",
+ "started": "2026-12-02T12:32:52Z",
+ "ended": "2026-12-02T12:32:55Z",
+ "answer": {
+  "attempt": 2,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 93.1703
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.527
+   },
+   "clintox": {
+    "ROC-AUC (%)": 87.9761
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.9263
+   },
+   "muv": {
+    "ROC-AUC (%)": 73.3373
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.427
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.0622
+   },
+   "esol": {
+    "RMSE": 0.744986
+   },
+   "freesolv": {
+    "RMSE": 1.969355
+   },
+   "lipo": {
+    "RMSE": 0.777572
+   },
+   "qm7": {
+    "MAE": 71.161282
+   },
+   "qm8": {
+    "MAE": 0.023723
+   },
+   "qm9": {
+    "MAE": 3.198545
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.04175271739130426,
+   "tox21": -0.08443358395989967,
+   "clintox": -0.05605042918454936,
+   "hiv": -0.02956039850560398,
+   "bace": 0.04685730337078649,
+   "sider": -0.007070254110612839,
+   "muv": -0.12693690476190478,
+   "freesolv": 0.10483863636363645,
+   "esol": 0.32884144144144145,
+   "lipo": -0.1962646153846154,
+   "qm7": 0.1457229051620648,
+   "qm8": -0.3633908045977013,
+   "qm9": -0.3570407297411964
+  },
+  "aggregate_improvement": -0.048941550099958375,
+  "best_aggregate_improvement": -0.048941550099958375,
+  "best_attempt": 2
+ }
+}

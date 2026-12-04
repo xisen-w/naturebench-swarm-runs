@@ -1,0 +1,28 @@
+{
+ "attempt": 185,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/wide10/output",
+ "code_folder": "/workspace/work/codex7_knn/wide10",
+ "code_files": 1,
+ "note": "10 percent width768-only profile blend into calibrated p^.72 CatBoost/MLP #144",
+ "started": "2026-12-03T17:52:34Z",
+ "ended": "2026-12-03T17:52:38Z",
+ "answer": {
+  "attempt": 185,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0149101323717438,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9345634090864415
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05059856653719007
+  },
+  "aggregate_improvement": 0.05059856653719007,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

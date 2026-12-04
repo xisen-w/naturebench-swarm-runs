@@ -1,0 +1,39 @@
+{
+ "attempt": 23,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "a209330e92f0",
+ "folder": "/workspace/work/codex15/output3",
+ "note": "Pooled deterministic decision tree semisynthetic and pooled thresholded CatBoost twin",
+ "started": "2026-12-03T13:17:47Z",
+ "ended": "2026-12-03T13:17:49Z",
+ "answer": {
+  "attempt": 23,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678808,
+    "Factual F1-Score": 0.639869
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18215903614457832
+  },
+  "aggregate_improvement": 0.021377034460098136,
+  "best_aggregate_improvement": 0.021704745303471627,
+  "best_attempt": 22
+ }
+}

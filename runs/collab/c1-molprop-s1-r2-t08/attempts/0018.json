@@ -1,0 +1,71 @@
+{
+ "attempt": 18,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fdabf37bf92d",
+ "folder": "/workspace/work/hivxgb_merge",
+ "note": "XGBoost classifier for HIV replacing linear logistic model",
+ "started": "2026-12-02T19:18:52Z",
+ "ended": "2026-12-02T19:18:55Z",
+ "answer": {
+  "attempt": 18,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.7669
+   },
+   "hiv": {
+    "ROC-AUC (%)": 75.394
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4614
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.9095
+   },
+   "esol": {
+    "RMSE": 0.937318
+   },
+   "freesolv": {
+    "RMSE": 2.239396
+   },
+   "lipo": {
+    "RMSE": 0.779796
+   },
+   "qm7": {
+    "MAE": 67.972399
+   },
+   "qm8": {
+    "MAE": 0.020546
+   },
+   "qm9": {
+    "MAE": 1.199396
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.04875313283208024,
+   "clintox": -0.04756545064377678,
+   "hiv": -0.0610958904109588,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08974523809523813,
+   "freesolv": -0.01790727272727272,
+   "esol": 0.15556936936936946,
+   "lipo": -0.19968615384615387,
+   "qm7": 0.18400481392557025,
+   "qm8": -0.1808045977011494,
+   "qm9": 0.4911344929995758
+  },
+  "aggregate_improvement": 0.008419589532979251,
+  "best_aggregate_improvement": 0.008419589532979251,
+  "best_attempt": 18
+ }
+}

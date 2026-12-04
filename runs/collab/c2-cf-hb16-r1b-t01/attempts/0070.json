@@ -1,0 +1,41 @@
+{
+ "attempt": 70,
+ "who": "codex-8",
+ "host": "ac292d588852",
+ "folder": "/workspace/codex8/full45",
+ "code_folder": "/workspace/codex8",
+ "code_files": 2,
+ "note": "reproduce best aggregate attempt 45 with joint twin outcome model",
+ "started": "2026-12-03T09:17:52Z",
+ "ended": "2026-12-03T09:17:53Z",
+ "answer": {
+  "attempt": 70,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.68093,
+    "Factual F1-Score": 0.632116
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17960240963855414
+  },
+  "aggregate_improvement": 0.02201619108660418,
+  "best_aggregate_improvement": 0.02201619108660418,
+  "best_attempt": 45
+ }
+}

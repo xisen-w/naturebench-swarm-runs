@@ -1,0 +1,28 @@
+{
+ "attempt": 58,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/repro50",
+ "code_folder": "/workspace",
+ "code_files": 460,
+ "note": "Reproduction of attempt 50 blended MLP profile model",
+ "started": "2026-12-03T17:28:25Z",
+ "ended": "2026-12-03T17:28:28Z",
+ "answer": {
+  "attempt": 58,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.028138103705477,
+    "b_F1": 0.9278141651865008,
+    "E_RMSE": 1.2914227375855407,
+    "Spearman_mean": 0.938575545995638
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.038224411875138316
+  },
+  "aggregate_improvement": 0.038224411875138316,
+  "best_aggregate_improvement": 0.03843462993755284,
+  "best_attempt": 56
+ }
+}

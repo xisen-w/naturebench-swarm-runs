@@ -1,0 +1,71 @@
+{
+ "attempt": 6,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "3ea1c6314c2e",
+ "folder": "/workspace/work/attempt6",
+ "note": "Add Morgan features to small-property regressors and increase boosting rounds; keep tuned QM fits",
+ "started": "2026-12-02T14:10:56Z",
+ "ended": "2026-12-02T14:10:59Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.9315
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4731
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.6692
+   },
+   "esol": {
+    "RMSE": 0.779546
+   },
+   "freesolv": {
+    "RMSE": 2.521758
+   },
+   "lipo": {
+    "RMSE": 0.708725
+   },
+   "qm7": {
+    "MAE": 68.627868
+   },
+   "qm8": {
+    "MAE": 0.020321
+   },
+   "qm9": {
+    "MAE": 0.736834
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.07682706766917285,
+   "clintox": -0.07729184549356233,
+   "hiv": -0.029495641344956382,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08960595238095236,
+   "freesolv": -0.14625363636363634,
+   "esol": 0.2977063063063064,
+   "lipo": -0.09034615384615388,
+   "qm7": 0.17613603841536604,
+   "qm8": -0.1678735632183908,
+   "qm9": 0.6873848112006788
+  },
+  "aggregate_improvement": 0.03137207842279777,
+  "best_aggregate_improvement": 0.03137207842279777,
+  "best_attempt": 6
+ }
+}

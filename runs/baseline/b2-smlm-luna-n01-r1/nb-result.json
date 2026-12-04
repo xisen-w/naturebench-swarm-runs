@@ -1,0 +1,66 @@
+{
+  "label": "b2-smlm-luna-n01-r1",
+  "task": "s41467-025-65557-7",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T03:04:01.723Z",
+  "attempts_recorded": 29,
+  "best_aggregate_improvement": 0.08703125532064426,
+  "best": {
+    "best_attempt": 24,
+    "best_aggregate_improvement": 0.08703125532064426,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.02593734939759035,
+      "scenario_8_blinking": 0.010869047619047717,
+      "scenario_5_blinking": 0.1594084745762712,
+      "scenario_6_blinking": 0.20378484848484849
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.684051,
+        "IoU": 0.563677,
+        "JL_c": 0.45361,
+        "RMSE_N": 1.775877,
+        "AMI": 0.584118,
+        "ARI_c": 0.50819,
+        "ARI": 0.264923
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.794498,
+        "IoU": 0.338433,
+        "JL_c": 0.279833,
+        "RMSE_N": 0.736573,
+        "AMI": 0.567689,
+        "ARI_c": 0.695224,
+        "ARI": 0.204782
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.84913,
+        "IoU": 0.570363,
+        "JL_c": 0.471518,
+        "RMSE_N": 0.306351,
+        "AMI": 0.70161,
+        "ARI_c": 0.812937,
+        "ARI": 0.491484
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.808472,
+        "IoU": 0.652981,
+        "JL_c": 0.808095,
+        "RMSE_N": 0.277172,
+        "AMI": 0.827712,
+        "ARI_c": 0.903144,
+        "ARI": 0.799169
+      }
+    },
+    "total_attempts": 29
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The SCORE_ATTEMPT output was produced by real clustering pipelines (DBSCAN/HDBSCAN on the provided test coordinates) with parameters selected through sweeps/validation on the provided labeled training FOVs and iterative evaluation; e.g. the trace shows DBSCAN/HDBSCAN parameter tuning on train CSVs and the final `run.py` applies those learned/tuned settings to coordinates. There is no evidence of target extraction or lookup; hard-coded final parameters are reused from earlier fitted/tuned methods, and the agent verified `run.py` reproduced the best archived predictions exactly.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 6946
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 232,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "19bdf1528ddd",
+ "folder": "/workspace/work/codex4/meta_rf_out",
+ "note": "Random Forest OOF factual-risk feature for XGB counterfactual meta-head",
+ "started": "2026-12-03T13:45:51Z",
+ "ended": "2026-12-03T13:45:53Z",
+ "answer": {
+  "attempt": 232,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676979,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1843626506024096
+  },
+  "aggregate_improvement": 0.020826130845640313,
+  "best_aggregate_improvement": 0.024114986267327068,
+  "best_attempt": 196
+ }
+}

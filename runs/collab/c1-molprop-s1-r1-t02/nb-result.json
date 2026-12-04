@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t02",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:57:40.942Z",
+  "attempts_recorded": 36,
+  "best_aggregate_improvement": 0.03908701790591153,
+  "best": {
+    "best_attempt": 32,
+    "best_aggregate_improvement": 0.03908701790591153,
+    "best_per_instance_improvement": {
+      "bbbp": -0.03193478260869557,
+      "tox21": -0.03887092731829575,
+      "clintox": -0.014773605150214659,
+      "hiv": -0.030897882938978802,
+      "bace": -0.0058617977528089395,
+      "sider": -0.0011121076233185552,
+      "muv": -0.1328571428571428,
+      "freesolv": 0.024137727272727328,
+      "esol": 0.3010531531531532,
+      "lipo": -0.08171230769230764,
+      "qm7": 0.16128314525810314,
+      "qm8": -0.18068965517241387,
+      "qm9": 0.5403674162070429
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.4783
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 71.2496
+      },
+      "clintox": {
+        "ROC-AUC (%)": 91.8231
+      },
+      "hiv": {
+        "ROC-AUC (%)": 77.8189
+      },
+      "muv": {
+        "ROC-AUC (%)": 72.84
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.8256
+      },
+      "tox21": {
+        "ROC-AUC (%)": 76.6981
+      },
+      "esol": {
+        "RMSE": 0.775831
+      },
+      "freesolv": {
+        "RMSE": 2.146897
+      },
+      "lipo": {
+        "RMSE": 0.703113
+      },
+      "qm7": {
+        "MAE": 69.865114
+      },
+      "qm8": {
+        "MAE": 0.020544
+      },
+      "qm9": {
+        "MAE": 1.083354
+      }
+    },
+    "total_attempts": 36
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 32 was built by training real predictive models on the provided train/valid data: the trace shows `tox21_75_predict.py` fitting LightGBM and Tanimoto-kernel SVC models before replacing only the Tox21 file, while the copied attempt-23 outputs came from prior fitted LightGBM/SVC/CatBoost/nearest-neighbor pipelines using RDKit features and provided auxiliary descriptors. Although the agent used evaluation feedback to choose blends and hyperparameters, the submitted predictions were still produced by trained/fitted methods from the provided data, not by target extraction, hard-coded answers, or random/trivial outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 4769
+}

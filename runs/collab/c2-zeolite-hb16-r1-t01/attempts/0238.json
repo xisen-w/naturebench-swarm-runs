@@ -1,0 +1,28 @@
+{
+ "attempt": 238,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/clipblend_0.05",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 18,
+ "note": "5 percent clipped raw-profile MLP complement to clean five-seed pipeline",
+ "started": "2026-12-03T18:14:19Z",
+ "ended": "2026-12-03T18:14:23Z",
+ "answer": {
+  "attempt": 238,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0148803996074203,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9358677904357213
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050626380161440304
+  },
+  "aggregate_improvement": 0.050626380161440304,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

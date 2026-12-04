@@ -1,0 +1,28 @@
+{
+ "attempt": 118,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/cb15",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 6,
+ "note": "15% static CatBoost blend with 55/45 dual-head/raw profile",
+ "started": "2026-12-03T17:38:52Z",
+ "ended": "2026-12-03T17:38:56Z",
+ "answer": {
+  "attempt": 118,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.01630606814774,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3274903737482642,
+    "Spearman_mean": 0.9353857342050352
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04929273325749289
+  },
+  "aggregate_improvement": 0.04929273325749289,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

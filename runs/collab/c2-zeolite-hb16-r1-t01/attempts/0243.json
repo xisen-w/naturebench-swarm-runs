@@ -1,0 +1,28 @@
+{
+ "attempt": 243,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/clip_replace_0.180",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 13,
+ "note": "Replace 62.5 percent of raw MLP contribution with clipped profile in clean pipeline",
+ "started": "2026-12-03T18:16:02Z",
+ "ended": "2026-12-03T18:16:06Z",
+ "answer": {
+  "attempt": 243,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0148465600206962,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.935984001300164
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050658035527880056
+  },
+  "aggregate_improvement": 0.050658035527880056,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

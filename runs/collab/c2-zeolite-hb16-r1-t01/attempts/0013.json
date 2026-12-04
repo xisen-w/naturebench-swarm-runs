@@ -1,0 +1,28 @@
+{
+ "attempt": 13,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/mlp3",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 10,
+ "note": "Four-seed ensemble of masked multi-output profile neural nets",
+ "started": "2026-12-03T17:20:50Z",
+ "ended": "2026-12-03T17:20:53Z",
+ "answer": {
+  "attempt": 13,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0332943642069485,
+    "b_F1": 0.9263954116620257,
+    "E_RMSE": 1.295699153629909,
+    "Spearman_mean": 0.9388948737765381
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03340096893643725
+  },
+  "aggregate_improvement": 0.03340096893643725,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

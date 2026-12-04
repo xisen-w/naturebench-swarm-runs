@@ -1,0 +1,41 @@
+{
+ "attempt": 80,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/rsm07_inputs/out",
+ "code_folder": "/workspace/work/codex9/rsm07_inputs",
+ "code_files": 1,
+ "note": "RSM=.7 with X/Xprime assignment inputs and Bernoulli .9",
+ "started": "2026-12-03T13:29:10Z",
+ "ended": "2026-12-03T13:29:12Z",
+ "answer": {
+  "attempt": 80,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674847,
+    "Factual F1-Score": 0.63629
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18693132530120482
+  },
+  "aggregate_improvement": 0.02018396217094151,
+  "best_aggregate_improvement": 0.023171010363712614,
+  "best_attempt": 73
+ }
+}

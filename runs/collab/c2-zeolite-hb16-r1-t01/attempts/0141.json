@@ -1,0 +1,28 @@
+{
+ "attempt": 141,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/repro/output",
+ "code_folder": "/workspace/work/codex11/repro",
+ "code_files": 5,
+ "note": "Safe CatBoost + RBF + MLP blend, with two-head classification loss doubled based on five-fold OOF evidence",
+ "started": "2026-12-03T17:43:40Z",
+ "ended": "2026-12-03T17:43:45Z",
+ "answer": {
+  "attempt": 141,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0170897909959788,
+    "b_F1": 0.9684295494633621,
+    "E_RMSE": 1.2509859541440957,
+    "Spearman_mean": 0.9340346924932694
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.048559596823218996
+  },
+  "aggregate_improvement": 0.048559596823218996,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

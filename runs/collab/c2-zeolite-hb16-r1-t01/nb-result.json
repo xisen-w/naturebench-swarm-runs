@@ -1,0 +1,33 @@
+{
+  "label": "c2-zeolite-hb16-r1-t01",
+  "task": "s43588-025-00842-5",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T21:12:20.742Z",
+  "attempts_recorded": 335,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best": {
+    "best_attempt": 124,
+    "best_aggregate_improvement": 0.1136263048241488,
+    "best_per_instance_improvement": {
+      "zeolite_osda_binding": 0.1136263048241488
+    },
+    "best_raw_scores": {
+      "zeolite_osda_binding": {
+        "BE_RMSE": 0.9475334801429849,
+        "b_F1": 0.9683030710603003,
+        "E_RMSE": 1.2579816990355421,
+        "Spearman_mean": 0.9371981138830399
+      }
+    },
+    "total_attempts": 335
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #124 corresponds to evaluating `/workspace/work/codex10/w20/output` as a “20 percent power-target model blend,” and the associated codex10 code trains neural profile models on `train_data.csv` targets using `osda_priors_0.pkl` descriptors before predicting test pairs. The trace and files show blending/weight selection among trained model outputs, with no evidence of test target extraction, lookup of withheld answers, random guessing, or evaluator exploitation.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 145997
+}

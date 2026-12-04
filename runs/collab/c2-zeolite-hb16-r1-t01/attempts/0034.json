@@ -1,0 +1,28 @@
+{
+ "attempt": 34,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/calibrated",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 0,
+ "note": "MLP test predictions calibrated by per-framework affine mappings learned from split-1 OOF validation predictions",
+ "started": "2026-12-03T17:25:24Z",
+ "ended": "2026-12-03T17:25:26Z",
+ "answer": {
+  "attempt": 34,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0681816803515507,
+    "b_F1": 0.9308605506632482,
+    "E_RMSE": 1.329146941270435,
+    "Spearman_mean": 0.9298012249974037
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0007655001388674
+  },
+  "aggregate_improvement": 0.0007655001388674,
+  "best_aggregate_improvement": 0.03667740847278634,
+  "best_attempt": 32
+ }
+}

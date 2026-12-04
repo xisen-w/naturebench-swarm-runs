@@ -1,0 +1,39 @@
+{
+ "attempt": 46,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "d0625399648f",
+ "folder": "/workspace/work/codex8/output_treatcut",
+ "note": "codex8 OOF treatment-arm-specific cutoffs for twin mortality; semisynthetic copied from best",
+ "started": "2026-12-03T17:20:46Z",
+ "ended": "2026-12-03T17:20:48Z",
+ "answer": {
+  "attempt": 46,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.672794,
+    "Factual F1-Score": 0.638027
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1894048192771084
+  },
+  "aggregate_improvement": 0.019565588676965617,
+  "best_aggregate_improvement": 0.02453576939985718,
+  "best_attempt": 34
+ }
+}

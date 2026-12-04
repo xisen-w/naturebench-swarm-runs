@@ -1,0 +1,41 @@
+{
+ "attempt": 76,
+ "who": "codex-12",
+ "host": "5d102cdecef5",
+ "folder": "/workspace/work/codex12/full_ens",
+ "code_folder": "/workspace/work/codex12",
+ "code_files": 9,
+ "note": "codex12 five-seed twin paired CatBoost probability ensemble threshold .30",
+ "started": "2026-12-03T09:18:03Z",
+ "ended": "2026-12-03T09:18:04Z",
+ "answer": {
+  "attempt": 76,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.6777,
+    "Factual F1-Score": 0.638957
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18349397590361446
+  },
+  "aggregate_improvement": 0.0210432995203391,
+  "best_aggregate_improvement": 0.02201619108660418,
+  "best_attempt": 45
+ }
+}

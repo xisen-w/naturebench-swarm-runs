@@ -1,0 +1,71 @@
+{
+ "attempt": 12,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "c1b8e41e8b83",
+ "folder": "/workspace/work/codex4/output",
+ "note": "full refreshed model bundle: MUV RF600, Tox21 250-tree RF/SVC blend, HIV ET/RF blend, SIDER RF/Tanimoto blend, optimized QM7/QM8/QM9 and regressions",
+ "started": "2026-12-03T01:34:27Z",
+ "ended": "2026-12-03T01:34:30Z",
+ "answer": {
+  "attempt": 12,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.1558
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.4596
+   },
+   "clintox": {
+    "ROC-AUC (%)": 86.9635
+   },
+   "hiv": {
+    "ROC-AUC (%)": 81.8578
+   },
+   "muv": {
+    "ROC-AUC (%)": 74.7153
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.9872
+   },
+   "tox21": {
+    "ROC-AUC (%)": 74.0989
+   },
+   "esol": {
+    "RMSE": 0.806092
+   },
+   "freesolv": {
+    "RMSE": 2.215448
+   },
+   "lipo": {
+    "RMSE": 0.7094
+   },
+   "qm7": {
+    "MAE": 75.227798
+   },
+   "qm8": {
+    "MAE": 0.019563
+   },
+   "qm9": {
+    "MAE": 1.562758
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.042668478260869565,
+   "tox21": -0.07144235588972427,
+   "clintox": -0.06691523605150221,
+   "hiv": 0.019399750933997515,
+   "bace": -0.02072134831460675,
+   "sider": 0.0013034379671150332,
+   "muv": -0.11053214285714287,
+   "freesolv": -0.007021818181818038,
+   "esol": 0.273790990990991,
+   "lipo": -0.0913846153846154,
+   "qm7": 0.09690518607442966,
+   "qm8": -0.12431034482758631,
+   "qm9": 0.33697157403479
+  },
+  "aggregate_improvement": 0.014874969248727528,
+  "best_aggregate_improvement": 0.015549511069877862,
+  "best_attempt": 11
+ }
+}

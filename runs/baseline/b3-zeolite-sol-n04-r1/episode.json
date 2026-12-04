@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_74xkE9veF9",
+  "goal": {
+    "message_id": "msg_KzBBE7W1ve",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-11-28T16:39:20.683Z"
+  },
+  "ended_by": {
+    "at": "2026-11-28T20:32:49.184Z",
+    "detail": "all 4 agents: DONE @all Independent final check confirms shared predictions byte-match attempt 264, all 61,384 rows pass, and run.py parses. Best BE RMSE 0.9810681605, aggregate +0.0822561641.",
+    "trigger": "said /^DONE\\b/"
+  },
+  "runner": {
+    "started_at": "2026-11-28T16:39:25.464Z",
+    "ended_at": "2026-11-28T20:32:49.249Z",
+    "workspace": "/home/operator/nb/runs/b3-zeolite-sol-n04-r1/workspace"
+  },
+  "totals": {
+    "messages": 787,
+    "checks": 0,
+    "snapshots": 737,
+    "tokens": 5648864,
+    "cached_tokens": 1182961408
+  },
+  "image": "naturebench-task-s43588-025-00842-5:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "ab3736e4b5f09904fbd1d4ab97d6229c1930225ca8b0f18da6a1ca80247a6ab0",
+    "image": "naturebench-task-s43588-025-00842-5:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-2",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-3",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-4",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      }
+    ],
+    "goal_sha256": "6e2e64cd72b5eaad8737ef55a974d1203e25511371405043d18ad9130bbeadd5",
+    "opening_prompt_sha256": {
+      "codex-1": "2af4823f83e07c5e38e751c1687b70be5ce4253a23f8e43a6fa2485909c14f10",
+      "codex-2": "ff22ec558861e39a204fe4040c267e1dca5aaec23e0da8cfa55a354f7f2a9ff2",
+      "codex-3": "a63ec0efea966d8ab5c48312c4fb37da75b080892b14dff6bc2b81519d98f27b",
+      "codex-4": "dd69580ccdc66b44594da5772c1576429e1b0e4b73af24a102d19985b103ef80"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_hIVch67KVM",
+      "session_id": "01a22306-9d4e-7350-af78-ca964d68387c",
+      "turns": 247,
+      "failed_turns": 0,
+      "tokens": 1768473,
+      "usage": {
+        "input": 1407062,
+        "cached": 350477056,
+        "output": 361411
+      }
+    },
+    {
+      "name": "codex-2",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_aJ7UZ7Dhn6",
+      "session_id": "01a22306-9d50-7630-ad70-3c0c6f32cf3e",
+      "turns": 236,
+      "failed_turns": 0,
+      "tokens": 1349059,
+      "usage": {
+        "input": 1023292,
+        "cached": 273102208,
+        "output": 325767
+      }
+    },
+    {
+      "name": "codex-3",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_HR3VSpArhx",
+      "session_id": "01a22306-9d5d-79b1-a732-b7dd02f3f942",
+      "turns": 54,
+      "failed_turns": 0,
+      "tokens": 1366717,
+      "usage": {
+        "input": 1014524,
+        "cached": 297722496,
+        "output": 352193
+      }
+    },
+    {
+      "name": "codex-4",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_Ie2gJvlKf9",
+      "session_id": "01a22306-9d4f-7991-8497-0895aa5ffe7f",
+      "turns": 68,
+      "failed_turns": 0,
+      "tokens": 1164615,
+      "usage": {
+        "input": 891455,
+        "cached": 261659648,
+        "output": 273160
+      }
+    }
+  ]
+}

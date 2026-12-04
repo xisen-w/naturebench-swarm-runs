@@ -1,0 +1,41 @@
+{
+ "attempt": 138,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/joint_700/output",
+ "code_folder": "/workspace/codex13",
+ "code_files": 8,
+ "note": "joint four-class CatBoost depth5, 700 trees, CF threshold .36",
+ "started": "2026-12-03T09:20:30Z",
+ "ended": "2026-12-03T09:20:31Z",
+ "answer": {
+  "attempt": 138,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683521,
+    "Factual F1-Score": 0.638005
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17648072289156616
+  },
+  "aggregate_improvement": 0.022796612773351176,
+  "best_aggregate_improvement": 0.02353757662877283,
+  "best_attempt": 119
+ }
+}

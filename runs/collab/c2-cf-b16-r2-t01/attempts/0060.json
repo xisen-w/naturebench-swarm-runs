@@ -1,0 +1,39 @@
+{
+ "attempt": 60,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "32e62666ee79",
+ "folder": "/workspace/work/codex-11/cf32/output",
+ "note": "codex11 75/25 CatBoost/XGBoost twin CF threshold .32",
+ "started": "2026-12-03T17:21:44Z",
+ "ended": "2026-12-03T17:21:45Z",
+ "answer": {
+  "attempt": 60,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.67854,
+    "Factual F1-Score": 0.64837
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1824819277108433
+  },
+  "aggregate_improvement": 0.021296311568531893,
+  "best_aggregate_improvement": 0.02453576939985718,
+  "best_attempt": 34
+ }
+}

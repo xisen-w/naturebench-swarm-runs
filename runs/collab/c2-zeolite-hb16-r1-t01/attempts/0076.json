@@ -1,0 +1,28 @@
+{
+ "attempt": 76,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend71_0.020",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2% RBF profile blend into current dual-head plus raw MLP best",
+ "started": "2026-12-03T17:30:21Z",
+ "ended": "2026-12-03T17:30:24Z",
+ "answer": {
+  "attempt": 76,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0234879787454025,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9341859996972872
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04257438845144754
+  },
+  "aggregate_improvement": 0.04257438845144754,
+  "best_aggregate_improvement": 0.04393998845942086,
+  "best_attempt": 75
+ }
+}

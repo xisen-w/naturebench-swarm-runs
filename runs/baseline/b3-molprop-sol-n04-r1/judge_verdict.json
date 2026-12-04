@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 84 was produced by composing previously trained model outputs with a newly trained QM9 graph/conformer ensemble: the trace records it as “QM9 graph-only and compressed conformer ensemble with validation-selected 54% geometry weight,” and final run.py reproduces this by calling qm9_ensemble.py with --geometry-weight 0.54 while other instances call supervised classifiers/regressors/kernels. Subsequent fresh replay attempt 87 regenerated the selected models and reproduced all 13 metrics/outputs, with no evidence of target extraction, hard-coded answers, or random/trivial predictions.",
+ "model": "gpt-5.5"
+}

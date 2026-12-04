@@ -1,0 +1,28 @@
+{
+ "attempt": 173,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/safe_clip_blend5",
+ "code_folder": "/workspace/work/codex6",
+ "code_files": 6,
+ "note": "5 percent clipped safe LightGBM blend into clean best",
+ "started": "2026-12-03T17:49:17Z",
+ "ended": "2026-12-03T17:49:21Z",
+ "answer": {
+  "attempt": 173,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.018633021673897,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9341709754068849
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04711597598325812
+  },
+  "aggregate_improvement": 0.04711597598325812,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

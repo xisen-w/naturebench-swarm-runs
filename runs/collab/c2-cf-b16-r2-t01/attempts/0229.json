@@ -1,0 +1,39 @@
+{
+ "attempt": 229,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "44f5f851db96",
+ "folder": "/workspace/work/codex7/repro221",
+ "note": "Reproduce best CF-only 3.75% ExtraTrees blend",
+ "started": "2026-12-03T17:42:47Z",
+ "ended": "2026-12-03T17:42:49Z",
+ "answer": {
+  "attempt": 229,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.692174,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.166055421686747
+  },
+  "aggregate_improvement": 0.025402938074555965,
+  "best_aggregate_improvement": 0.025402938074555965,
+  "best_attempt": 219
+ }
+}

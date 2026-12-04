@@ -1,0 +1,41 @@
+{
+ "attempt": 48,
+ "who": "codex-16",
+ "host": "5d986d772dfa",
+ "folder": "/workspace/work/codex16/output_rsm31",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 9,
+ "note": "CatBoost paired response with rsm=.8 and CF threshold .31",
+ "started": "2026-12-03T13:22:37Z",
+ "ended": "2026-12-03T13:22:39Z",
+ "answer": {
+  "attempt": 48,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680813,
+    "Factual F1-Score": 0.637802
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17974337349397587
+  },
+  "aggregate_improvement": 0.021980950122748748,
+  "best_aggregate_improvement": 0.02279691397817043,
+  "best_attempt": 39
+ }
+}

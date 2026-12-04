@@ -1,0 +1,41 @@
+{
+ "attempt": 286,
+ "who": "codex-6",
+ "host": "49defa198837",
+ "folder": "/workspace/work/codex-6/query_uy_full/output",
+ "code_folder": "/workspace/work/codex-6/query_uy_full/code",
+ "code_files": 1,
+ "note": "explicit query_X by Uy interaction in CatBoost and ExtraTrees, current qcut blend",
+ "started": "2026-12-03T14:26:37Z",
+ "ended": "2026-12-03T14:26:38Z",
+ "answer": {
+  "attempt": 286,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685562,
+    "Factual F1-Score": 0.645682
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1740216867469879
+  },
+  "aggregate_improvement": 0.02341137180949574,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

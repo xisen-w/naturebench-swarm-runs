@@ -1,0 +1,104 @@
+{
+ "arm": "c1-molprop-i4-r1",
+ "runs": [
+  "c1-molprop-i4-r1-t01",
+  "c1-molprop-i4-r1-t02",
+  "c1-molprop-i4-r1-t03",
+  "c1-molprop-i4-r1-t04"
+ ],
+ "attempts_with_files": 471,
+ "excluded": 0,
+ "exclude": {
+  "who": [],
+  "note": null
+ },
+ "unique_predictions_per_unit": {
+  "bace": 52,
+  "bbbp": 93,
+  "clintox": 24,
+  "hiv": 31,
+  "muv": 37,
+  "sider": 37,
+  "tox21": 41,
+  "esol": 33,
+  "freesolv": 99,
+  "lipo": 24,
+  "qm7": 24,
+  "qm8": 20,
+  "qm9": 23
+ },
+ "best_single_full": 0.0666,
+ "merged_full": 0.0889,
+ "single_half": 0.061,
+ "merged_half": 0.0654,
+ "merge_gain_half": 0.0043,
+ "merge_gain_half_sd": 0.0121,
+ "splits": 40,
+ "unit_owner_share": {
+  "bace": {
+   "c1-molprop-i4-r1-t03": 0.97,
+   "c1-molprop-i4-r1-t01": 0.03
+  },
+  "bbbp": {
+   "c1-molprop-i4-r1-t02": 0.57,
+   "c1-molprop-i4-r1-t03": 0.31,
+   "c1-molprop-i4-r1-t04": 0.09,
+   "c1-molprop-i4-r1-t01": 0.03
+  },
+  "clintox": {
+   "c1-molprop-i4-r1-t04": 0.42,
+   "c1-molprop-i4-r1-t01": 0.25,
+   "c1-molprop-i4-r1-t02": 0.17,
+   "c1-molprop-i4-r1-t03": 0.15
+  },
+  "hiv": {
+   "c1-molprop-i4-r1-t01": 0.46,
+   "c1-molprop-i4-r1-t04": 0.3,
+   "c1-molprop-i4-r1-t03": 0.23,
+   "c1-molprop-i4-r1-t02": 0.01
+  },
+  "muv": {
+   "c1-molprop-i4-r1-t04": 0.89,
+   "c1-molprop-i4-r1-t02": 0.07,
+   "c1-molprop-i4-r1-t01": 0.04
+  },
+  "sider": {
+   "c1-molprop-i4-r1-t04": 0.55,
+   "c1-molprop-i4-r1-t02": 0.33,
+   "c1-molprop-i4-r1-t01": 0.1,
+   "c1-molprop-i4-r1-t03": 0.03
+  },
+  "tox21": {
+   "c1-molprop-i4-r1-t01": 0.55,
+   "c1-molprop-i4-r1-t04": 0.41,
+   "c1-molprop-i4-r1-t03": 0.04
+  },
+  "esol": {
+   "c1-molprop-i4-r1-t01": 0.42,
+   "c1-molprop-i4-r1-t04": 0.23,
+   "c1-molprop-i4-r1-t02": 0.19,
+   "c1-molprop-i4-r1-t03": 0.16
+  },
+  "freesolv": {
+   "c1-molprop-i4-r1-t01": 0.59,
+   "c1-molprop-i4-r1-t02": 0.16,
+   "c1-molprop-i4-r1-t03": 0.15,
+   "c1-molprop-i4-r1-t04": 0.1
+  },
+  "lipo": {
+   "c1-molprop-i4-r1-t03": 0.94,
+   "c1-molprop-i4-r1-t02": 0.04,
+   "c1-molprop-i4-r1-t01": 0.03
+  },
+  "qm7": {
+   "c1-molprop-i4-r1-t01": 0.97,
+   "c1-molprop-i4-r1-t02": 0.03
+  },
+  "qm8": {
+   "c1-molprop-i4-r1-t01": 1.0
+  },
+  "qm9": {
+   "c1-molprop-i4-r1-t03": 1.0
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "attempt": 4,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "3ea1c6314c2e",
+ "folder": "/workspace/work/attempt4",
+ "note": "Standalone Tanimoto SVM on small classification tasks; no MUV similarity blend; descriptor LightGBM regression",
+ "started": "2026-12-02T13:23:15Z",
+ "ended": "2026-12-02T13:23:17Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.9315
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4731
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.6692
+   },
+   "esol": {
+    "RMSE": 0.799459
+   },
+   "freesolv": {
+    "RMSE": 2.69644
+   },
+   "lipo": {
+    "RMSE": 0.876535
+   },
+   "qm7": {
+    "MAE": 74.676146
+   },
+   "qm8": {
+    "MAE": 0.022228
+   },
+   "qm9": {
+    "MAE": 4.877245
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.07682706766917285,
+   "clintox": -0.07729184549356233,
+   "hiv": -0.029495641344956382,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08960595238095236,
+   "freesolv": -0.22565454545454533,
+   "esol": 0.2797666666666667,
+   "lipo": -0.3485153846153845,
+   "qm7": 0.10352765906362539,
+   "qm8": -0.2774712643678163,
+   "qm9": -1.0692596521001272
+  },
+  "aggregate_improvement": -0.1451171772157985,
+  "best_aggregate_improvement": -0.1451171772157985,
+  "best_attempt": 4
+ }
+}

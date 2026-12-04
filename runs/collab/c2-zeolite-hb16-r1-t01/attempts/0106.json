@@ -1,0 +1,28 @@
+{
+ "attempt": 106,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/catblend_0.15",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 19,
+ "note": "15 percent clean static CatBoost blend with raw/direct plus conditional profile MLP",
+ "started": "2026-12-03T17:36:35Z",
+ "ended": "2026-12-03T17:36:38Z",
+ "answer": {
+  "attempt": 106,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.01630606814774,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9353857342050352
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04929273325749289
+  },
+  "aggregate_improvement": 0.04929273325749289,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

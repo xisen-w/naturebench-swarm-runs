@@ -1,0 +1,39 @@
+{
+ "attempt": 378,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "32e62666ee79",
+ "folder": "/workspace/work/codex-11/bylevel06/output",
+ "note": "CF XGBoost colsample_bylevel .6; factual and threshold paths fixed",
+ "started": "2026-12-03T18:09:23Z",
+ "ended": "2026-12-03T18:09:25Z",
+ "answer": {
+  "attempt": 378,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688097,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17096746987951808
+  },
+  "aggregate_improvement": 0.024174926026363196,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

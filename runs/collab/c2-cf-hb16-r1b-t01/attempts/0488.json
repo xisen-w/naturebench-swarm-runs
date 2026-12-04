@@ -1,0 +1,41 @@
+{
+ "attempt": 488,
+ "who": "codex-9",
+ "host": "37722685bb9d",
+ "folder": "/workspace/codex9/direct_blend/out",
+ "code_folder": "/workspace/codex9/direct_blend",
+ "code_files": 1,
+ "note": "Twin 80% direct Y_prime and 20% joint probability blend, threshold .374; heldout F1 +.0018",
+ "started": "2026-12-03T09:55:36Z",
+ "ended": "2026-12-03T09:55:38Z",
+ "answer": {
+  "attempt": 488,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682268,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17799036144578312
+  },
+  "aggregate_improvement": 0.022419203134796936,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

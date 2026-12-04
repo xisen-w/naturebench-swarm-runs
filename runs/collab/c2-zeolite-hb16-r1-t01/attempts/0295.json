@@ -1,0 +1,28 @@
+{
+ "attempt": 295,
+ "who": "codex-16",
+ "host": "011d76b79c08",
+ "folder": "/workspace/work/codex16/twohead_corrected/output",
+ "code_folder": "/workspace/work/codex3/twohead_full_corrected",
+ "code_files": 1,
+ "note": "Three-seed two-head PairNet blend, mean component clipped before 25% blend; matched OOF affine map",
+ "started": "2026-12-03T20:00:42Z",
+ "ended": "2026-12-03T20:00:44Z",
+ "answer": {
+  "attempt": 295,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007910651988297,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9524288998196301
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05714625632526002
+  },
+  "aggregate_improvement": 0.05714625632526002,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

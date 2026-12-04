@@ -1,0 +1,28 @@
+{
+ "attempt": 47,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/blend_output",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 8,
+ "note": "Raw four-seed masked MLP blended with 15% numeric descriptor RBF KRR",
+ "started": "2026-12-03T17:26:41Z",
+ "ended": "2026-12-03T17:26:44Z",
+ "answer": {
+  "attempt": 47,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0283243315395778,
+    "b_F1": 0.9225127858728167,
+    "E_RMSE": 1.2920662552083346,
+    "Spearman_mean": 0.934393739155767
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03805020435960912
+  },
+  "aggregate_improvement": 0.03805020435960912,
+  "best_aggregate_improvement": 0.03805020435960912,
+  "best_attempt": 47
+ }
+}

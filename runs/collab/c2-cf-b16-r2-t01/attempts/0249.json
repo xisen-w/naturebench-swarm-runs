@@ -1,0 +1,39 @@
+{
+ "attempt": 249,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "e173cf351d96",
+ "folder": "/workspace/work/codex13/et_directcf_out",
+ "note": "4% direct Y_prime ExtraTrees complement on CF head, base CB/XGB pooled blend unchanged",
+ "started": "2026-12-03T17:46:14Z",
+ "ended": "2026-12-03T17:46:16Z",
+ "answer": {
+  "attempt": 249,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690497,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16807590361445776
+  },
+  "aggregate_improvement": 0.024897817592628275,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

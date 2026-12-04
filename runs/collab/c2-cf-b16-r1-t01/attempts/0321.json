@@ -1,0 +1,39 @@
+{
+ "attempt": 321,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "7d3de2a5ed60",
+ "folder": "/workspace/work/codex8/factual_q_sweep/q_0.299550",
+ "note": "current stacked model, factual threshold .29955 CF .594",
+ "started": "2026-12-03T14:12:19Z",
+ "ended": "2026-12-03T14:12:20Z",
+ "answer": {
+  "attempt": 321,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691743,
+    "Factual F1-Score": 0.649038
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1665746987951807
+  },
+  "aggregate_improvement": 0.025273118797447543,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

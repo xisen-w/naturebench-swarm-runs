@@ -1,0 +1,28 @@
+{
+ "attempt": 183,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/gamma0.74_wide20",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 13,
+ "note": "20 percent width768-only MLP blended into gamma 0.74 clean base",
+ "started": "2026-12-03T17:50:51Z",
+ "ended": "2026-12-03T17:50:55Z",
+ "answer": {
+  "attempt": 183,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0147218603064907,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.934727639833998
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05077468633630426
+  },
+  "aggregate_improvement": 0.05077468633630426,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 456,
+ "who": "/home/agents/codex-14/.codex",
+ "host": "9c45ebe3cd88",
+ "folder": "/workspace/work/codex14/out_risk_round1",
+ "note": "Round factual-risk meta feature to 1 decimal, keeping the current model and q=.5985",
+ "started": "2026-12-03T14:37:32Z",
+ "ended": "2026-12-03T14:37:33Z",
+ "answer": {
+  "attempt": 456,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681239,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17923012048192763
+  },
+  "aggregate_improvement": 0.02210926337576081,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

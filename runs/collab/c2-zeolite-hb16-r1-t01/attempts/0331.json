@@ -1,0 +1,28 @@
+{
+ "attempt": 331,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/branchblend40_affine/output",
+ "code_folder": "/workspace/work/codex6/branchblend40_affine_full",
+ "code_files": 1,
+ "note": "Source-complete #314 40% final-output blend with matched OOF affine map",
+ "started": "2026-12-03T20:48:06Z",
+ "ended": "2026-12-03T20:48:09Z",
+ "answer": {
+  "attempt": 331,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0072746510862736,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9555359176659075
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.057741205719107944
+  },
+  "aggregate_improvement": 0.057741205719107944,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

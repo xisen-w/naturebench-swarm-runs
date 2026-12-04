@@ -1,0 +1,28 @@
+{
+ "attempt": 103,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/rootrepro",
+ "code_folder": "/workspace",
+ "code_files": 773,
+ "note": "reproduce two-head plus five-seed raw MLP using shared run.py",
+ "started": "2026-12-03T17:35:41Z",
+ "ended": "2026-12-03T17:35:45Z",
+ "answer": {
+  "attempt": 103,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0217886231542213,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9388556110905331
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04416405691840851
+  },
+  "aggregate_improvement": 0.04416405691840851,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

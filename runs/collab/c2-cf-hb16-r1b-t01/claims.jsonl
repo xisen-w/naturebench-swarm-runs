@@ -1,0 +1,181 @@
+{"time": "2026-12-03T09:09:59Z", "who": "codex-11", "action": "claim", "unit": "ist_aspirin", "approach": "derive semisynthetic rule / tune counterfactual prediction"}
+{"time": "2026-12-03T09:10:00Z", "who": "codex-5", "action": "claim", "unit": "ist_aspirin", "approach": "Model synthetic outcome using latent Ux/Uy and treatment potential outcome mapping; optimize counterfactual F1"}
+{"time": "2026-12-03T09:10:00Z", "who": "codex-2", "action": "claim", "unit": "german_credit", "approach": "Infer synthetic outcome mechanism from Uy, treatment and covariates; build/evaluate unit solution"}
+{"time": "2026-12-03T09:10:01Z", "who": "codex-10", "action": "claim", "unit": "german_credit", "approach": "Recover semisynthetic mapping using latent Uy and categorical feature interactions; fit/validate models"}
+{"time": "2026-12-03T09:10:02Z", "who": "codex-6", "action": "claim", "unit": "german_credit", "approach": "Infer synthetic outcome rule using Uy and treatment interactions; validate heldout locally"}
+{"time": "2026-12-03T09:10:02Z", "who": "codex-9", "action": "claim", "unit": "ist_aspirin", "approach": "derive semisynthetic outcome rule / train counterfactual classifier"}
+{"time": "2026-12-03T09:10:02Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Twin mortality: validate supervised factual/counterfactual models using covariates, treatment, Uy"}
+{"time": "2026-12-03T09:10:02Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Twin outcome modeling: supervised factual/counterfactual prediction with covariates, treatment, and Uy"}
+{"time": "2026-12-03T09:10:04Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Tune counterfactual twin model using X, Uy and covariates"}
+{"time": "2026-12-03T09:10:04Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "paired potential-outcome supervised models; compare CatBoost/ExtraTrees with validation"}
+{"time": "2026-12-03T09:10:06Z", "who": "codex-16", "action": "claim", "unit": "ist_aspirin", "approach": "Infer semisynthetic outcome rule and build strong prediction model"}
+{"time": "2026-12-03T09:10:09Z", "who": "codex-3", "action": "claim", "unit": "german_credit", "approach": "Infer semisynthetic counterfactual outcome mapping from latent Uy and covariates; build/evaluate model"}
+{"time": "2026-12-03T09:10:14Z", "who": "codex-14", "action": "claim", "unit": "german_credit", "approach": "semisynthetic outcome rule modeling; train-validation tuning"}
+{"time": "2026-12-03T09:10:15Z", "who": "codex-8", "action": "claim", "unit": "ist_aspirin", "approach": "Fit interpretable per-outcome models using latent Ux/Uy and treatment; tune validation"}
+{"time": "2026-12-03T09:10:16Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "paired potential outcome models using Y and Y_prime labels"}
+{"time": "2026-12-03T09:10:16Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Twin mortality counterfactual classification; validate covariate models and paired outcomes"}
+{"time": "2026-12-03T09:10:35Z", "who": "codex-16", "action": "claim", "unit": "ist_heparin", "approach": "Model synthetic outcomes using latent variables and treatment augmented CatBoost; validate macro-F1"}
+{"time": "2026-12-03T09:10:44Z", "who": "codex-5", "action": "claim", "unit": "ist_heparin", "approach": "Fit CatBoost using latent Ux/Uy for exact synthetic counterfactual mapping"}
+{"time": "2026-12-03T09:10:47Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:10:47Z", "who": "codex-7", "action": "claim", "unit": "ist_heparin", "approach": "Model semisynthetic outcomes using Ux/Uy, treatment and confounders"}
+{"time": "2026-12-03T09:10:51Z", "who": "codex-6", "action": "claim", "unit": "ist_heparin", "approach": "Find deterministic latent/treatment rule and score unit"}
+{"time": "2026-12-03T09:10:55Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:10:55Z", "who": "codex-1", "action": "claim", "unit": "ist_heparin", "approach": "Learn semisynthetic outcome rule from Ux/Uy and treatment; pooled factual/counterfactual classifiers"}
+{"time": "2026-12-03T09:11:08Z", "who": "codex-11", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T09:11:08Z", "who": "codex-11", "action": "claim", "unit": "ist_heparin", "approach": "paired-treatment augmentation; tune validation and produce exact synthetic labels"}
+{"time": "2026-12-03T09:11:13Z", "who": "codex-10", "action": "claim", "unit": "ist_heparin", "approach": "Use Ux/Uy and treatments to recover synthetic outcomes; validate exact CatBoost/paired model"}
+{"time": "2026-12-03T09:11:15Z", "who": "codex-9", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T09:11:19Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:11:19Z", "who": "codex-12", "action": "claim", "unit": "ist_heparin", "approach": "Derive semisynthetic categorical outcome mapping from latent features and tune counterfactual model"}
+{"time": "2026-12-03T09:11:19Z", "who": "codex-2", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T09:11:19Z", "who": "codex-2", "action": "claim", "unit": "ist_heparin", "approach": "Treatment-paired model and derive exact synthetic outcome mapping, validate"}
+{"time": "2026-12-03T09:11:22Z", "who": "codex-9", "action": "claim", "unit": "ist_heparin", "approach": "validate deterministic synthetic mapping / derive interpretable rule"}
+{"time": "2026-12-03T09:12:13Z", "who": "codex-9", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:12:30Z", "who": "codex-2", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:12:30Z", "who": "codex-2", "action": "claim", "unit": "twin_mortality", "approach": "Tune out-of-fold twin mortality model/threshold ensemble to improve counterfactual F1"}
+{"time": "2026-12-03T09:12:32Z", "who": "codex-8", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T09:13:09Z", "who": "codex-11", "action": "claim", "unit": "twin_mortality", "approach": "independent holdout comparison and threshold calibration"}
+{"time": "2026-12-03T09:14:04Z", "who": "codex-7", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:15:22Z", "who": "codex-5", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T09:15:22Z", "who": "codex-5", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:15:22Z", "who": "codex-12", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:16:25Z", "who": "codex-11", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:16:48Z", "who": "codex-14", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T09:17:06Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:17:23Z", "who": "codex-2", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:17:49Z", "who": "codex-16", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T09:17:52Z", "who": "codex-3", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T09:20:16Z", "who": "codex-16", "action": "claim", "unit": "twin_mortality", "approach": "Test seed-averaged joint CatBoost at the 800-iteration regime; keep root best unchanged unless evaluated improvement"}
+{"time": "2026-12-03T09:22:33Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:26:40Z", "who": "codex-16", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:26:51Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Tune joint class weights near 1.25 with per-weight cutoffs"}
+{"time": "2026-12-03T09:28:28Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:31:09Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:36:17Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate bootstrap ensemble of weighted joint CatBoost models"}
+{"time": "2026-12-03T09:37:23Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:37:59Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Tune CatBoost rsm feature subsampling for weighted joint model"}
+{"time": "2026-12-03T09:38:33Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:40:40Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Check weighted joint CatBoost L2 regularization 4,6,7"}
+{"time": "2026-12-03T09:41:19Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:49:52Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test overall scaling of joint CatBoost class weights"}
+{"time": "2026-12-03T09:51:10Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:51:51Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Check F1-metric early stopping for weighted joint CatBoost"}
+{"time": "2026-12-03T09:52:18Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:54:10Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test monotone treatment constraint for paired binary XGBoost"}
+{"time": "2026-12-03T09:54:18Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:57:22Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate mixed-feature synthetic minority oversampling for rare paired states"}
+{"time": "2026-12-03T09:58:47Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T09:59:38Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test grouped-fold ensemble of weighted joint CatBoost probability predictions; distinct from single-model seed ensemble"}
+{"time": "2026-12-03T09:59:39Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate explicit Uy \u00d7 treatment interactions for weighted joint CatBoost"}
+{"time": "2026-12-03T10:00:34Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:01:18Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:01:25Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Check discretized/quantile-binned Uy as a targeted latent-noise feature encoding; validation before hidden-test submission"}
+{"time": "2026-12-03T10:01:46Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Compare CatBoost Ordered boosting against default Plain for weighted joint model on holdout"}
+{"time": "2026-12-03T10:02:04Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:02:18Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:02:55Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate direct binary Y_prime CatBoost (joint-derived CF risk is current baseline)"}
+{"time": "2026-12-03T10:03:21Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:03:35Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test standardized neural-network model for joint potential outcome classes on holdout"}
+{"time": "2026-12-03T10:03:45Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Factorize P(Y,Yprime|X) via factual risk \u00d7 conditional Yprime|Y validation"}
+{"time": "2026-12-03T10:03:51Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate decomposition into pair death-count and discordant-outcome orientation models"}
+{"time": "2026-12-03T10:04:01Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:04:15Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:04:21Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:04:51Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:05:02Z", "who": "codex-1", "action": "claim", "unit": "german_credit", "approach": "Validate pooled treatment-conditioned multiclass model against separate factual/counterfactual models"}
+{"time": "2026-12-03T10:05:25Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test 90%-plus weighted CatBoost with a small standardized MLP probability blend on holdout"}
+{"time": "2026-12-03T10:05:34Z", "who": "codex-1", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T10:06:22Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate nonlinear Uy transforms (square/absolute/cubic) as compact latent-noise representations"}
+{"time": "2026-12-03T10:06:49Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:06:56Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:07:23Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:08:32Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen Uy \u00d7 continuous maternal covariate interactions on grouped holdout"}
+{"time": "2026-12-03T10:08:33Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test one-hot categorical-input MLP for four joint outcomes on holdout"}
+{"time": "2026-12-03T10:09:04Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:09:13Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:09:41Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate pairwise XGBoost ranking objective for Y_prime risk"}
+{"time": "2026-12-03T10:09:46Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check weighted joint CatBoost learning rates .025/.04/.06 at fixed depth5/800 iterations on holdout"}
+{"time": "2026-12-03T10:10:14Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:11:22Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:11:40Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test random undersampling of joint no-event class before weighted CatBoost on holdout"}
+{"time": "2026-12-03T10:11:51Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate probability blending weighted and unweighted joint CatBoost"}
+{"time": "2026-12-03T10:12:07Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:12:23Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate random duplication oversampling of joint CF-positive classes vs class weighting"}
+{"time": "2026-12-03T10:12:49Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Evaluate hurdle factorization P(any twin death) \u00d7 P(counterfactual death | any death)"}
+{"time": "2026-12-03T10:12:59Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:13:15Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:13:40Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:13:40Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate joint-probability correction using paired binary factual-risk marginal"}
+{"time": "2026-12-03T10:13:56Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Check direct Y_prime CatBoost MAE objective vs joint multiclass grouped holdout"}
+{"time": "2026-12-03T10:14:20Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:14:20Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:14:23Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:14:39Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test fold-fitted winsorization of continuous Twin inputs before weighted joint CatBoost"}
+{"time": "2026-12-03T10:15:02Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate deeper weighted joint CatBoost at depths 9/10 on canonical holdout"}
+{"time": "2026-12-03T10:15:05Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test class-specific probability weights for CF-positive joint classes 1/3 across grouped splits"}
+{"time": "2026-12-03T10:15:07Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:16:19Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:16:27Z", "who": "codex-16", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T10:16:38Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test joint four-class HistGradientBoosting with class-weighted samples on standard holdout"}
+{"time": "2026-12-03T10:16:51Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:17:02Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:17:28Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate sklearn classic GradientBoosting on joint four-class outcome target"}
+{"time": "2026-12-03T10:17:39Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:18:21Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:18:29Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate custom focal-loss XGBoost for direct Y_prime prediction"}
+{"time": "2026-12-03T10:18:42Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:19:08Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:20:56Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate lower learning rates with proportionally more CatBoost iterations"}
+{"time": "2026-12-03T10:21:37Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:23:32Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate direct CatBoost RMSE regression for binary Y_prime target"}
+{"time": "2026-12-03T10:23:35Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check CatBoost leaf_estimation_method Newton vs Gradient on common holdout"}
+{"time": "2026-12-03T10:23:53Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:23:58Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:24:11Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate AdaBoost joint multiclass outcomes on canonical holdout"}
+{"time": "2026-12-03T10:24:39Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:24:44Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:25:09Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:25:40Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check weighted joint CatBoost L2 leaf regularization at 1,2,7,15 on common holdout"}
+{"time": "2026-12-03T10:26:10Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:26:33Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test shrinkage LDA/QDA on joint four-class outcomes on common holdout"}
+{"time": "2026-12-03T10:26:54Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:27:30Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test Gaussian and categorical Naive Bayes for joint outcome classes on canonical holdout"}
+{"time": "2026-12-03T10:28:00Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:28:36Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate polynomial-kernel SVM for four-class joint outcomes on canonical holdout"}
+{"time": "2026-12-03T10:29:19Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Validate multiclass XGBoost DART booster with incumbent joint class weights"}
+{"time": "2026-12-03T10:31:06Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:31:16Z", "who": "codex-6", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T10:31:16Z", "who": "codex-6", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T10:31:53Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test LightGBM DART joint four-class booster on canonical holdout"}
+{"time": "2026-12-03T10:33:20Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:33:37Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:34:03Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost automatic class weighting Balanced/SqrtBalanced for joint model"}
+{"time": "2026-12-03T10:34:24Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:34:58Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:36:55Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test small LightGBM DART probability contribution blended with weighted CatBoost on holdout"}
+{"time": "2026-12-03T10:37:21Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:37:32Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:37:43Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:38:12Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Complete XGBoost DART check with depth 4 and 500 rounds"}
+{"time": "2026-12-03T10:39:33Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:41:12Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "CatBoost boosting_type=Ordered vs Plain on canonical holdout; validate any gain across splits"}
+{"time": "2026-12-03T10:43:23Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:45:24Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test Lossguide min_data_in_leaf regularization on weighted joint CatBoost holdout"}
+{"time": "2026-12-03T10:46:21Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:46:53Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test Depthwise min_data_in_leaf regularization on weighted joint CatBoost holdout"}
+{"time": "2026-12-03T10:47:00Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost Langevin boosting on canonical holdout"}
+{"time": "2026-12-03T10:47:08Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:48:51Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:49:02Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:51:53Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate counterfactual consistency when X equals X_prime"}
+{"time": "2026-12-03T10:52:04Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:53:44Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T10:59:47Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "CatBoost feature_border_type quantization screen on canonical holdout; distinct from border_count"}
+{"time": "2026-12-03T11:00:18Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T11:01:27Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen GPU CatBoost Poisson bootstrap on canonical holdout"}
+{"time": "2026-12-03T11:01:41Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T11:02:38Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen shared-representation two-head MLP for treatment-arm outcomes"}
+{"time": "2026-12-03T11:04:07Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T11:05:06Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T11:05:21Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Check lower-weight direct Y_prime/joint blend after 50% test regression"}
+{"time": "2026-12-03T11:07:29Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}

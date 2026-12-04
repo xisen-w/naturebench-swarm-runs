@@ -1,0 +1,28 @@
+{
+ "attempt": 310,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/branchblend40_cached/output",
+ "code_folder": "/workspace/work/codex10/branchblend40_cached",
+ "code_files": 1,
+ "note": "Cached 40% BE blend of #281 and corrected four-seed/.30 #303; preserve root auxiliary outputs",
+ "started": "2026-12-03T20:30:01Z",
+ "ended": "2026-12-03T20:30:03Z",
+ "answer": {
+  "attempt": 310,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007461862434663,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9494610221906783
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05756607817150327
+  },
+  "aggregate_improvement": 0.05756607817150327,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

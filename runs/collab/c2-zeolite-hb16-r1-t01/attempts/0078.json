@@ -1,0 +1,28 @@
+{
+ "attempt": 78,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/repro64",
+ "code_folder": "/workspace",
+ "code_files": 571,
+ "note": "Reproduced 75/25 neural profile and 10-percent RBF blend",
+ "started": "2026-12-03T17:30:37Z",
+ "ended": "2026-12-03T17:30:41Z",
+ "answer": {
+  "attempt": 78,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0268693545467749,
+    "b_F1": 0.9262828501010772,
+    "E_RMSE": 1.290234563711657,
+    "Spearman_mean": 0.9344741552471513
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03941126796372787
+  },
+  "aggregate_improvement": 0.03941126796372787,
+  "best_aggregate_improvement": 0.04424554168321463,
+  "best_attempt": 77
+ }
+}

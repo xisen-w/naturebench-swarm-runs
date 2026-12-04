@@ -1,0 +1,28 @@
+{
+ "attempt": 262,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/pair25matched/output",
+ "code_folder": "/workspace/work/codex12/pair25matched",
+ "code_files": 1,
+ "note": "Matched 12-epoch/25% PairNet on exact #252 width25 base with matched best-checkpoint OOF affine map",
+ "started": "2026-12-03T18:37:56Z",
+ "ended": "2026-12-03T18:38:00Z",
+ "answer": {
+  "attempt": 262,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0106499286110173,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9489797255051052
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.054583789886793854
+  },
+  "aggregate_improvement": 0.054583789886793854,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

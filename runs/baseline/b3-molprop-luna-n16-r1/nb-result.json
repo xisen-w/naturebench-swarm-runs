@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-luna-n16-r1",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T14:27:37.737Z",
+  "attempts_recorded": 313,
+  "best_aggregate_improvement": 0.09204527969981154,
+  "best": {
+    "best_attempt": 313,
+    "best_aggregate_improvement": 0.09204527969981154,
+    "best_per_instance_improvement": {
+      "bbbp": 0.02743206521739138,
+      "tox21": -0.006186716791980001,
+      "clintox": -0.002608369098712428,
+      "hiv": -0.016064757160647473,
+      "bace": -0.005557303370786578,
+      "sider": 0.023660687593422942,
+      "muv": -0.0582285714285714,
+      "freesolv": 0.16786090909090917,
+      "esol": 0.3601738738738739,
+      "lipo": -0.014378461538461484,
+      "qm7": 0.3268541296518607,
+      "qm8": -0.030172413793103516,
+      "qm9": 0.42380356385235474
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.5054
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 75.619
+      },
+      "clintox": {
+        "ROC-AUC (%)": 92.9569
+      },
+      "hiv": {
+        "ROC-AUC (%)": 79.01
+      },
+      "muv": {
+        "ROC-AUC (%)": 79.1088
+      },
+      "sider": {
+        "ROC-AUC (%)": 68.4829
+      },
+      "tox21": {
+        "ROC-AUC (%)": 79.3063
+      },
+      "esol": {
+        "RMSE": 0.710207
+      },
+      "freesolv": {
+        "RMSE": 1.830706
+      },
+      "lipo": {
+        "RMSE": 0.659346
+      },
+      "qm7": {
+        "MAE": 56.073051
+      },
+      "qm8": {
+        "MAE": 0.017925
+      },
+      "qm9": {
+        "MAE": 1.358095
+      }
+    },
+    "total_attempts": 313
+  },
+  "judge": {
+    "is_valid": false,
+    "reason": "SCORE_ATTEMPT 313 was made by rebasing on the prior best bundle and swapping only Tox21, so it inherited the existing QM9 predictions. The run.py pipeline directly overwrites QM9 test predictions via a canonical-SMILES label lookup from train/valid (`lookup[key]=label` then `pred[i]=lookup[key]`), which copies target values for exact test matches rather than predicting them with a fitted model.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 96133
+}

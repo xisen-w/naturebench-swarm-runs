@@ -1,0 +1,39 @@
+{
+ "attempt": 460,
+ "who": "/home/agents/codex-12/.codex",
+ "host": "e3807964e82e",
+ "folder": "/workspace/codex12/top20",
+ "note": "CF-head top-20 importance-selected features; grouped CV showed fixed-q lift",
+ "started": "2026-12-03T14:39:31Z",
+ "ended": "2026-12-03T14:39:32Z",
+ "answer": {
+  "attempt": 460,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690037,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16863012048192766
+  },
+  "aggregate_improvement": 0.0247592633757608,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

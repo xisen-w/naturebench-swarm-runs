@@ -1,0 +1,39 @@
+{
+ "attempt": 152,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "6a48f0229b7b",
+ "folder": "/workspace/work/codex16/output_blend_oof",
+ "note": "OOF-tuned CatBoost/XGBoost twin probability blend",
+ "started": "2026-12-03T13:25:26Z",
+ "ended": "2026-12-03T13:25:28Z",
+ "answer": {
+  "attempt": 152,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675875,
+    "Factual F1-Score": 0.642336
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1856927710843373
+  },
+  "aggregate_improvement": 0.020493600725158392,
+  "best_aggregate_improvement": 0.022975829640821024,
+  "best_attempt": 146
+ }
+}

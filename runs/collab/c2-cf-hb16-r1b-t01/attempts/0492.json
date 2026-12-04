@@ -1,0 +1,41 @@
+{
+ "attempt": 492,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/class2up38_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 31,
+ "note": "Joint twin class2 upweight 1.25, CF threshold .38",
+ "started": "2026-12-03T09:56:11Z",
+ "ended": "2026-12-03T09:56:12Z",
+ "answer": {
+  "attempt": 492,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.6814,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1790361445783132
+  },
+  "aggregate_improvement": 0.022157757351664413,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

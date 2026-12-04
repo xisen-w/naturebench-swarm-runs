@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-sol-n16-r1",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T23:40:20.854Z",
+  "attempts_recorded": 129,
+  "best_aggregate_improvement": 0.16468272423851552,
+  "best": {
+    "best_attempt": 129,
+    "best_aggregate_improvement": 0.16468272423851552,
+    "best_per_instance_improvement": {
+      "bbbp": 0.057868206521739185,
+      "tox21": -0.012586466165413583,
+      "clintox": 0.002460300429184495,
+      "hiv": 0.010844333748443371,
+      "bace": -0.025606741573033668,
+      "sider": 0.02616442451420028,
+      "muv": -0.018897619047619076,
+      "freesolv": 0.237129090909091,
+      "esol": 0.3480288288288289,
+      "lipo": 0.06351384615384613,
+      "qm7": 0.34974798319327727,
+      "qm8": 0.19764367816091952,
+      "qm9": 0.904565549427238
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 86.721
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 77.8591
+      },
+      "clintox": {
+        "ROC-AUC (%)": 93.4293
+      },
+      "hiv": {
+        "ROC-AUC (%)": 81.1708
+      },
+      "muv": {
+        "ROC-AUC (%)": 82.4126
+      },
+      "sider": {
+        "ROC-AUC (%)": 68.6504
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.7956
+      },
+      "esol": {
+        "RMSE": 0.723688
+      },
+      "freesolv": {
+        "RMSE": 1.678316
+      },
+      "lipo": {
+        "RMSE": 0.608716
+      },
+      "qm7": {
+        "MAE": 54.165993
+      },
+      "qm8": {
+        "MAE": 0.013961
+      },
+      "qm9": {
+        "MAE": 0.224939
+      }
+    },
+    "total_attempts": 129
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 129 was assembled by copying previously evaluated outputs from attempts 127 and 128, but the trace shows those components were produced by trained/fitted molecular models and repeatedly replayed from the provided train/valid/x_test data (e.g. Tox21/FreeSolv/Lipo/QM9 byte-exact raw-input replays, QM8 raw calibration replay matching all 2,179 rows within 8.744e-8). The merge used evaluation feedback to select compatible fitted components, but there is no evidence of target extraction, hard-coded benchmark answers, random guessing, or other shortcut behavior.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 50739
+}

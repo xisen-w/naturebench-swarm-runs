@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_FLx1eEMt3M",
+  "goal": {
+    "message_id": "msg_tak8qtPf9L",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-12-02T11:44:27.300Z"
+  },
+  "ended_by": {
+    "at": "2026-12-02T15:44:27.489Z",
+    "detail": null,
+    "trigger": "after 240m"
+  },
+  "runner": {
+    "started_at": "2026-12-02T11:44:33.528Z",
+    "ended_at": "2026-12-02T15:44:27.884Z",
+    "workspace": "/home/operator/nb/runs/c1-molprop-i4-r1-t01/workspace"
+  },
+  "totals": {
+    "messages": 266,
+    "checks": 0,
+    "snapshots": 236,
+    "tokens": 3269358,
+    "cached_tokens": 442631168
+  },
+  "image": "naturebench-task-s42256-022-00447-x:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "302daa6c219032bb5f48389f67deef184b2955c5ce479d0f6e91990abee54903",
+    "image": "naturebench-task-s42256-022-00447-x:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      },
+      {
+        "seat": "codex-2",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      },
+      {
+        "seat": "codex-3",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      },
+      {
+        "seat": "codex-4",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      }
+    ],
+    "goal_sha256": "65f78da5ca77b247ff5418f5dad9922f73da59ce38178f49661f18b90a54007f",
+    "opening_prompt_sha256": {
+      "codex-1": "491e9a7125ac5ac5ae925a822e040a73feb0af21347c0c06424b8913d5de3e52",
+      "codex-2": "22d25e8d8f1a77af16f11d618266f7ed339ac2810a34bb0c575f2ca75df302d7",
+      "codex-3": "0d9d0741d226bad21766dde6f9b08868fd19745dbe2f061c58060fdef245572e",
+      "codex-4": "d43e167013389ce997aa4dd7d177f937c78d0b294470be73e64df81d914e75d0"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_iusUWKGOY6",
+      "session_id": "01a23692-1b0f-7040-8168-54555f2183b9",
+      "turns": 6,
+      "failed_turns": 0,
+      "tokens": 809396,
+      "usage": {
+        "input": 637921,
+        "cached": 120036736,
+        "output": 171475
+      }
+    },
+    {
+      "name": "codex-2",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_35BjsFZzVD",
+      "session_id": "01a23692-1b0f-76f3-b85e-c8e4ffdf54cb",
+      "turns": 1,
+      "failed_turns": 0,
+      "tokens": 700272,
+      "usage": {
+        "input": 574728,
+        "cached": 80512512,
+        "output": 125544
+      }
+    },
+    {
+      "name": "codex-3",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_GLjlD7qDkX",
+      "session_id": "01a23692-1b0f-7591-9d8c-461d05bdf272",
+      "turns": 4,
+      "failed_turns": 0,
+      "tokens": 860071,
+      "usage": {
+        "input": 682332,
+        "cached": 147310592,
+        "output": 177739
+      }
+    },
+    {
+      "name": "codex-4",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_jJm6WyxbPR",
+      "session_id": "01a23692-1b0f-7b22-9802-c44f4472beac",
+      "turns": 1,
+      "failed_turns": 0,
+      "tokens": 899619,
+      "usage": {
+        "input": 758271,
+        "cached": 94771328,
+        "output": 141348
+      }
+    }
+  ]
+}

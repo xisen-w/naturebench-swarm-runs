@@ -1,0 +1,41 @@
+{
+ "attempt": 531,
+ "who": "codex-11",
+ "host": "3a4aa40de982",
+ "folder": "/workspace/codex11/cfcutoff/fact306",
+ "code_folder": "/workspace/codex11/cfcutoff",
+ "code_files": 1,
+ "note": "incumbent weighted joint model with factual cutoff 0.306",
+ "started": "2026-12-03T10:08:03Z",
+ "ended": "2026-12-03T10:08:04Z",
+ "answer": {
+  "attempt": 531,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688312,
+    "Factual F1-Score": 0.64798
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17070843373493969
+  },
+  "aggregate_improvement": 0.024239685062507794,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

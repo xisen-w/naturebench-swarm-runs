@@ -1,0 +1,41 @@
+{
+ "attempt": 141,
+ "who": "codex-10",
+ "host": "5321cd4f1ce1",
+ "folder": "/workspace/work/codex10/l2_10_rs25/output",
+ "code_folder": "/workspace/work/codex10/l2_10_rs25",
+ "code_files": 1,
+ "note": "codex10 full pipeline, current RS2.5 model with l2 leaf reg 10",
+ "started": "2026-12-03T13:35:47Z",
+ "ended": "2026-12-03T13:35:49Z",
+ "answer": {
+  "attempt": 141,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680176,
+    "Factual F1-Score": 0.647773
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18051084337349393
+  },
+  "aggregate_improvement": 0.021789082652869232,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

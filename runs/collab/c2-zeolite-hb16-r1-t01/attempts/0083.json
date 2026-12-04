@@ -1,0 +1,28 @@
+{
+ "attempt": 83,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend77_0.020",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2% numeric RBF addition to latest 45% raw MLP and dual-head blend",
+ "started": "2026-12-03T17:31:05Z",
+ "ended": "2026-12-03T17:31:07Z",
+ "answer": {
+  "attempt": 83,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0217290478009229,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9341707347882608
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.044219786902784906
+  },
+  "aggregate_improvement": 0.044219786902784906,
+  "best_aggregate_improvement": 0.04424554168321463,
+  "best_attempt": 77
+ }
+}

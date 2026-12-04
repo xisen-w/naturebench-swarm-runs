@@ -1,0 +1,41 @@
+{
+ "attempt": 10,
+ "who": "codex-3",
+ "host": "4d3d2d56cd9d",
+ "folder": "/workspace/work/codex3/output",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 2,
+ "note": "codex-3 augmented treatment ExtraTrees baseline all instances",
+ "started": "2026-12-03T09:11:56Z",
+ "ended": "2026-12-03T09:11:58Z",
+ "answer": {
+  "attempt": 10,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.645812,
+    "Factual F1-Score": 0.597938
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.2219132530120481
+  },
+  "aggregate_improvement": 0.011438480243230693,
+  "best_aggregate_improvement": 0.021030792482843307,
+  "best_attempt": 5
+ }
+}

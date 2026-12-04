@@ -1,0 +1,41 @@
+{
+ "attempt": 45,
+ "who": "codex-6",
+ "host": "49defa198837",
+ "folder": "/workspace/work/codex-6/missing8_output",
+ "code_folder": "/workspace/work/codex-6",
+ "code_files": 9,
+ "note": "all units baseline, twin missing-code 8 as NaN",
+ "started": "2026-12-03T13:21:47Z",
+ "ended": "2026-12-03T13:21:49Z",
+ "answer": {
+  "attempt": 45,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676617,
+    "Factual F1-Score": 0.645817
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1847987951807228
+  },
+  "aggregate_improvement": 0.020717094701062012,
+  "best_aggregate_improvement": 0.02279691397817043,
+  "best_attempt": 39
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 36,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/mlpraw85",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 16,
+ "note": "Four-seed raw-target MLP ensemble trained 85 epochs selected by heldout split",
+ "started": "2026-12-03T17:25:38Z",
+ "ended": "2026-12-03T17:25:41Z",
+ "answer": {
+  "attempt": 36,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0302936142400745,
+    "b_F1": 0.9188024215135833,
+    "E_RMSE": 1.293742503015331,
+    "Spearman_mean": 0.9380993908486678
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.036208031580847025
+  },
+  "aggregate_improvement": 0.036208031580847025,
+  "best_aggregate_improvement": 0.03667740847278634,
+  "best_attempt": 32
+ }
+}

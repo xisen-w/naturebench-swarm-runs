@@ -1,0 +1,28 @@
+{
+ "attempt": 284,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/pairnet3_out",
+ "code_folder": "/workspace/work/codex3/pairnet3_repro",
+ "code_files": 1,
+ "note": "Matched fixed-12 three-seed PairNet 25% on #267 base with OOF affine map",
+ "started": "2026-12-03T19:17:54Z",
+ "ended": "2026-12-03T19:17:56Z",
+ "answer": {
+  "attempt": 284,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007773620117747,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9498018170556861
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.057274443294904574
+  },
+  "aggregate_improvement": 0.057274443294904574,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

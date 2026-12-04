@@ -1,0 +1,28 @@
+{
+ "attempt": 9,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/out750",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 9,
+ "note": "Full profile Ridge alpha 750 selected over five molecule-heldout validation splits",
+ "started": "2026-12-03T17:19:11Z",
+ "ended": "2026-12-03T17:19:15Z",
+ "answer": {
+  "attempt": 9,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.3052329604710364,
+    "b_F1": 0.962503332049877,
+    "E_RMSE": 1.6926533766949858,
+    "Spearman_mean": 0.919148436984723
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.22098499576336436
+  },
+  "aggregate_improvement": -0.22098499576336436,
+  "best_aggregate_improvement": 0.0196327663323177,
+  "best_attempt": 8
+ }
+}

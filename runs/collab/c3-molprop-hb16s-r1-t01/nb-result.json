@@ -1,0 +1,78 @@
+{
+  "label": "c3-molprop-hb16s-r1-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "claude-sonnet-5-5",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T15:00:15.772Z",
+  "attempts_recorded": 34,
+  "best_aggregate_improvement": 0.1182904031393285,
+  "best": {
+    "best_attempt": 34,
+    "best_aggregate_improvement": 0.1182904031393285,
+    "best_per_instance_improvement": {
+      "bbbp": 0.031948369565217564,
+      "tox21": -0.011144110275689118,
+      "clintox": -0.022108369098712496,
+      "hiv": 0.013950186799501831,
+      "bace": -0.015530337078651656,
+      "sider": 0.014726457399103016,
+      "muv": -0.1032583333333333,
+      "freesolv": 0.09141181818181827,
+      "esol": 0.3286603603603604,
+      "lipo": 0.0020723076923076724,
+      "qm7": 0.3032958823529412,
+      "qm8": 0.03839080459770106,
+      "qm9": 0.8653602036487059
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.6178
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 75.9514
+      },
+      "clintox": {
+        "ROC-AUC (%)": 91.1395
+      },
+      "hiv": {
+        "ROC-AUC (%)": 81.4202
+      },
+      "muv": {
+        "ROC-AUC (%)": 75.3263
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.8852
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.9107
+      },
+      "esol": {
+        "RMSE": 0.745187
+      },
+      "freesolv": {
+        "RMSE": 1.998894
+      },
+      "lipo": {
+        "RMSE": 0.648653
+      },
+      "qm7": {
+        "MAE": 58.035453
+      },
+      "qm8": {
+        "MAE": 0.016732
+      },
+      "qm9": {
+        "MAE": 0.317346
+      }
+    },
+    "total_attempts": 34
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #34 was an assembly of per-unit best prediction files from earlier evaluated attempts, and the trace shows those component outputs were produced by fitted models trained on the provided train/valid data (e.g. RF/LGBM ensembles for molecular fingerprints/descriptors, SchNet/GNN models for QM tasks) rather than by target lookup or hard-coded answers. Reusing and selecting prior valid model outputs based on evaluation feedback is allowed here, and the trace even shows the team avoided a discovered BACE leakage feature (`canvasUID`) rather than exploiting it.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 21251
+}

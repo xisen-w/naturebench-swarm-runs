@@ -1,0 +1,39 @@
+{
+ "attempt": 365,
+ "who": "/home/agents/codex-11/.codex",
+ "host": "48a040e6c51d",
+ "folder": "/workspace/work/codex11/meta_et_risk_eval",
+ "note": "ExtraTrees factual-risk generator feeds current CF XGB meta-head q=.594",
+ "started": "2026-12-03T14:21:43Z",
+ "ended": "2026-12-03T14:21:44Z",
+ "answer": {
+  "attempt": 365,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676979,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1843626506024096
+  },
+  "aggregate_improvement": 0.020826130845640313,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

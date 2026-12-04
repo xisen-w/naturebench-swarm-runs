@@ -1,0 +1,28 @@
+{
+ "attempt": 46,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/raw10/output",
+ "code_folder": "/workspace/work/codex7_knn/raw10",
+ "code_files": 1,
+ "note": "ten-seed raw-centered masked profile MLP ensemble",
+ "started": "2026-12-03T17:26:38Z",
+ "ended": "2026-12-03T17:26:41Z",
+ "answer": {
+  "attempt": 46,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0307228371140613,
+    "b_F1": 0.927952690321506,
+    "E_RMSE": 1.294971123035133,
+    "Spearman_mean": 0.9383825648110801
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03580651345737945
+  },
+  "aggregate_improvement": 0.03580651345737945,
+  "best_aggregate_improvement": 0.03798164112932181,
+  "best_attempt": 44
+ }
+}

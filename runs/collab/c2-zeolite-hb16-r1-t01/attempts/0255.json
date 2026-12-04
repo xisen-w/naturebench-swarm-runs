@@ -1,0 +1,29 @@
+{
+ "attempt": 255,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/affine25_output/zeolite_osda_binding",
+ "code_folder": "/workspace/work/codex14/affine25_repro",
+ "code_files": 1,
+ "note": "Source-matched end-to-end 25% width branch with OOF-derived affine BE calibration",
+ "started": "2026-12-03T18:27:55Z",
+ "ended": "2026-12-03T18:27:56Z",
+ "answer": {
+  "attempt": 255,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": null,
+    "b_F1": null,
+    "E_RMSE": null,
+    "Spearman_mean": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-zeolite-hb16-r1-t01/workspace/output/zeolite_osda_binding/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -1.0
+  },
+  "aggregate_improvement": -1.0,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

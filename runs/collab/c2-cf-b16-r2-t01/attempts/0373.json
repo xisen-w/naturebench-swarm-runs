@@ -1,0 +1,39 @@
+{
+ "attempt": 373,
+ "who": "/home/agents/codex-5/.codex",
+ "host": "2eea80828318",
+ "folder": "/workspace/work/codex5/nativecat_candidate/output",
+ "note": "twin pooled CB using native low-cardinality categorical features; other models unchanged",
+ "started": "2026-12-03T18:04:27Z",
+ "ended": "2026-12-03T18:04:28Z",
+ "answer": {
+  "attempt": 373,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675934,
+    "Factual F1-Score": 0.641156
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18562168674698787
+  },
+  "aggregate_improvement": 0.02051137180949575,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

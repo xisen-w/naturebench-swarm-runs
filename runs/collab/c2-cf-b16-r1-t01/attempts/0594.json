@@ -1,0 +1,39 @@
+{
+ "attempt": 594,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "ccb806205dd1",
+ "folder": "/workspace/codex7/stage_regalpha1_q5775",
+ "note": "Stage CF head reg_alpha=1, q=.5775 from grouped CV",
+ "started": "2026-12-03T15:06:34Z",
+ "ended": "2026-12-03T15:06:36Z",
+ "answer": {
+  "attempt": 594,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.69196,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16631325301204813
+  },
+  "aggregate_improvement": 0.025338480243230682,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

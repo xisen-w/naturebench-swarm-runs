@@ -1,0 +1,41 @@
+{
+ "attempt": 315,
+ "who": "codex-12",
+ "host": "1c88bbc3219e",
+ "folder": "/workspace/work/codex12/qdmage_cb/output",
+ "code_folder": "/workspace/work/codex12/qdmage_cb",
+ "code_files": 1,
+ "note": "Current response blend with query_X \u00d7 dmage interaction in CatBoost only",
+ "started": "2026-12-03T14:46:48Z",
+ "ended": "2026-12-03T14:46:50Z",
+ "answer": {
+  "attempt": 315,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675983,
+    "Factual F1-Score": 0.641296
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1855626506024096
+  },
+  "aggregate_improvement": 0.020526130845640318,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

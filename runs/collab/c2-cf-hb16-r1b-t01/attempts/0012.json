@@ -1,0 +1,44 @@
+{
+ "attempt": 12,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/heparin_pooled",
+ "code_folder": "/workspace/heparin_solution",
+ "code_files": 1,
+ "note": "ist_heparin pooled factual+counterfactual treatment rows CatBoost; validation both 1.0",
+ "started": "2026-12-03T09:12:05Z",
+ "ended": "2026-12-03T09:12:07Z",
+ "answer": {
+  "attempt": 12,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/german_credit/predictions.csv"
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/ist_aspirin/predictions.csv"
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r1b-t01/workspace/output/twin_mortality/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": -1.0,
+   "ist_aspirin": -1.0,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -1.0
+  },
+  "aggregate_improvement": -0.7185001688998987,
+  "best_aggregate_improvement": 0.021030792482843307,
+  "best_attempt": 5
+ }
+}

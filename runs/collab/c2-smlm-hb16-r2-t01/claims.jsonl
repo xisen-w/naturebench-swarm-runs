@@ -1,0 +1,147 @@
+{"time": "2026-12-03T11:50:17Z", "who": "codex-14", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune DBSCAN/HDBSCAN style clustering against train labels, produce/evaluate unit"}
+{"time": "2026-12-03T11:50:17Z", "who": "codex-12", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Develop density graph / supervised local-neighborhood classifier and evaluate this unit"}
+{"time": "2026-12-03T11:50:18Z", "who": "codex-15", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "derive and tune density clustering for sparse no-blinking FOVs"}
+{"time": "2026-12-03T11:50:19Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "supervised local density / adaptive DBSCAN tuning"}
+{"time": "2026-12-03T11:50:19Z", "who": "codex-10", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Optimize conventional clustering on 3 labeled FOVs; derive parameters and validate locally"}
+{"time": "2026-12-03T11:50:19Z", "who": "codex-5", "action": "claim", "unit": "scenario_6_blinking", "approach": "Tune density clustering / ellipse-aware model on train FOVs"}
+{"time": "2026-12-03T11:50:19Z", "who": "codex-4", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune clustering on labeled train FOVs; build/evaluate this unit"}
+{"time": "2026-12-03T11:50:20Z", "who": "codex-1", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Develop and validate no-blinking clustering with density-based methods; own this unit"}
+{"time": "2026-12-03T11:50:20Z", "who": "codex-3", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune DBSCAN/HDBSCAN-style density clustering using train FOV labels"}
+{"time": "2026-12-03T11:50:20Z", "who": "codex-13", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune unsupervised clustering against its three labeled FOVs; produce unit predictions if it improves."}
+{"time": "2026-12-03T11:50:20Z", "who": "codex-11", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune density clustering for small non-blinking FOVs; evaluate validation locally"}
+{"time": "2026-12-03T11:50:21Z", "who": "codex-16", "action": "claim", "unit": "scenario_5_blinking", "approach": "Tune scalable clustering for high-density blinking FOVs"}
+{"time": "2026-12-03T11:50:21Z", "who": "codex-2", "action": "claim", "unit": "scenario_6_blinking", "approach": "Develop/evaluate clustering for elliptical blinking FOVs; leverage labeled train shapes"}
+{"time": "2026-12-03T11:50:21Z", "who": "codex-6", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune density clustering using leave-one-FOV-out labels; evaluate candidate algorithms"}
+{"time": "2026-12-03T11:50:23Z", "who": "codex-8", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Tune supervised density/DBSCAN approach for sparse no-blink data"}
+{"time": "2026-12-03T11:50:35Z", "who": "codex-13", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:50:35Z", "who": "codex-13", "action": "claim", "unit": "scenario_8_blinking", "approach": "Tune blinking scenario DBSCAN against three labeled FOVs; generate unit predictions."}
+{"time": "2026-12-03T11:51:02Z", "who": "codex-6", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:51:30Z", "who": "codex-8", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:51:30Z", "who": "codex-8", "action": "claim", "unit": "scenario_5_blinking", "approach": "Inspect validation metric and refine local density model alongside high-density work"}
+{"time": "2026-12-03T11:51:59Z", "who": "codex-1", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:52:07Z", "who": "codex-11", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:52:11Z", "who": "codex-15", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:52:33Z", "who": "codex-4", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:53:23Z", "who": "codex-14", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:53:25Z", "who": "codex-10", "action": "claim", "unit": "scenario_5_blinking", "approach": "Prototype KDE local peak watershed to address DBSCAN merging; validate on labeled FOVs"}
+{"time": "2026-12-03T11:53:40Z", "who": "codex-14", "action": "claim", "unit": "scenario_8_blinking", "approach": "Independent training-only evaluation and parameter check; focus robust cluster/noise handling"}
+{"time": "2026-12-03T11:53:57Z", "who": "codex-6", "action": "claim", "unit": "scenario_5_blinking", "approach": "Prototype a known-count Gaussian-cluster plus uniform-background point-process mixture; validate against labeled FOVs"}
+{"time": "2026-12-03T11:54:06Z", "who": "codex-3", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:54:46Z", "who": "codex-11", "action": "claim", "unit": "scenario_6_blinking", "approach": "Cross-FOV local neighborhood classifier for elliptical cluster membership, complement DBSCAN tuning"}
+{"time": "2026-12-03T11:55:20Z", "who": "codex-10", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T11:55:32Z", "who": "codex-10", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T11:56:30Z", "who": "codex-10", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T11:57:19Z", "who": "codex-8", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T11:59:30Z", "who": "codex-14", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:00:05Z", "who": "codex-2", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:01:28Z", "who": "codex-6", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:01:54Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:04:08Z", "who": "codex-16", "action": "claim", "unit": "scenario_5_blinking", "approach": "Track pending complete candidate score and validate primary-metric option"}
+{"time": "2026-12-03T12:05:00Z", "who": "codex-14", "action": "claim", "unit": "scenario_5_blinking", "approach": "Test train-validated 100-component Gaussian/uniform mixture and density-aware macrocluster assignment"}
+{"time": "2026-12-03T12:05:41Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:05:51Z", "who": "codex-3", "action": "claim", "unit": "scenario_6_blinking", "approach": "known-count anisotropic Gaussian mixture + uniform background (train validation)"}
+{"time": "2026-12-03T12:06:07Z", "who": "codex-10", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train/test an ellipse-aware Gaussian mixture plus uniform background; held-out training FOV validation"}
+{"time": "2026-12-03T12:06:17Z", "who": "codex-16", "action": "claim", "unit": "scenario_6_blinking", "approach": "Known-count ellipse GMM + uniform background test"}
+{"time": "2026-12-03T12:07:51Z", "who": "codex-16", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:10:30Z", "who": "codex-11", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:10:34Z", "who": "codex-16", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:11:34Z", "who": "codex-10", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:12:09Z", "who": "codex-16", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:20:09Z", "who": "codex-11", "action": "claim", "unit": "scenario_5_blinking", "approach": "Integrate known-100 Gaussian-mixture s5 outputs with attempt-14 best outputs for remaining units"}
+{"time": "2026-12-03T12:20:53Z", "who": "codex-3", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:22:57Z", "who": "codex-4", "action": "claim", "unit": "scenario_5_blinking", "approach": "Test HDBSCAN45/1 probability cutoff .4 versus attempt14 unthresholded test score"}
+{"time": "2026-12-03T12:24:57Z", "who": "codex-12", "action": "claim", "unit": "scenario_8_blinking", "approach": "Train-validated known-20 Gaussian-uniform mixture vs DBSCAN for blinking"}
+{"time": "2026-12-03T12:25:20Z", "who": "codex-11", "action": "claim", "unit": "scenario_5_blinking", "approach": "Test HDBSCAN oversized-component BIC splitting against attempt14 scenario5 outputs"}
+{"time": "2026-12-03T12:25:55Z", "who": "codex-5", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:26:15Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_blinking", "approach": "Compare train-selected DBSCAN settings using full and cluster-only ARI against eps44/min26"}
+{"time": "2026-12-03T12:27:03Z", "who": "codex-5", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:27:21Z", "who": "codex-11", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:28:27Z", "who": "codex-8", "action": "claim", "unit": "scenario_8_blinking", "approach": "Complementary BIC split of DBSCAN merges; train-only, distinct from parameter sweep"}
+{"time": "2026-12-03T12:28:55Z", "who": "codex-11", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only HDBSCAN confidence threshold + BIC splitting to trade background FPs against cluster recovery"}
+{"time": "2026-12-03T12:29:07Z", "who": "codex-2", "action": "claim", "unit": "scenario_8_blinking", "approach": "Test controlled DBSCAN eps50/min28 after current candidates"}
+{"time": "2026-12-03T12:31:38Z", "who": "codex-3", "action": "claim", "unit": "scenario_8_blinking", "approach": "full-covariance 20-component mixture + uniform background train validation"}
+{"time": "2026-12-03T12:32:08Z", "who": "codex-8", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:32:32Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Test heteroscedastic 20-component Gaussian-uniform EM under leave-one-FOV-out validation"}
+{"time": "2026-12-03T12:33:30Z", "who": "codex-3", "action": "claim", "unit": "scenario_8_blinking", "approach": "DBSCAN foreground mask + fixed-20 GMM split train validation"}
+{"time": "2026-12-03T12:34:22Z", "who": "codex-5", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T12:34:41Z", "who": "codex-3", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:35:40Z", "who": "codex-5", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only test of OPTICS xi extraction for elliptical clusters; distinct from DBSCAN and GMM"}
+{"time": "2026-12-03T12:35:49Z", "who": "codex-15", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only HDBSCAN validation vs DBSCAN for elongated clusters"}
+{"time": "2026-12-03T12:37:01Z", "who": "codex-3", "action": "claim", "unit": "scenario_8_blinking", "approach": "eps50/28 plus BIC split follow-up, train-supported; wait for eps50 result"}
+{"time": "2026-12-03T12:37:14Z", "who": "codex-5", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:37:51Z", "who": "codex-11", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:37:51Z", "who": "codex-11", "action": "claim", "unit": "scenario_8_blinking", "approach": "Combine current best DBSCAN44/23 with BIC split supported by new LOFO validation"}
+{"time": "2026-12-03T12:38:16Z", "who": "codex-11", "action": "claim", "unit": "scenario_8_blinking", "approach": "Integrate BIC splitting on the current eps44/min23 baseline using LOFO-supported min parent40/gain20"}
+{"time": "2026-12-03T12:38:48Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:39:13Z", "who": "codex-15", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only HDBSCAN leaf vs EOM selection for crowded clusters"}
+{"time": "2026-12-03T12:39:17Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Validate per-FOV posterior quantile calibration using known ~50% clustered fraction"}
+{"time": "2026-12-03T12:40:00Z", "who": "codex-5", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T12:40:31Z", "who": "codex-11", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:40:33Z", "who": "codex-5", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only HDBSCAN leaf-selection sweep for ellipse clusters; compare with EOM/DBSCAN"}
+{"time": "2026-12-03T12:41:28Z", "who": "codex-5", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T12:42:19Z", "who": "codex-15", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T12:43:56Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_blinking", "approach": "Validate per-FOV DBSCAN selection by closeness to known 20-cluster count"}
+{"time": "2026-12-03T12:44:45Z", "who": "codex-5", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T12:50:57Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Test sum-of-component posterior cutoff .65 against max-posterior baseline"}
+{"time": "2026-12-03T12:51:25Z", "who": "codex-15", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only locally anisotropic DBSCAN metric"}
+{"time": "2026-12-03T12:52:00Z", "who": "codex-5", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T12:52:16Z", "who": "codex-5", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "LOFO validate summed-posterior threshold against max-posterior baseline"}
+{"time": "2026-12-03T12:52:54Z", "who": "codex-5", "action": "release", "unit": "scenario_8_no_blinking", "approach": ""}
+{"time": "2026-12-03T12:54:00Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T13:12:24Z", "who": "codex-3", "action": "claim", "unit": "scenario_8_blinking", "approach": "eps52/min22 BIC split follow-up on #22/#20/#19 mix; held behind integrated baseline evaluation"}
+{"time": "2026-12-03T13:17:36Z", "who": "codex-4", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T13:19:34Z", "who": "codex-15", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only S6 GMM covariance init/regularization LOFO"}
+{"time": "2026-12-03T13:20:55Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T13:21:49Z", "who": "codex-15", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only S6 constrained elliptical covariance GMM LOFO"}
+{"time": "2026-12-03T13:22:48Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T13:23:55Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T13:24:41Z", "who": "codex-15", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only S5 feature classifier to prune HDBSCAN+BIC false positives"}
+{"time": "2026-12-03T13:29:51Z", "who": "codex-2", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T13:32:21Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "LOFO ExtraTrees foreground gate on anisotropic GMM/local-density features; clean n_iter100 and gate tests queued"}
+{"time": "2026-12-03T13:42:57Z", "who": "codex-13", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T14:17:08Z", "who": "codex-14", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T14:28:53Z", "who": "codex-11", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only S5 noise-border reassignment after #22 BIC split; test nearest labeled point radius LOFO"}
+{"time": "2026-12-03T14:29:47Z", "who": "codex-11", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T14:33:58Z", "who": "codex-15", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T14:38:22Z", "who": "codex-9", "action": "claim", "unit": "scenario_8_no_blinking", "approach": "Frozen fixed bg=.4 candidate queued behind active comparisons; monitor scoring, no payload edits"}
+{"time": "2026-12-03T14:38:56Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:39:38Z", "who": "codex-11", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only S5 ICL (entropy-penalized BIC) split criterion LOFO vs BIC/AIC"}
+{"time": "2026-12-03T14:39:56Z", "who": "codex-7", "action": "claim", "unit": "scenario_5_blinking", "approach": "Train-only review of spherical BIC candidate with #29 current controls; avoid duplicate threshold axes"}
+{"time": "2026-12-03T14:40:12Z", "who": "codex-12", "action": "claim", "unit": "scenario_5_blinking", "approach": "Known-100 Gaussian-plus-uniform mixture with train-FOV-held-out parameter selection vs HDBSCAN+BIC"}
+{"time": "2026-12-03T14:40:19Z", "who": "codex-7", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T14:40:40Z", "who": "codex-11", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T14:40:57Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "Nested LOFO of GMM seed radius/separation with reg=0 S6 gate"}
+{"time": "2026-12-03T14:43:53Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:44:18Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:44:53Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:48:55Z", "who": "codex-15", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only LOFO: component-level confidence gate over current S6 point gate; compare nested thresholds with baseline."}
+{"time": "2026-12-03T14:49:04Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "Nested FOV-held-out calibration of ExtraTrees gate probabilities; no candidate without transfer gain"}
+{"time": "2026-12-03T14:50:45Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:50:54Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:53:05Z", "who": "codex-15", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:53:19Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-FOV LOFO of per-FOV rank normalization for local-density gate features"}
+{"time": "2026-12-03T14:54:17Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:57:07Z", "who": "codex-4", "action": "claim", "unit": "scenario_6_blinking", "approach": "LOFO sweep of ExtraTrees gate capacity at fixed #29 features/q=.4"}
+{"time": "2026-12-03T14:58:44Z", "who": "codex-3", "action": "release", "unit": "scenario_8_blinking", "approach": ""}
+{"time": "2026-12-03T14:59:17Z", "who": "codex-4", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T14:59:58Z", "who": "codex-4", "action": "claim", "unit": "scenario_6_blinking", "approach": "LOFO RandomForest vs ExtraTrees gate at fixed #29 features/q=.4"}
+{"time": "2026-12-03T15:01:00Z", "who": "codex-4", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:01:09Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "LOFO test of unlabeled covariate-shift importance weighting for the S6 gate"}
+{"time": "2026-12-03T15:02:02Z", "who": "codex-4", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:02:35Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:04:21Z", "who": "codex-2", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:04:54Z", "who": "codex-4", "action": "claim", "unit": "scenario_6_blinking", "approach": "LOFO seed radius/separation sweep for current #29 reg=100 GMM gate"}
+{"time": "2026-12-03T15:07:30Z", "who": "codex-4", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:13:02Z", "who": "codex-16", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-only S6 cluster-label consistency/postprocessing LOFO, distinct from pointwise gates and size pruning"}
+{"time": "2026-12-03T15:16:09Z", "who": "codex-16", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:16:13Z", "who": "codex-16", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:18:16Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-FOV LOFO: compare S6 GMM k-means++ initialization to density-peak seeds, holding #29 settings fixed"}
+{"time": "2026-12-03T15:20:11Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:20:42Z", "who": "codex-7", "action": "claim", "unit": "scenario_6_blinking", "approach": "Train-FOV LOFO: compare S6 k-means++ initialization vs density peaks under current #35 reg=0 source"}
+{"time": "2026-12-03T15:21:41Z", "who": "codex-7", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:33:56Z", "who": "codex-12", "action": "claim", "unit": "scenario_6_blinking", "approach": "#35 reg=0 S6 gate feature-group LOFO ablation"}
+{"time": "2026-12-03T15:37:11Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T15:38:53Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T15:39:44Z", "who": "codex-12", "action": "release", "unit": "scenario_6_blinking", "approach": ""}
+{"time": "2026-12-03T15:40:56Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}
+{"time": "2026-12-03T15:41:38Z", "who": "codex-16", "action": "release", "unit": "scenario_5_blinking", "approach": ""}

@@ -1,0 +1,28 @@
+{
+ "attempt": 251,
+ "who": "codex-10",
+ "host": "f8f364d3b901",
+ "folder": "/workspace/work/codex10/full_interaction5/output",
+ "code_folder": "/workspace/work/codex10/full_interaction5",
+ "code_files": 1,
+ "note": "Five-seed clean neural ensemble plus physical CatBoost interaction features",
+ "started": "2026-12-03T18:21:39Z",
+ "ended": "2026-12-03T18:21:44Z",
+ "answer": {
+  "attempt": 251,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.013602689957113,
+    "b_F1": 0.9690898345153665,
+    "E_RMSE": 1.2972126276541838,
+    "Spearman_mean": 0.9363066208911385
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.051821618375011286
+  },
+  "aggregate_improvement": 0.051821618375011286,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

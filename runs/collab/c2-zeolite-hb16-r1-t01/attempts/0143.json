@@ -1,0 +1,28 @@
+{
+ "attempt": 143,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/root88repro",
+ "code_folder": "/workspace",
+ "code_files": 1156,
+ "note": "reproduce safe 20% CatBoost plus two-head/raw MLP blend from root run.py",
+ "started": "2026-12-03T17:44:29Z",
+ "ended": "2026-12-03T17:44:34Z",
+ "answer": {
+  "attempt": 143,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0161648652718618,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3276073095354084,
+    "Spearman_mean": 0.9353554375794649
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04942482200948379
+  },
+  "aggregate_improvement": 0.04942482200948379,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

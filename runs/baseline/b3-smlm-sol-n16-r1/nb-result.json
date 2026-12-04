@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-sol-n16-r1",
+  "task": "s41467-025-65557-7",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T03:14:53.228Z",
+  "attempts_recorded": 21,
+  "best_aggregate_improvement": 0.015195702897436148,
+  "best": {
+    "best_attempt": 18,
+    "best_aggregate_improvement": 0.015195702897436148,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": 0.0027228915662651084,
+      "scenario_8_blinking": 0.031097619047619023,
+      "scenario_5_blinking": -0.03429830508474563,
+      "scenario_6_blinking": 0.06126060606060609
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.569764,
+        "IoU": 0.570435,
+        "JL_c": 0.736346,
+        "RMSE_N": 0.510278,
+        "AMI": 0.625901,
+        "ARI_c": 0.484693,
+        "ARI": 0.410734
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.700432,
+        "IoU": 0.716982,
+        "JL_c": 0.957815,
+        "RMSE_N": 0.21192,
+        "AMI": 0.773608,
+        "ARI_c": 0.857781,
+        "ARI": 0.733251
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.866122,
+        "IoU": 0.600887,
+        "JL_c": 0.558226,
+        "RMSE_N": 0.283721,
+        "AMI": 0.75518,
+        "ARI_c": 0.874396,
+        "ARI": 0.588845
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.83226,
+        "IoU": 0.787837,
+        "JL_c": 0.94941,
+        "RMSE_N": 0.128508,
+        "AMI": 0.870434,
+        "ARI_c": 0.944265,
+        "ARI": 0.860929
+      }
+    },
+    "total_attempts": 21
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 18 was produced by the supported-edge pipeline rebased on attempt 17, with trace evidence that the changed no-blink slice matched an independent replay and the other files matched the prior valid archive; later verification reports all 188 archived predictions matched a full raw-data replay. The active manifest/run.py invokes scenario scripts that fit or optimize from the provided training CSVs, and there is no evidence of target extraction, hardcoded test answers, or external answer sources.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 34315
+}

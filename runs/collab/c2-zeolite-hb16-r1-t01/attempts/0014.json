@@ -1,0 +1,28 @@
+{
+ "attempt": 14,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/output",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 7,
+ "note": "Numeric Ridge direct BE blended 50% with predicted binding probability times conditional energy",
+ "started": "2026-12-03T17:20:53Z",
+ "ended": "2026-12-03T17:20:56Z",
+ "answer": {
+  "attempt": 14,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.261614749249964,
+    "b_F1": 0.9626952980377638,
+    "E_RMSE": 1.6881472224414173,
+    "Spearman_mean": 0.9216403089304712
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.18018217890548563
+  },
+  "aggregate_improvement": -0.18018217890548563,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

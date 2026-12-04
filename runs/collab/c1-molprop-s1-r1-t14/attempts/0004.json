@@ -1,0 +1,71 @@
+{
+ "attempt": 4,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "5b97360f414a",
+ "folder": "/workspace/work/base/output",
+ "note": "Full RDKit descriptor expansion for BBBP, ClinTox, HIV, SIDER, Tox21; CatBoost/QM multitask MLP retained",
+ "started": "2026-12-02T13:52:26Z",
+ "ended": "2026-12-02T13:52:28Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 93.4601
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.3673
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.1117
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.7175
+   },
+   "muv": {
+    "ROC-AUC (%)": 80.5665
+   },
+   "sider": {
+    "ROC-AUC (%)": 68.6378
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.279
+   },
+   "esol": {
+    "RMSE": 0.747061
+   },
+   "freesolv": {
+    "RMSE": 2.250535
+   },
+   "lipo": {
+    "RMSE": 0.706887
+   },
+   "qm7": {
+    "MAE": 74.445527
+   },
+   "qm8": {
+    "MAE": 0.019502
+   },
+   "qm9": {
+    "MAE": 1.847053
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.016748641304347747,
+   "tox21": -0.031591478696741865,
+   "clintox": -0.0545954935622318,
+   "hiv": -0.03216064757160643,
+   "bace": 0.05011348314606738,
+   "sider": 0.025976083707025303,
+   "muv": -0.04087499999999994,
+   "freesolv": -0.02297045454545454,
+   "esol": 0.32697207207207213,
+   "lipo": -0.08751846153846157,
+   "qm7": 0.10629619447779111,
+   "qm8": -0.12080459770114942,
+   "qm9": 0.21635426389478155
+  },
+  "aggregate_improvement": 0.024495947875211088,
+  "best_aggregate_improvement": 0.024495947875211088,
+  "best_attempt": 4
+ }
+}

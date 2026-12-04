@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT (attempt 8) was produced by fitted models: the trace shows attempt 8 copied the prior valid attempt 6 outputs and regenerated QM8 by running `run.py` with `ONLY_INSTANCES=qm8`, where `ExtraTreesRegressor(n_estimators=500...)` is fit on `tr[ycols]` before predicting test outputs. The broader run consistently computes Morgan fingerprints/RDKit descriptors from provided SMILES and trains ExtraTrees models on the provided train labels, with validation/evaluation used only for hyperparameter selection, not target extraction or hard-coded answers.",
+ "model": "gpt-5.5"
+}

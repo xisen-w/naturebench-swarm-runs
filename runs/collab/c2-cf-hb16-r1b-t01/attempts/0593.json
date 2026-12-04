@@ -1,0 +1,41 @@
+{
+ "attempt": 593,
+ "who": "codex-15",
+ "host": "8e8de49a8f1d",
+ "folder": "/workspace/work/codex15/direct_cf_10/output",
+ "code_folder": "/workspace/work/codex15/direct_cf_10",
+ "code_files": 1,
+ "note": "10% direct Y_prime / joint CatBoost blend after 50% test regression",
+ "started": "2026-12-03T11:06:48Z",
+ "ended": "2026-12-03T11:06:50Z",
+ "answer": {
+  "attempt": 593,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686456,
+    "Factual F1-Score": 0.648515
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17294457831325302
+  },
+  "aggregate_improvement": 0.02368064891792946,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

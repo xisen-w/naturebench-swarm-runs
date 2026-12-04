@@ -1,0 +1,61 @@
+{
+ "attempt": 48,
+ "who": "codex-4",
+ "host": "753c37951e92",
+ "folder": "/workspace/work/codex4/s8b_51_28_full/output",
+ "code_folder": "/workspace/work/codex4/s8b_51_28_full",
+ "code_files": 1,
+ "note": "S8B DBSCAN eps51/min28; other units reproduce scored root attempt #38",
+ "started": "2026-12-03T10:53:22Z",
+ "ended": "2026-12-03T11:00:56Z",
+ "answer": {
+  "attempt": 48,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.839981,
+    "IoU": 0.265899,
+    "JL_c": 0.108543,
+    "RMSE_N": 8.501653,
+    "AMI": 0.408205,
+    "ARI_c": 0.13899,
+    "ARI": -0.018816
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.726964,
+    "IoU": 0.548196,
+    "JL_c": 0.517583,
+    "RMSE_N": 1.149991,
+    "AMI": 0.671005,
+    "ARI_c": 0.668028,
+    "ARI": 0.500972
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.819933,
+    "IoU": 0.592582,
+    "JL_c": 0.51565,
+    "RMSE_N": 0.356019,
+    "AMI": 0.753716,
+    "ARI_c": 0.73461,
+    "ARI": 0.638405
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.808472,
+    "IoU": 0.652981,
+    "JL_c": 0.808095,
+    "RMSE_N": 0.277172,
+    "AMI": 0.827712,
+    "ARI_c": 0.903144,
+    "ARI": 0.799169
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.02593734939759035,
+   "scenario_8_blinking": -0.02388928571428565,
+   "scenario_5_blinking": 0.42369661016949156,
+   "scenario_6_blinking": 0.1014606060606061
+  },
+  "aggregate_improvement": 0.11883264527955541,
+  "best_aggregate_improvement": 0.1341085381366983,
+  "best_attempt": 36
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "attempt": 7,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "a2b0a27f7290",
+ "folder": "/workspace/work/attempt7/output",
+ "note": "Increase SIDER and Tox21 ExtraTrees from 10 to 40 trees",
+ "started": "2026-12-02T14:45:11Z",
+ "ended": "2026-12-02T14:45:14Z",
+ "answer": {
+  "attempt": 7,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 99.7645
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 74.7085
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.5439
+   },
+   "hiv": {
+    "ROC-AUC (%)": 74.1085
+   },
+   "muv": {
+    "ROC-AUC (%)": 77.2236
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.5624
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.8788
+   },
+   "esol": {
+    "RMSE": 0.861935
+   },
+   "freesolv": {
+    "RMSE": 2.113945
+   },
+   "lipo": {
+    "RMSE": 0.782726
+   },
+   "qm7": {
+    "MAE": 66.841614
+   },
+   "qm8": {
+    "MAE": 0.02081
+   },
+   "qm9": {
+    "MAE": 1.34731
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.015061141304347915,
+   "tox21": -0.04913784461152881,
+   "clintox": -0.04995815450643787,
+   "hiv": -0.07710460772104596,
+   "bace": 0.12094943820224717,
+   "sider": -0.0050463378176384,
+   "muv": -0.08067142857142852,
+   "freesolv": 0.03911590909090908,
+   "esol": 0.22348198198198205,
+   "lipo": -0.20419384615384617,
+   "qm7": 0.1975796638655461,
+   "qm8": -0.19597701149425287,
+   "qm9": 0.42837929571489186
+  },
+  "aggregate_improvement": 0.027882938406441966,
+  "best_aggregate_improvement": 0.027882938406441966,
+  "best_attempt": 7
+ }
+}

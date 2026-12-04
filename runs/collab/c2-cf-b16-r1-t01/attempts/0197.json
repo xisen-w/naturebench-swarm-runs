@@ -1,0 +1,39 @@
+{
+ "attempt": 197,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "a5b1fd6d4d1e",
+ "folder": "/workspace/work/codex13/meta_0.592",
+ "note": "factual-risk meta XGB CF threshold 0.592; copied attempt 187",
+ "started": "2026-12-03T13:34:40Z",
+ "ended": "2026-12-03T13:34:42Z",
+ "answer": {
+  "attempt": 197,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687898,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1712072289156626
+  },
+  "aggregate_improvement": 0.024114986267327068,
+  "best_aggregate_improvement": 0.024114986267327068,
+  "best_attempt": 196
+ }
+}

@@ -1,0 +1,330 @@
+{"time": "2026-12-02T20:14:43Z", "who": "codex-12", "folder": "/workspace/work/codex12/output", "note": "", "units": {"freesolv": {"error": "64 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:14:47Z", "who": "codex-12", "folder": "/workspace/work/codex12/output", "note": "", "units": {"freesolv": {"error": "64 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:15:12Z", "who": "codex-5", "folder": "/workspace/work/codex5/valid", "note": "", "units": {"freesolv": {"RMSE": 3.458244, "improvement": -0.5719}}}
+{"time": "2026-12-02T20:15:59Z", "who": "codex-1", "folder": "/workspace/work/codex1/output", "note": "", "units": {"esol": {"error": "113 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:16:02Z", "who": "codex-1", "folder": "/workspace/work/codex1/output", "note": "", "units": {"esol": {"error": "113 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:16:36Z", "who": "codex-9", "folder": "/workspace/work/codex9/output", "note": "", "units": {"freesolv": {"error": "64 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:16:42Z", "who": "codex-9", "folder": "/workspace/work/codex9/val", "note": "", "units": {"freesolv": {"RMSE": 3.221092, "improvement": -0.4641}}}
+{"time": "2026-12-02T20:16:43Z", "who": "codex-2", "folder": "/workspace/work/codex2/val", "note": "", "units": {"freesolv": {"RMSE": 4.592402, "improvement": -1.0875}}}
+{"time": "2026-12-02T20:16:55Z", "who": "codex-1", "folder": "/workspace/work/codex1/output", "note": "", "units": {"esol": {"RMSE": 1.029112, "improvement": 0.0729}}}
+{"time": "2026-12-02T20:21:05Z", "who": "codex-6", "folder": "/workspace/work/codex-6/toxvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.696732, "improvement": 0.0112}}}
+{"time": "2026-12-02T20:21:12Z", "who": "codex-7", "folder": "/workspace/work/codex7/output", "note": "", "units": {"clintox": {"error": "148 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:21:35Z", "who": "codex-2", "folder": "/workspace/work/codex2_hiv/valid", "note": "", "units": {"hiv": {"ROC-AUC (%)": 74.795796, "improvement": -0.0685}}}
+{"time": "2026-12-02T20:23:00Z", "who": "codex-14", "folder": "/workspace/work/codex14/valid", "note": "", "units": {"lipo": {"RMSE": 0.754142, "improvement": -0.1602}}}
+{"time": "2026-12-02T20:23:58Z", "who": "codex-15", "folder": "/workspace/work/codex-15/output", "note": "", "units": {"clintox": {"error": "148 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:24:05Z", "who": "codex-5", "folder": "/workspace/work/codex5/bacevalid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.053305, "improvement": -0.1567}}}
+{"time": "2026-12-02T20:24:36Z", "who": "codex-8", "folder": "/workspace/work/codex8/valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.175466, "improvement": 0.3339}}}
+{"time": "2026-12-02T20:25:13Z", "who": "codex-11", "folder": "/workspace/work/codex11/output", "note": "", "units": {"qm9": {"error": "13388 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:25:36Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/valid", "note": "", "units": {"qm8": {"MAE": 0.02009, "improvement": -0.1546}}}
+{"time": "2026-12-02T20:26:26Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_val", "note": "", "units": {"lipo": {"RMSE": 0.76583, "improvement": -0.1782}}}
+{"time": "2026-12-02T20:26:27Z", "who": "codex-15", "folder": "/workspace/work/codex-15/valid", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T20:27:04Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_blend", "note": "", "units": {"lipo": {"RMSE": 0.744009, "improvement": -0.1446}}}
+{"time": "2026-12-02T20:28:44Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_ensemble/valid", "note": "", "units": {"esol": {"RMSE": 0.948797, "improvement": 0.1452}}}
+{"time": "2026-12-02T20:30:14Z", "who": "codex-15", "folder": "/workspace/work/codex-15/valid", "note": "", "units": {"hiv": {"ROC-AUC (%)": 82.104278, "improvement": 0.0225}, "sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T20:30:28Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval", "note": "", "units": {"muv": {"ROC-AUC (%)": 74.872415, "improvement": -0.1087}}}
+{"time": "2026-12-02T20:30:54Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_final", "note": "", "units": {"lipo": {"RMSE": 0.735086, "improvement": -0.1309}}}
+{"time": "2026-12-02T20:31:09Z", "who": "codex-6", "folder": "/workspace/work/codex-6/catvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 77.688392, "improvement": -0.0265}}}
+{"time": "2026-12-02T20:31:58Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_cal", "note": "", "units": {"lipo": {"RMSE": 0.741814, "improvement": -0.1413}}}
+{"time": "2026-12-02T20:32:18Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_ac", "note": "", "units": {"lipo": {"RMSE": 0.745771, "improvement": -0.1473}}}
+{"time": "2026-12-02T20:32:29Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/gnn_valid", "note": "", "units": {"qm8": {"MAE": 0.017609, "improvement": -0.012}}}
+{"time": "2026-12-02T20:32:43Z", "who": "codex-11", "folder": "/workspace/work/codex11/val", "note": "", "units": {"qm9": {"MAE": 1.063408, "improvement": 0.5488}}}
+{"time": "2026-12-02T20:32:45Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_ac356", "note": "", "units": {"lipo": {"RMSE": 0.747604, "improvement": -0.1502}}}
+{"time": "2026-12-02T20:32:51Z", "who": "codex-5", "folder": "/workspace/work/codex5/p50val", "note": "", "units": {"bace": {"ROC-AUC (%)": 77.363184, "improvement": -0.1308}}}
+{"time": "2026-12-02T20:32:57Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalbest", "note": "", "units": {"muv": {"ROC-AUC (%)": 81.855339, "improvement": -0.0255}}}
+{"time": "2026-12-02T20:33:23Z", "who": "codex-12", "folder": "/workspace/work/codex12/val", "note": "", "units": {"hiv": {"ROC-AUC (%)": 79.496556, "improvement": -0.01}}}
+{"time": "2026-12-02T20:34:20Z", "who": "codex-10", "folder": "/workspace/work/codex10/bbbp_blend", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.243401, "improvement": 0.3348}}}
+{"time": "2026-12-02T20:34:44Z", "who": "codex-6", "folder": "/workspace/work/codex-6/rfvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.91025, "improvement": 0.0139}}}
+{"time": "2026-12-02T20:34:47Z", "who": "codex-10", "folder": "/workspace/work/codex10/bbbp_blend20", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}}}
+{"time": "2026-12-02T20:35:04Z", "who": "codex-10", "folder": "/workspace/work/codex10/bbbp_blend30", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.204581, "improvement": 0.3343}}}
+{"time": "2026-12-02T20:35:33Z", "who": "codex-10", "folder": "/workspace/work/codex10/bbbp_blend21", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}}}
+{"time": "2026-12-02T20:35:46Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalglobal", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.571539, "improvement": -0.0646}}}
+{"time": "2026-12-02T20:36:47Z", "who": "codex-15", "folder": "/workspace/work/codex-15/valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.906183, "improvement": -0.1471}, "hiv": {"ROC-AUC (%)": 82.104278, "improvement": 0.0225}, "sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T20:38:51Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalr3", "note": "", "units": {"muv": {"ROC-AUC (%)": 76.837263, "improvement": -0.0853}}}
+{"time": "2026-12-02T20:39:16Z", "who": "codex-3", "folder": "/workspace/work/codex3/etout/valid", "note": "", "units": {"qm8": {"MAE": 0.018772, "improvement": -0.0788}}}
+{"time": "2026-12-02T20:39:23Z", "who": "codex-12", "folder": "/workspace/work/codex12/valcat", "note": "", "units": {"hiv": {"ROC-AUC (%)": 82.521569, "improvement": 0.0277}}}
+{"time": "2026-12-02T20:40:39Z", "who": "codex-10", "folder": "/workspace/work/codex10/repro_val", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}}}
+{"time": "2026-12-02T20:40:47Z", "who": "codex-3", "folder": "/workspace/work/codex3/qm8blend/valid", "note": "", "units": {"qm8": {"MAE": 0.016752, "improvement": 0.0372}}}
+{"time": "2026-12-02T20:40:48Z", "who": "codex-5", "folder": "/workspace/work/codex5/bbbpval", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.175466, "improvement": 0.3339}}}
+{"time": "2026-12-02T20:42:39Z", "who": "codex-6", "folder": "/workspace/work/codex-6/et3valid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.786974, "improvement": 0.0124}}}
+{"time": "2026-12-02T20:43:29Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalcounts", "note": "", "units": {"muv": {"ROC-AUC (%)": 77.117252, "improvement": -0.0819}}}
+{"time": "2026-12-02T20:43:45Z", "who": "codex-7", "folder": "/workspace/work/codex7/valid", "note": "", "units": {"sider": {"ROC-AUC (%)": 58.77893, "improvement": -0.1214}}}
+{"time": "2026-12-02T20:44:38Z", "who": "codex-10", "folder": "/workspace/work/codex10/repro_val", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}, "lipo": {"RMSE": 0.749069, "improvement": -0.1524}}}
+{"time": "2026-12-02T20:46:38Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalweight", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.473177, "improvement": -0.0658}}}
+{"time": "2026-12-02T20:47:03Z", "who": "codex-3", "folder": "/workspace/work/codex5/bacevalid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.053305, "improvement": -0.1567}}}
+{"time": "2026-12-02T20:47:28Z", "who": "codex-4", "folder": "/workspace/work/codex4/val_output", "note": "", "units": {"qm9": {"MAE": 0.894019, "improvement": 0.6207}}}
+{"time": "2026-12-02T20:48:00Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/gnn5/valid", "note": "", "units": {"qm8": {"MAE": 0.016969, "improvement": 0.0248}}}
+{"time": "2026-12-02T20:48:03Z", "who": "codex-3", "folder": "/workspace/work/codex3/bace_et1out/valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 76.705757, "improvement": -0.1381}}}
+{"time": "2026-12-02T20:48:57Z", "who": "codex-14", "folder": "/workspace/work/codex14/valid", "note": "", "units": {"lipo": {"RMSE": 0.754142, "improvement": -0.1602}, "qm9": {"MAE": 0.878937, "improvement": 0.6271}}}
+{"time": "2026-12-02T20:49:22Z", "who": "codex-5", "folder": "/workspace/work/codex5/muvcheck", "note": "", "units": {"muv": {"error": "9309 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:49:30Z", "who": "codex-5", "folder": "/workspace/work/codex5/muvcheck_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.571539, "improvement": -0.0646}}}
+{"time": "2026-12-02T20:50:08Z", "who": "codex-7", "folder": "/workspace/work/codex7/clintox_cat_valid", "note": "", "units": {"clintox": {"ROC-AUC (%)": 96.685075, "improvement": 0.0374}}}
+{"time": "2026-12-02T20:50:51Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_seed42_val", "note": "", "units": {"lipo": {"RMSE": 0.74926, "improvement": -0.1527}}}
+{"time": "2026-12-02T20:51:27Z", "who": "codex-11", "folder": "/workspace/work/codex11/qm9val", "note": "", "units": {"qm9": {"MAE": 0.806105, "improvement": 0.658}}}
+{"time": "2026-12-02T20:52:13Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval4096", "note": "", "units": {"muv": {"ROC-AUC (%)": 77.187064, "improvement": -0.0811}}}
+{"time": "2026-12-02T20:52:17Z", "who": "codex-14", "folder": "/workspace/work/codex14/qm9_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.801135, "improvement": 0.6601}}}
+{"time": "2026-12-02T20:52:32Z", "who": "codex-7", "folder": "/workspace/work/codex7/clintox_blend_valid", "note": "", "units": {"clintox": {"ROC-AUC (%)": 96.879682, "improvement": 0.0395}}}
+{"time": "2026-12-02T20:54:15Z", "who": "codex-14", "folder": "/workspace/work/codex14/qm9_targetblend_valid", "note": "", "units": {"qm9": {"MAE": 0.799064, "improvement": 0.661}}}
+{"time": "2026-12-02T20:55:12Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/7seed_blend_output", "note": "", "units": {"qm8": {"error": "2179 validation molecules have no prediction"}}}
+{"time": "2026-12-02T20:56:26Z", "who": "codex-4", "folder": "/workspace/work/codex4/blended_val", "note": "", "units": {"qm9": {"MAE": 0.782686, "improvement": 0.6679}}}
+{"time": "2026-12-02T20:57:07Z", "who": "codex-6", "folder": "/workspace/work/codex-6/etwidevalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 79.90006, "improvement": 0.0013}}}
+{"time": "2026-12-02T20:57:44Z", "who": "codex-11", "folder": "/workspace/work/codex11/ensemble_val", "note": "", "units": {"qm9": {"MAE": 0.759668, "improvement": 0.6777}}}
+{"time": "2026-12-02T20:58:16Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_seed7_val", "note": "", "units": {"lipo": {"RMSE": 0.748651, "improvement": -0.1518}}}
+{"time": "2026-12-02T20:59:09Z", "who": "codex-6", "folder": "/workspace/work/codex-6/fpetvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 76.786121, "improvement": -0.0378}}}
+{"time": "2026-12-02T21:00:13Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/9seed_blend_output", "note": "", "units": {"qm8": {"error": "2179 validation molecules have no prediction"}}}
+{"time": "2026-12-02T21:03:07Z", "who": "codex-12", "folder": "/workspace/work/codex12/siderval", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.991616, "improvement": -0.0136}}}
+{"time": "2026-12-02T21:03:29Z", "who": "codex-6", "folder": "/workspace/work/codex-6/lgbvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 79.468399, "improvement": -0.0042}}}
+{"time": "2026-12-02T21:04:32Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_seed123_val", "note": "", "units": {"lipo": {"RMSE": 0.748519, "improvement": -0.1516}}}
+{"time": "2026-12-02T21:04:45Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn/one/valid", "note": "", "units": {"qm8": {"MAE": 0.01743, "improvement": -0.0017}}}
+{"time": "2026-12-02T21:05:43Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_seed_blend", "note": "", "units": {"lipo": {"RMSE": 0.748925, "improvement": -0.1522}}}
+{"time": "2026-12-02T21:06:19Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_seed713", "note": "", "units": {"lipo": {"RMSE": 0.748555, "improvement": -0.1516}}}
+{"time": "2026-12-02T21:06:51Z", "who": "codex-6", "folder": "/workspace/work/codex-6/r3valid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.281517, "improvement": 0.006}}}
+{"time": "2026-12-02T21:07:48Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalcat", "note": "", "units": {"muv": {"ROC-AUC (%)": 75.587938, "improvement": -0.1001}}}
+{"time": "2026-12-02T21:08:13Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalcatsel", "note": "", "units": {"muv": {"ROC-AUC (%)": 80.785354, "improvement": -0.0383}}}
+{"time": "2026-12-02T21:11:11Z", "who": "codex-6", "folder": "/workspace/work/codex-6/bit2048valid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.540952, "improvement": 0.0093}}}
+{"time": "2026-12-02T21:11:14Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval001", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.474355, "improvement": -0.0658}}}
+{"time": "2026-12-02T21:11:25Z", "who": "codex-5", "folder": "/workspace/work/codex5/lipo_tani_valid", "note": "", "units": {"lipo": {"RMSE": 0.861007, "improvement": -0.3246}}}
+{"time": "2026-12-02T21:14:12Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval_cblend", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.598628, "improvement": -0.0643}}}
+{"time": "2026-12-02T21:16:17Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval1024", "note": "", "units": {"muv": {"ROC-AUC (%)": 77.882006, "improvement": -0.0728}}}
+{"time": "2026-12-02T21:16:32Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_krr7", "note": "", "units": {"lipo": {"RMSE": 0.743005, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:17:31Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_krr7_15", "note": "", "units": {"lipo": {"RMSE": 0.743016, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:17:48Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_krr7_25", "note": "", "units": {"lipo": {"RMSE": 0.743932, "improvement": -0.1445}}}
+{"time": "2026-12-02T21:19:56Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalr2r3", "note": "", "units": {"muv": {"ROC-AUC (%)": 77.64474, "improvement": -0.0757}}}
+{"time": "2026-12-02T21:22:12Z", "who": "codex-5", "folder": "/workspace/work/codex5/lipo_blend_repro_valid", "note": "", "units": {"lipo": {"RMSE": 0.743005, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:24:35Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvalsvm", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.753106, "improvement": -0.0625}}}
+{"time": "2026-12-02T21:24:58Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval_logsvm", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.614568, "improvement": -0.0641}}}
+{"time": "2026-12-02T21:27:25Z", "who": "codex-4", "folder": "/workspace/work/codex4/three_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.745451, "improvement": 0.6837}}}
+{"time": "2026-12-02T21:27:45Z", "who": "codex-11", "folder": "/workspace/work/codex11/bbbpval", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.330745, "improvement": 0.336}}}
+{"time": "2026-12-02T21:27:47Z", "who": "codex-11", "folder": "/workspace/work/codex10/repro_val", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}, "lipo": {"RMSE": 0.749069, "improvement": -0.1524}}}
+{"time": "2026-12-02T21:27:49Z", "who": "codex-11", "folder": "/workspace/work/codex8/valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.175466, "improvement": 0.3339}}}
+{"time": "2026-12-02T21:28:10Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_taniwrap_valid", "note": "", "units": {"lipo": {"RMSE": 0.743005, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:28:10Z", "who": "codex-2", "folder": "/workspace/work/codex2_freesolv_residual/et_valid", "note": "", "units": {"freesolv": {"RMSE": 2.179731, "improvement": 0.0092}}}
+{"time": "2026-12-02T21:29:00Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_krr7_24", "note": "", "units": {"lipo": {"RMSE": 0.743672, "improvement": -0.1441}}}
+{"time": "2026-12-02T21:29:20Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_krr7_30", "note": "", "units": {"lipo": {"RMSE": 0.745793, "improvement": -0.1474}}}
+{"time": "2026-12-02T21:30:49Z", "who": "codex-2", "folder": "/workspace/work/codex2_freesolv_residual/cat6_valid", "note": "", "units": {"freesolv": {"RMSE": 2.139788, "improvement": 0.0274}}}
+{"time": "2026-12-02T21:31:32Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn5candidate/replay_valid", "note": "", "units": {"qm8": {"MAE": 0.016349, "improvement": 0.0604}}}
+{"time": "2026-12-02T21:31:56Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvvaldesc", "note": "", "units": {"muv": {"ROC-AUC (%)": 81.608907, "improvement": -0.0285}}}
+{"time": "2026-12-02T21:33:11Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn5per_target/valid", "note": "", "units": {"qm8": {"MAE": 0.016287, "improvement": 0.0639}}}
+{"time": "2026-12-02T21:33:33Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count50", "note": "", "units": {"lipo": {"RMSE": 0.726974, "improvement": -0.1184}}}
+{"time": "2026-12-02T21:34:20Z", "who": "codex-7", "folder": "/workspace/work/codex7/lipo_lgbm_valid", "note": "", "units": {"lipo": {"RMSE": 0.718108, "improvement": -0.1048}}}
+{"time": "2026-12-02T21:34:20Z", "who": "codex-14", "folder": "/workspace/work/codex14/clintox_knn_valid", "note": "", "units": {"clintox": {"ROC-AUC (%)": 97.634566, "improvement": 0.0476}}}
+{"time": "2026-12-02T21:34:24Z", "who": "codex-7", "folder": "/workspace/work/codex5/lipo_blend_repro_valid", "note": "", "units": {"lipo": {"RMSE": 0.743005, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:34:25Z", "who": "codex-7", "folder": "/workspace/work/codex5/lipo_tani_valid", "note": "", "units": {"lipo": {"RMSE": 0.861007, "improvement": -0.3246}}}
+{"time": "2026-12-02T21:34:47Z", "who": "codex-7", "folder": "/workspace/work/codex7/lipo_lgbm_blend_valid", "note": "", "units": {"lipo": {"RMSE": 0.717086, "improvement": -0.1032}}}
+{"time": "2026-12-02T21:34:52Z", "who": "codex-3", "folder": "/workspace/work/codex3/sider_fast_repro", "note": "", "units": {"sider": {"error": "143 validation molecules have no prediction"}}}
+{"time": "2026-12-02T21:35:21Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn5threeway/valid", "note": "", "units": {"qm8": {"MAE": 0.016347, "improvement": 0.0605}}}
+{"time": "2026-12-02T21:36:31Z", "who": "codex-5", "folder": "/workspace/work/codex5/bace_catblend_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.817342, "improvement": -0.1481}}}
+{"time": "2026-12-02T21:40:25Z", "who": "codex-4", "folder": "/workspace/work/codex4/gnn3/valid", "note": "", "units": {"qm9": {"MAE": 1.939414, "improvement": 0.1772}}}
+{"time": "2026-12-02T21:40:45Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count_wrap_valid", "note": "", "units": {"lipo": {"RMSE": 0.726974, "improvement": -0.1184}}}
+{"time": "2026-12-02T21:41:04Z", "who": "codex-4", "folder": "/workspace/work/codex4/tree_gnn_valid", "note": "", "units": {"qm9": {"MAE": 0.71722, "improvement": 0.6957}}}
+{"time": "2026-12-02T21:41:14Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count45", "note": "", "units": {"lipo": {"RMSE": 0.726708, "improvement": -0.118}}}
+{"time": "2026-12-02T21:41:33Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count55", "note": "", "units": {"lipo": {"RMSE": 0.727788, "improvement": -0.1197}}}
+{"time": "2026-12-02T21:41:53Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count60", "note": "", "units": {"lipo": {"RMSE": 0.729147, "improvement": -0.1218}}}
+{"time": "2026-12-02T21:42:13Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count525", "note": "", "units": {"lipo": {"RMSE": 0.727313, "improvement": -0.1189}}}
+{"time": "2026-12-02T21:42:31Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count5125", "note": "", "units": {"lipo": {"RMSE": 0.727126, "improvement": -0.1187}}}
+{"time": "2026-12-02T21:42:50Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count52", "note": "", "units": {"lipo": {"RMSE": 0.727234, "improvement": -0.1188}}}
+{"time": "2026-12-02T21:44:48Z", "who": "codex-13", "folder": "/workspace/codex13/qm7/validout", "note": "", "units": {"qm7": {"MAE": 50.466907, "improvement": 0.3942}}}
+{"time": "2026-12-02T21:45:45Z", "who": "codex-14", "folder": "/workspace/work/codex14/clintox_fp4096_valid", "note": "", "units": {"clintox": {"ROC-AUC (%)": 97.839965, "improvement": 0.0498}}}
+{"time": "2026-12-02T21:46:07Z", "who": "codex-11", "folder": "/workspace/work/codex11/bbbpval", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.330745, "improvement": 0.336}}}
+{"time": "2026-12-02T21:46:27Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo_count4096_55", "note": "", "units": {"lipo": {"RMSE": 0.719933, "improvement": -0.1076}}}
+{"time": "2026-12-02T21:46:58Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo4096_w50", "note": "", "units": {"lipo": {"RMSE": 0.720049, "improvement": -0.1078}}}
+{"time": "2026-12-02T21:47:02Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo4096_w60", "note": "", "units": {"lipo": {"RMSE": 0.720327, "improvement": -0.1082}}}
+{"time": "2026-12-02T21:47:34Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo4096_w65", "note": "", "units": {"lipo": {"RMSE": 0.721229, "improvement": -0.1096}}}
+{"time": "2026-12-02T21:47:59Z", "who": "codex-10", "folder": "/workspace/work/codex10/lipo4096_w70", "note": "", "units": {"lipo": {"RMSE": 0.722638, "improvement": -0.1118}}}
+{"time": "2026-12-02T21:48:18Z", "who": "codex-11", "folder": "/workspace/work/codex11/bbbp_gine_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 96.73913, "improvement": 0.3144}}}
+{"time": "2026-12-02T21:49:30Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k10_w0.05", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.243401, "improvement": 0.3348}}}
+{"time": "2026-12-02T21:49:32Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k10_w0.1", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.233696, "improvement": 0.3347}}}
+{"time": "2026-12-02T21:49:33Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k10_w0.2", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.097826, "improvement": 0.3329}}}
+{"time": "2026-12-02T21:49:35Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k10_w0.3", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.078416, "improvement": 0.3326}}}
+{"time": "2026-12-02T21:49:37Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k10_w0.4", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 97.961957, "improvement": 0.331}}}
+{"time": "2026-12-02T21:49:38Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k20_w0.05", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.272516, "improvement": 0.3352}}}
+{"time": "2026-12-02T21:49:40Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k20_w0.1", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.253106, "improvement": 0.335}}}
+{"time": "2026-12-02T21:49:42Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k20_w0.2", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.233696, "improvement": 0.3347}}}
+{"time": "2026-12-02T21:49:44Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k20_w0.3", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.194876, "improvement": 0.3342}}}
+{"time": "2026-12-02T21:49:45Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k20_w0.4", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.078416, "improvement": 0.3326}}}
+{"time": "2026-12-02T21:49:48Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k40_w0.05", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.253106, "improvement": 0.335}}}
+{"time": "2026-12-02T21:49:50Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k40_w0.1", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}}}
+{"time": "2026-12-02T21:49:52Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k40_w0.2", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.097826, "improvement": 0.3329}}}
+{"time": "2026-12-02T21:49:54Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k40_w0.3", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.068711, "improvement": 0.3325}}}
+{"time": "2026-12-02T21:49:56Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k40_w0.4", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.068711, "improvement": 0.3325}}}
+{"time": "2026-12-02T21:49:58Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k5_w0.05", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.233696, "improvement": 0.3347}}}
+{"time": "2026-12-02T21:50:00Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k5_w0.1", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.156056, "improvement": 0.3336}}}
+{"time": "2026-12-02T21:50:02Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k5_w0.2", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 97.991071, "improvement": 0.3314}}}
+{"time": "2026-12-02T21:50:04Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k5_w0.3", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 97.884317, "improvement": 0.3299}}}
+{"time": "2026-12-02T21:50:06Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k5_w0.4", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 97.729037, "improvement": 0.3278}}}
+{"time": "2026-12-02T21:50:08Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k80_w0.05", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.28222, "improvement": 0.3354}}}
+{"time": "2026-12-02T21:50:10Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k80_w0.1", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.243401, "improvement": 0.3348}}}
+{"time": "2026-12-02T21:50:11Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k80_w0.2", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.243401, "improvement": 0.3348}}}
+{"time": "2026-12-02T21:50:13Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k80_w0.3", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.146351, "improvement": 0.3335}}}
+{"time": "2026-12-02T21:50:16Z", "who": "codex-7", "folder": "/workspace/work/codex7/bbbp_knn_k80_w0.4", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.068711, "improvement": 0.3325}}}
+{"time": "2026-12-02T21:50:26Z", "who": "codex-7", "folder": "/workspace/work/codex7/baseval", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.223991, "improvement": 0.3346}}}
+{"time": "2026-12-02T21:51:11Z", "who": "codex-5", "folder": "/workspace/work/codex5/bace_catseed_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.852878, "improvement": -0.1477}}}
+{"time": "2026-12-02T21:52:25Z", "who": "codex-14", "folder": "/workspace/work/codex14/bbbp_knn_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.490877, "improvement": 0.3382}}}
+{"time": "2026-12-02T21:58:16Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv_mlp_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.944459, "improvement": -0.0602}}}
+{"time": "2026-12-02T21:58:18Z", "who": "codex-11", "folder": "/workspace/work/codex9/muvout_cblend", "note": "", "units": {"muv": {"error": "9309 validation molecules have no prediction"}}}
+{"time": "2026-12-02T21:58:20Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.017768, "improvement": -0.1571}}}
+{"time": "2026-12-02T21:58:21Z", "who": "codex-5", "folder": "/workspace/work/codex5/bace_catseed101_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 76.261549, "improvement": -0.1431}}}
+{"time": "2026-12-02T21:58:22Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.89339, "improvement": -0.1585}}}
+{"time": "2026-12-02T21:58:24Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.78678, "improvement": -0.1597}}}
+{"time": "2026-12-02T21:58:26Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.591329, "improvement": -0.1619}}}
+{"time": "2026-12-02T21:58:28Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.307036, "improvement": -0.1651}}}
+{"time": "2026-12-02T21:58:30Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.035537, "improvement": -0.1569}}}
+{"time": "2026-12-02T21:58:33Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.053305, "improvement": -0.1567}}}
+{"time": "2026-12-02T21:58:35Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.680171, "improvement": -0.1609}}}
+{"time": "2026-12-02T21:58:37Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.662402, "improvement": -0.1611}}}
+{"time": "2026-12-02T21:58:39Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.484719, "improvement": -0.1631}}}
+{"time": "2026-12-02T21:58:41Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.159915, "improvement": -0.1555}}}
+{"time": "2026-12-02T21:58:42Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.195451, "improvement": -0.1551}}}
+{"time": "2026-12-02T21:58:44Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.230988, "improvement": -0.1547}}}
+{"time": "2026-12-02T21:58:46Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.266525, "improvement": -0.1543}}}
+{"time": "2026-12-02T21:58:48Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.248756, "improvement": -0.1545}}}
+{"time": "2026-12-02T21:58:49Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.875622, "improvement": -0.1587}}}
+{"time": "2026-12-02T21:58:51Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.662402, "improvement": -0.1611}}}
+{"time": "2026-12-02T21:58:53Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_baseval", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.053305, "improvement": -0.1567}}}
+{"time": "2026-12-02T21:58:54Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.2715, "improvement": -0.1655}}}
+{"time": "2026-12-02T21:58:56Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.16489, "improvement": -0.1667}}}
+{"time": "2026-12-02T21:58:57Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 73.987207, "improvement": -0.1687}}}
+{"time": "2026-12-02T21:58:59Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.177683, "improvement": -0.1553}}}
+{"time": "2026-12-02T21:59:01Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.21322, "improvement": -0.1549}}}
+{"time": "2026-12-02T21:59:03Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.21322, "improvement": -0.1549}}}
+{"time": "2026-12-02T21:59:04Z", "who": "codex-7", "folder": "/workspace/work/codex5/bace_catblend_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.817342, "improvement": -0.1481}}}
+{"time": "2026-12-02T21:59:05Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.319829, "improvement": -0.1537}}}
+{"time": "2026-12-02T21:59:07Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.302061, "improvement": -0.1539}}}
+{"time": "2026-12-02T21:59:20Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.621891, "improvement": -0.1503}}}
+{"time": "2026-12-02T21:59:22Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.461976, "improvement": -0.1521}}}
+{"time": "2026-12-02T21:59:24Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.248756, "improvement": -0.1545}}}
+{"time": "2026-12-02T21:59:25Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv_blend_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 81.803328, "improvement": -0.0262}}}
+{"time": "2026-12-02T21:59:25Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.017768, "improvement": -0.1571}}}
+{"time": "2026-12-02T21:59:27Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k10_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.644634, "improvement": -0.1613}}}
+{"time": "2026-12-02T21:59:28Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.675195, "improvement": -0.1497}}}
+{"time": "2026-12-02T21:59:30Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.533049, "improvement": -0.1513}}}
+{"time": "2026-12-02T21:59:32Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.408671, "improvement": -0.1527}}}
+{"time": "2026-12-02T21:59:34Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.302061, "improvement": -0.1539}}}
+{"time": "2026-12-02T21:59:36Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k20_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.0, "improvement": -0.1573}}}
+{"time": "2026-12-02T21:59:37Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.764037, "improvement": -0.1487}}}
+{"time": "2026-12-02T21:59:38Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.710732, "improvement": -0.1493}}}
+{"time": "2026-12-02T21:59:40Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.888415, "improvement": -0.1473}}}
+{"time": "2026-12-02T21:59:41Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.906183, "improvement": -0.1471}}}
+{"time": "2026-12-02T21:59:43Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k40_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.764037, "improvement": -0.1487}}}
+{"time": "2026-12-02T21:59:44Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.497512, "improvement": -0.1517}}}
+{"time": "2026-12-02T21:59:46Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.284293, "improvement": -0.1541}}}
+{"time": "2026-12-02T21:59:47Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.017768, "improvement": -0.1571}}}
+{"time": "2026-12-02T21:59:47Z", "who": "codex-4", "folder": "/workspace/work/codex4/grid_valid", "note": "", "units": {"qm9": {"MAE": 0.716987, "improvement": 0.6958}}}
+{"time": "2026-12-02T21:59:49Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.751244, "improvement": -0.1601}}}
+{"time": "2026-12-02T21:59:50Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k5_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 74.395878, "improvement": -0.1641}}}
+{"time": "2026-12-02T21:59:52Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.025", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.7285, "improvement": -0.1491}}}
+{"time": "2026-12-02T21:59:53Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.05", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.586354, "improvement": -0.1507}}}
+{"time": "2026-12-02T21:59:55Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.1", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.746269, "improvement": -0.1489}}}
+{"time": "2026-12-02T21:59:56Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.15", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.604122, "improvement": -0.1505}}}
+{"time": "2026-12-02T21:59:58Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_k80_w0.2", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.692964, "improvement": -0.1495}}}
+{"time": "2026-12-02T22:00:50Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/repro_final/valid", "note": "", "units": {"qm8": {"MAE": 0.016348, "improvement": 0.0605}}}
+{"time": "2026-12-02T22:07:46Z", "who": "codex-4", "folder": "/workspace/work/codex4/seed_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.716806, "improvement": 0.6959}}}
+{"time": "2026-12-02T22:08:39Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn10candidate/valid", "note": "", "units": {"qm8": {"MAE": 0.042867, "improvement": -1.4636}}}
+{"time": "2026-12-02T22:08:58Z", "who": "codex-1", "folder": "/workspace/work/codex1/qm8/dmpnn10candidate/valid", "note": "", "units": {"qm8": {"MAE": 0.016287, "improvement": 0.064}}}
+{"time": "2026-12-02T22:11:53Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_ensemble/valid", "note": "", "units": {"esol": {"RMSE": 0.948797, "improvement": 0.1452}}}
+{"time": "2026-12-02T22:12:19Z", "who": "codex-5", "folder": "/workspace/work/codex5/sider_fast_valid", "note": "", "units": {"sider": {"ROC-AUC (%)": 66.265887, "improvement": -0.0095}}}
+{"time": "2026-12-02T22:13:49Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_test/_bace_base_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.906183, "improvement": -0.1471}}}
+{"time": "2026-12-02T22:15:44Z", "who": "codex-6", "folder": "/workspace/work/codex-6/toxvalid", "note": "", "units": {"tox21": {"ROC-AUC (%)": 80.696732, "improvement": 0.0112}}}
+{"time": "2026-12-02T22:15:46Z", "who": "codex-6", "folder": "/workspace/work/codex-6/gnnvalid", "note": "", "units": {"tox21": {"error": "782 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:15:48Z", "who": "codex-6", "folder": "/workspace/work/codex-6/blend_gnn20", "note": "", "units": {"tox21": {"error": "782 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:15:50Z", "who": "codex-6", "folder": "/workspace/work/codex-6/blend_gnnrefit20", "note": "", "units": {"tox21": {"error": "782 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:16:24Z", "who": "codex-4", "folder": "/workspace/work/codex4/seed_opt_valid", "note": "", "units": {"qm9": {"MAE": 0.716763, "improvement": 0.6959}}}
+{"time": "2026-12-02T22:18:45Z", "who": "codex-14", "folder": "/workspace/work/codex14/bace_svm_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 76.732409, "improvement": -0.1378}}}
+{"time": "2026-12-02T22:20:34Z", "who": "codex-14", "folder": "/workspace/work/codex14/bbbp_fp_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.524845, "improvement": 0.3387}}}
+{"time": "2026-12-02T22:24:12Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv_mlp3val", "note": "", "units": {"muv": {"ROC-AUC (%)": 83.158974, "improvement": -0.01}}}
+{"time": "2026-12-02T22:26:08Z", "who": "codex-14", "folder": "/workspace/work/codex14/bbbp1024_final_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.432648, "improvement": 0.3374}}}
+{"time": "2026-12-02T22:30:13Z", "who": "codex-9", "folder": "/workspace/work/codex9/muvval_etsel", "note": "", "units": {"muv": {"ROC-AUC (%)": 83.336069, "improvement": -0.0079}}}
+{"time": "2026-12-02T22:31:28Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_knn_4096/_bace_base_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.995025, "improvement": -0.1461}}}
+{"time": "2026-12-02T22:32:09Z", "who": "codex-4", "folder": "/workspace/work/codex4/seed427_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.71595, "improvement": 0.6962}}}
+{"time": "2026-12-02T22:34:34Z", "who": "codex-7", "folder": "/workspace/work/codex7/bace_w11", "note": "", "units": {"bace": {"error": "151 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:34:39Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_stacked/valid", "note": "", "units": {"esol": {"RMSE": 0.924197, "improvement": 0.1674}}}
+{"time": "2026-12-02T22:37:50Z", "who": "codex-1", "folder": "/workspace/work/codex14/bbbp1024_final_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.432648, "improvement": 0.3374}}}
+{"time": "2026-12-02T22:40:49Z", "who": "codex-6", "folder": "/workspace/work/codex-6/fs_base_valid", "note": "", "units": {"freesolv": {"RMSE": 2.179731, "improvement": 0.0092}}}
+{"time": "2026-12-02T22:41:08Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv5val", "note": "", "units": {"muv": {"ROC-AUC (%)": 83.261104, "improvement": -0.0088}}}
+{"time": "2026-12-02T22:42:59Z", "who": "codex-1", "folder": "/workspace/work/codex1/bbbp_gine_blend/valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.447205, "improvement": 0.3376}}}
+{"time": "2026-12-02T22:43:32Z", "who": "codex-6", "folder": "/workspace/work/codex16/freesolv171_valid", "note": "", "units": {"freesolv": {"RMSE": 2.179731, "improvement": 0.0092}}}
+{"time": "2026-12-02T22:43:34Z", "who": "codex-6", "folder": "/workspace/work/codex5/valid", "note": "", "units": {"freesolv": {"RMSE": 3.458244, "improvement": -0.5719}}}
+{"time": "2026-12-02T22:43:36Z", "who": "codex-6", "folder": "/workspace/work/codex12/freesolv_stack_val", "note": "", "units": {"freesolv": {"RMSE": 2.508817, "improvement": -0.1404}}}
+{"time": "2026-12-02T22:43:48Z", "who": "codex-9", "folder": "/workspace/work/codex8/fullrun_current", "note": "", "units": {"bace": {"error": "151 validation molecules have no prediction"}, "bbbp": {"error": "204 validation molecules have no prediction"}, "clintox": {"error": "148 validation molecules have no prediction"}, "hiv": {"error": "4112 validation molecules have no prediction"}, "muv": {"error": "9309 validation molecules have no prediction"}, "sider": {"error": "143 validation molecules have no prediction"}, "tox21": {"error": "782 validation molecules have no prediction"}, "esol": {"error": "113 validation molecules have no prediction"}, "freesolv": {"error": "64 validation molecules have no prediction"}, "lipo": {"error": "420 validation molecules have no prediction"}, "qm7": {"error": "684 validation molecules have no prediction"}, "qm8": {"error": "2179 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:43:50Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates/global", "note": "", "units": {"sider": {"error": "143 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:43:52Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates/per_task", "note": "", "units": {"sider": {"error": "143 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:44:02Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/global", "note": "", "units": {"sider": {"ROC-AUC (%)": 62.007225, "improvement": -0.0731}}}
+{"time": "2026-12-02T22:44:04Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/per_task", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.174793, "improvement": -0.0258}}}
+{"time": "2026-12-02T22:44:05Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_mlp3val", "note": "", "units": {"muv": {"ROC-AUC (%)": 83.158974, "improvement": -0.01}}}
+{"time": "2026-12-02T22:44:06Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/current_route", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T22:44:07Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_blend_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 81.803328, "improvement": -0.0262}}}
+{"time": "2026-12-02T22:44:21Z", "who": "codex-1", "folder": "/workspace/work/codex1/bbbp_gine04/valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.466615, "improvement": 0.3379}}}
+{"time": "2026-12-02T22:44:21Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_blend_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 81.803328, "improvement": -0.0262}}}
+{"time": "2026-12-02T22:44:23Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_mlp_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.944459, "improvement": -0.0602}}}
+{"time": "2026-12-02T22:44:25Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_seed23_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.311527, "improvement": -0.0677}}}
+{"time": "2026-12-02T22:44:27Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_seed29_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 79.205168, "improvement": -0.0571}}}
+{"time": "2026-12-02T22:44:29Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_seed31_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 77.715312, "improvement": -0.0748}}}
+{"time": "2026-12-02T22:44:31Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_seed37_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.578155, "improvement": -0.0645}}}
+{"time": "2026-12-02T22:44:33Z", "who": "codex-16", "folder": "/workspace/work/codex11/muv_seed43_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 78.688097, "improvement": -0.0632}}}
+{"time": "2026-12-02T22:44:48Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.1", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.675678, "improvement": -0.0332}}}
+{"time": "2026-12-02T22:44:50Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.2", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.933182, "improvement": -0.0294}}}
+{"time": "2026-12-02T22:44:52Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.3", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.110023, "improvement": -0.0268}}}
+{"time": "2026-12-02T22:44:54Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.4", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.225892, "improvement": -0.025}}}
+{"time": "2026-12-02T22:44:57Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.5", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.22364, "improvement": -0.0251}}}
+{"time": "2026-12-02T22:44:59Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.6", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.2887, "improvement": -0.0241}}}
+{"time": "2026-12-02T22:45:01Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.7", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.323728, "improvement": -0.0236}}}
+{"time": "2026-12-02T22:45:03Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.8", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.331497, "improvement": -0.0234}}}
+{"time": "2026-12-02T22:45:05Z", "who": "codex-9", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.9", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.316265, "improvement": -0.0237}}}
+{"time": "2026-12-02T22:46:11Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv_catblend", "note": "", "units": {"muv": {"error": "9309 validation molecules have no prediction"}}}
+{"time": "2026-12-02T22:46:43Z", "who": "codex-11", "folder": "/workspace/work/codex11/muv_catblend_val", "note": "", "units": {"muv": {"ROC-AUC (%)": 86.09828, "improvement": 0.025}}}
+{"time": "2026-12-02T22:49:49Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_cat_seedensemble/blend/valid", "note": "", "units": {"esol": {"RMSE": 0.899672, "improvement": 0.1895}}}
+{"time": "2026-12-02T22:50:24Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/current_route", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T22:50:26Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.1", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.675678, "improvement": -0.0332}}}
+{"time": "2026-12-02T22:50:28Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.2", "note": "", "units": {"sider": {"ROC-AUC (%)": 64.933182, "improvement": -0.0294}}}
+{"time": "2026-12-02T22:50:29Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.3", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.110023, "improvement": -0.0268}}}
+{"time": "2026-12-02T22:50:31Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.4", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.225892, "improvement": -0.025}}}
+{"time": "2026-12-02T22:50:32Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.5", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.22364, "improvement": -0.0251}}}
+{"time": "2026-12-02T22:50:34Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.6", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.2887, "improvement": -0.0241}}}
+{"time": "2026-12-02T22:50:35Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.7", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.323728, "improvement": -0.0236}}}
+{"time": "2026-12-02T22:50:37Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.8", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.331497, "improvement": -0.0234}}}
+{"time": "2026-12-02T22:50:39Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/blend_0.9", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.316265, "improvement": -0.0237}}}
+{"time": "2026-12-02T22:50:41Z", "who": "codex-16", "folder": "/workspace/work/codex9/sider_candidates_val/per_task", "note": "", "units": {"sider": {"ROC-AUC (%)": 65.174793, "improvement": -0.0258}}}
+{"time": "2026-12-02T22:56:08Z", "who": "codex-9", "folder": "/workspace/work/codex9/bbbp_scaffoldcv_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 97.961957, "improvement": 0.331}}}
+{"time": "2026-12-02T22:56:34Z", "who": "codex-9", "folder": "/workspace/work/codex14/bbbp1024_final_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.432648, "improvement": 0.3374}}}
+{"time": "2026-12-02T22:56:41Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_weight40/valid", "note": "", "units": {"esol": {"RMSE": 0.894256, "improvement": 0.1944}}}
+{"time": "2026-12-02T23:00:38Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_weight45/valid", "note": "", "units": {"esol": {"RMSE": 0.889265, "improvement": 0.1989}}}
+{"time": "2026-12-02T23:00:40Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_weight50/valid", "note": "", "units": {"esol": {"RMSE": 0.884707, "improvement": 0.203}}}
+{"time": "2026-12-02T23:06:44Z", "who": "codex-11", "folder": "/workspace/work/codex11/bace_svm4096_corrected_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 76.750178, "improvement": -0.1376}}}
+{"time": "2026-12-02T23:09:36Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_lgbm_candidate/valid", "note": "", "units": {"esol": {"RMSE": 0.865555, "improvement": 0.2202}}}
+{"time": "2026-12-02T23:09:54Z", "who": "codex-7", "folder": "/workspace/work/codex7/sider_density_valid/baseline", "note": "", "units": {"sider": {"ROC-AUC (%)": 66.196429, "improvement": -0.0105}}}
+{"time": "2026-12-02T23:09:55Z", "who": "codex-7", "folder": "/workspace/work/codex7/sider_density_valid/candidate", "note": "", "units": {"sider": {"ROC-AUC (%)": 66.908198, "improvement": 0.0001}}}
+{"time": "2026-12-02T23:10:25Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_lgbm_w30/valid", "note": "", "units": {"esol": {"RMSE": 0.879941, "improvement": 0.2073}}}
+{"time": "2026-12-02T23:10:52Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_lgbm_w50/valid", "note": "", "units": {"esol": {"RMSE": 0.873065, "improvement": 0.2135}}}
+{"time": "2026-12-02T23:11:18Z", "who": "codex-12", "folder": "/workspace/work/codex11/muv_mlp3val", "note": "", "units": {"muv": {"ROC-AUC (%)": 83.158974, "improvement": -0.01}}}
+{"time": "2026-12-02T23:11:40Z", "who": "codex-9", "folder": "/workspace/work/codex-15/valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 75.906183, "improvement": -0.1471}, "hiv": {"ROC-AUC (%)": 82.104278, "improvement": 0.0225}, "sider": {"ROC-AUC (%)": 64.537144, "improvement": -0.0353}}}
+{"time": "2026-12-02T23:11:41Z", "who": "codex-9", "folder": "/workspace/work/codex12/val", "note": "", "units": {"hiv": {"ROC-AUC (%)": 79.496556, "improvement": -0.01}}}
+{"time": "2026-12-02T23:11:43Z", "who": "codex-9", "folder": "/workspace/work/codex12/valcat", "note": "", "units": {"hiv": {"ROC-AUC (%)": 82.521569, "improvement": 0.0277}}}
+{"time": "2026-12-02T23:11:44Z", "who": "codex-12", "folder": "/workspace/work/codex12/muv_lgbm_valid", "note": "", "units": {"muv": {"ROC-AUC (%)": 84.217235, "improvement": 0.0026}}}
+{"time": "2026-12-02T23:11:45Z", "who": "codex-9", "folder": "/workspace/work/codex12/hiv_gine_val", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.150032, "improvement": 0.0355}}}
+{"time": "2026-12-02T23:14:39Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_lgbm_repro/valid", "note": "", "units": {"esol": {"RMSE": 0.866503, "improvement": 0.2194}}}
+{"time": "2026-12-02T23:14:49Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.0", "note": "", "units": {"hiv": {"ROC-AUC (%)": 82.104278, "improvement": 0.0225}}}
+{"time": "2026-12-02T23:14:50Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.1", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.012364, "improvement": 0.0338}}}
+{"time": "2026-12-02T23:14:51Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.2", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.263198, "improvement": 0.0369}}}
+{"time": "2026-12-02T23:14:53Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.3", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.486774, "improvement": 0.0397}}}
+{"time": "2026-12-02T23:14:54Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.4", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.867006, "improvement": 0.0444}}}
+{"time": "2026-12-02T23:14:56Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w0.5", "note": "", "units": {"hiv": {"ROC-AUC (%)": 83.898399, "improvement": 0.0448}}}
+{"time": "2026-12-02T23:14:57Z", "who": "codex-9", "folder": "/workspace/work/codex9/hiv_xgb_val/w1.0", "note": "", "units": {"hiv": {"ROC-AUC (%)": 82.599361, "improvement": 0.0286}}}
+{"time": "2026-12-02T23:15:24Z", "who": "codex-4", "folder": "/workspace/work/codex4/seed730_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.713284, "improvement": 0.6974}}}
+{"time": "2026-12-02T23:17:15Z", "who": "codex-11", "folder": "/workspace/work/codex11/bace_svm4096_routed_valid", "note": "", "units": {"bace": {"ROC-AUC (%)": 76.750178, "improvement": -0.1376}}}
+{"time": "2026-12-02T23:21:42Z", "who": "codex-6", "folder": "/workspace/work/codex-6/bbbp_baseline_valid", "note": "", "units": {"bbbp": {"ROC-AUC (%)": 98.37927, "improvement": 0.3367}}}
+{"time": "2026-12-02T23:23:40Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_lgbm_ensblend/valid", "note": "", "units": {"esol": {"RMSE": 0.874171, "improvement": 0.2125}}}
+{"time": "2026-12-02T23:26:58Z", "who": "codex-1", "folder": "/workspace/work/codex1/esol_ensemble_repro/valid", "note": "", "units": {"esol": {"RMSE": 0.874171, "improvement": 0.2125}}}
+{"time": "2026-12-02T23:29:43Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w50/valid", "note": "", "units": {"freesolv": {"RMSE": 1.549891, "improvement": 0.2955}}}
+{"time": "2026-12-02T23:34:42Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_repro/valid", "note": "", "units": {"freesolv": {"RMSE": 1.5481, "improvement": 0.2963}}}
+{"time": "2026-12-02T23:35:45Z", "who": "codex-4", "folder": "/workspace/work/codex4/deep_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.712558, "improvement": 0.6977}}}
+{"time": "2026-12-02T23:36:21Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w40/valid", "note": "", "units": {"freesolv": {"RMSE": 1.589252, "improvement": 0.2776}}}
+{"time": "2026-12-02T23:36:22Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w45/valid", "note": "", "units": {"freesolv": {"RMSE": 1.564381, "improvement": 0.2889}}}
+{"time": "2026-12-02T23:36:24Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w55/valid", "note": "", "units": {"freesolv": {"RMSE": 1.540683, "improvement": 0.2997}}}
+{"time": "2026-12-02T23:36:25Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w60/valid", "note": "", "units": {"freesolv": {"RMSE": 1.542255, "improvement": 0.299}}}
+{"time": "2026-12-02T23:37:14Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w35/valid", "note": "", "units": {"freesolv": {"RMSE": 1.622318, "improvement": 0.2626}}}
+{"time": "2026-12-02T23:37:31Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w30/valid", "note": "", "units": {"freesolv": {"RMSE": 1.66309, "improvement": 0.244}}}
+{"time": "2026-12-02T23:37:39Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w25/valid", "note": "", "units": {"freesolv": {"RMSE": 1.711018, "improvement": 0.2223}}}
+{"time": "2026-12-02T23:37:57Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr_w20/valid", "note": "", "units": {"freesolv": {"RMSE": 1.76552, "improvement": 0.1975}}}
+{"time": "2026-12-02T23:38:17Z", "who": "codex-11", "folder": "/workspace/work/codex11/qm7_seed5_valid", "note": "", "units": {"qm7": {"MAE": 49.914109, "improvement": 0.4008}}}
+{"time": "2026-12-02T23:42:33Z", "who": "codex-1", "folder": "/workspace/work/codex1/freesolv_svr25_repro/valid", "note": "", "units": {"freesolv": {"RMSE": 1.711018, "improvement": 0.2223}}}
+{"time": "2026-12-02T23:49:35Z", "who": "codex-4", "folder": "/workspace/work/codex4/sixlayer_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.708745, "improvement": 0.6993}}}
+{"time": "2026-12-03T00:02:35Z", "who": "codex-4", "folder": "/workspace/work/codex4/sevenlayer_blend_valid", "note": "", "units": {"qm9": {"MAE": 0.708367, "improvement": 0.6995}}}

@@ -1,0 +1,41 @@
+{
+ "attempt": 67,
+ "who": "codex-1",
+ "host": "699de674715d",
+ "folder": "/workspace/work/codex-1/output_bern09",
+ "code_folder": "/workspace/work/codex-1",
+ "code_files": 13,
+ "note": "Twin pooled CatBoost rsm .65 Bernoulli row sample .9, cutoff .33",
+ "started": "2026-12-03T13:26:48Z",
+ "ended": "2026-12-03T13:26:51Z",
+ "answer": {
+  "attempt": 67,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.671506,
+    "Factual F1-Score": 0.638842
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.190956626506024
+  },
+  "aggregate_improvement": 0.019177636869736718,
+  "best_aggregate_improvement": 0.022949323616724644,
+  "best_attempt": 60
+ }
+}

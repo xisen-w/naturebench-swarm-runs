@@ -1,0 +1,41 @@
+{
+ "attempt": 20,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/tune_output",
+ "code_folder": "/workspace",
+ "code_files": 151,
+ "note": "twin pooled model with separate factual threshold .33 and CF threshold .36 selected from 5-fold OOF; integrated all units",
+ "started": "2026-12-03T09:14:21Z",
+ "ended": "2026-12-03T09:14:23Z",
+ "answer": {
+  "attempt": 20,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673565,
+    "Factual F1-Score": 0.64206
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18847590361445782
+  },
+  "aggregate_improvement": 0.01979781759262826,
+  "best_aggregate_improvement": 0.021030792482843307,
+  "best_attempt": 5
+ }
+}

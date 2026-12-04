@@ -1,0 +1,41 @@
+{
+ "attempt": 54,
+ "who": "codex-1",
+ "host": "699de674715d",
+ "folder": "/workspace/work/codex-1/output_rsm07",
+ "code_folder": "/workspace/work/codex-1",
+ "code_files": 10,
+ "note": "Twin pooled CatBoost rsm .7 cutoff .32, validation sweep",
+ "started": "2026-12-03T13:24:34Z",
+ "ended": "2026-12-03T13:24:36Z",
+ "answer": {
+  "attempt": 54,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674357,
+    "Factual F1-Score": 0.645432
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18752168674698794
+  },
+  "aggregate_improvement": 0.02003637180949573,
+  "best_aggregate_improvement": 0.02279691397817043,
+  "best_attempt": 39
+ }
+}

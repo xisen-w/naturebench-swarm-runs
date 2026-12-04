@@ -1,0 +1,41 @@
+{
+ "attempt": 301,
+ "who": "codex-7",
+ "host": "79c36b264def",
+ "folder": "/workspace/work/codex7/kernel/output",
+ "code_folder": "/workspace/work/codex7/kernel",
+ "code_files": 1,
+ "note": "30% low-dimensional Uy+gestat Gaussian kernel blend into current CB/ET, bandwidths .25 Uy and 2 weeks",
+ "started": "2026-12-03T14:33:55Z",
+ "ended": "2026-12-03T14:33:56Z",
+ "answer": {
+  "attempt": 301,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688554,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17041686746987947
+  },
+  "aggregate_improvement": 0.02431257662877285,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

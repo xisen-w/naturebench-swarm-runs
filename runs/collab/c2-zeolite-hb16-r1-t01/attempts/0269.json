@@ -1,0 +1,28 @@
+{
+ "attempt": 269,
+ "who": "codex-4",
+ "host": "7506f3d5012f",
+ "folder": "/workspace/work/codex4/pairmeta_full/output",
+ "code_folder": "/workspace/work/codex4/pairmeta_full",
+ "code_files": 1,
+ "note": "Fixed-12 two-seed PairNet with safe ligand_atoms/substrate_unit_cell pair scalars, 25% blend on #252 base, OOF affine map",
+ "started": "2026-12-03T19:08:36Z",
+ "ended": "2026-12-03T19:08:38Z",
+ "answer": {
+  "attempt": 269,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.009548295511122,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9483690586810952
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0556143166406717
+  },
+  "aggregate_improvement": 0.0556143166406717,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "attempt": 11,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "bec8aeb4844a",
+ "folder": "/workspace/work/codex9/s8-alt-output",
+ "note": "Scenario8 blinking RF gate p>=0.3, DBSCAN eps40/min_samples15; other scenarios unchanged",
+ "started": "2026-12-03T09:40:28Z",
+ "ended": "2026-12-03T09:50:33Z",
+ "answer": {
+  "attempt": 11,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.472386,
+    "IoU": 0.450325,
+    "JL_c": 0.662273,
+    "RMSE_N": 0.34996,
+    "AMI": 0.565845,
+    "ARI_c": 0.147086,
+    "ARI": 0.419775
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.641605,
+    "IoU": 0.591823,
+    "JL_c": 0.726989,
+    "RMSE_N": 0.597045,
+    "AMI": 0.700102,
+    "ARI_c": 0.629948,
+    "ARI": 0.653684
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.818175,
+    "IoU": 0.60805,
+    "JL_c": 0.554593,
+    "RMSE_N": 0.32867,
+    "AMI": 0.755584,
+    "ARI_c": 0.754931,
+    "ARI": 0.646786
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.793327,
+    "IoU": 0.671067,
+    "JL_c": 0.815136,
+    "RMSE_N": 0.281894,
+    "AMI": 0.831276,
+    "ARI_c": 0.880616,
+    "ARI": 0.816057
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.044184337349397536,
+   "scenario_8_blinking": -0.02598214285714284,
+   "scenario_5_blinking": -0.1993457627118644,
+   "scenario_6_blinking": -0.027871212121212196
+  },
+  "aggregate_improvement": -0.07434586375990425,
+  "best_aggregate_improvement": -0.023679552996268578,
+  "best_attempt": 5
+ }
+}

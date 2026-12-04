@@ -1,0 +1,41 @@
+{
+ "attempt": 467,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/poisson95_402/output",
+ "code_folder": "/workspace/codex13",
+ "code_files": 23,
+ "note": "weighted joint CatBoost GPU Poisson bootstrap subsample .95 cutoff .402",
+ "started": "2026-12-03T09:47:46Z",
+ "ended": "2026-12-03T09:47:48Z",
+ "answer": {
+  "attempt": 467,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.67718,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1841204819277108
+  },
+  "aggregate_improvement": 0.020886673014315016,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_B3jgoNsjuv",
+  "goal": {
+    "message_id": "msg_gabEYgFJl6",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-11-28T03:26:14.643Z"
+  },
+  "ended_by": {
+    "at": "2026-11-28T07:26:15.116Z",
+    "detail": null,
+    "trigger": "after 240m"
+  },
+  "runner": {
+    "started_at": "2026-11-28T03:26:16.276Z",
+    "ended_at": "2026-11-28T07:26:15.271Z",
+    "workspace": "/home/operator/nb/runs/b3-lasso-luna-n01-r1/workspace"
+  },
+  "totals": {
+    "messages": 14,
+    "checks": 0,
+    "snapshots": 6,
+    "tokens": 356547,
+    "cached_tokens": 49676800
+  },
+  "image": "naturebench-task-s41467-025-63412-3:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "ab3736e4b5f09904fbd1d4ab97d6229c1930225ca8b0f18da6a1ca80247a6ab0",
+    "image": "naturebench-task-s41467-025-63412-3:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6-luna"
+      }
+    ],
+    "goal_sha256": "fb505cc8d0de63f35c53948be64ef25aa92949ec7aa82c592686c4ae260b86a4",
+    "opening_prompt_sha256": {
+      "codex-1": "edc7e897ecd511d2bb714e4e3d2c858834ffdfefb618383ccc222fb6b5a5c961"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6-luna",
+      "member_id": "i_klijtH7pxH",
+      "session_id": "01a22030-7606-7c73-b7fa-6d9de9e6d602",
+      "turns": 5,
+      "failed_turns": 0,
+      "tokens": 356547,
+      "usage": {
+        "input": 289222,
+        "cached": 49676800,
+        "output": 67325
+      }
+    }
+  ]
+}

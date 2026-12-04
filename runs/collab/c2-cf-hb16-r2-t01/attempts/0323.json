@@ -1,0 +1,41 @@
+{
+ "attempt": 323,
+ "who": "codex-6",
+ "host": "49defa198837",
+ "folder": "/workspace/work/codex-6/rf_rank_full/output",
+ "code_folder": "/workspace/work/codex-6/rf_rank_full/code",
+ "code_files": 1,
+ "note": "5 percent RandomForest rank contribution to #318 global rank fusion",
+ "started": "2026-12-03T14:58:03Z",
+ "ended": "2026-12-03T14:58:06Z",
+ "answer": {
+  "attempt": 323,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.689534,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16923614457831324
+  },
+  "aggregate_improvement": 0.024607757351664407,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

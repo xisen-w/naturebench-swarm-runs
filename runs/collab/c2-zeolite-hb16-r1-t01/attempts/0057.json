@@ -1,0 +1,28 @@
+{
+ "attempt": 57,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend50_0.020",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2% RBF blend into 85 epoch MLP profile ensemble",
+ "started": "2026-12-03T17:28:21Z",
+ "ended": "2026-12-03T17:28:25Z",
+ "answer": {
+  "attempt": 57,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0280255435697083,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9340300234796387
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03832970667005765
+  },
+  "aggregate_improvement": 0.03832970667005765,
+  "best_aggregate_improvement": 0.03843462993755284,
+  "best_attempt": 56
+ }
+}

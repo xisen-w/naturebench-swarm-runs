@@ -1,0 +1,28 @@
+{
+ "attempt": 330,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/branchblend50_affine/output",
+ "code_folder": "/workspace/work/codex10/branchblend50_affine_full",
+ "code_files": 1,
+ "note": "Source-complete 50% calibrated final-output blend of #281 and corrected four-seed/.30 conditional branch",
+ "started": "2026-12-03T20:44:54Z",
+ "ended": "2026-12-03T20:44:56Z",
+ "answer": {
+  "attempt": 330,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073482233119275,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9557751088728614
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05767238230876747
+  },
+  "aggregate_improvement": 0.05767238230876747,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

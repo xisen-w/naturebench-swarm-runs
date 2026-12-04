@@ -1,0 +1,28 @@
+{
+ "attempt": 15,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/ensemble_output",
+ "code_folder": "/workspace",
+ "code_files": 152,
+ "note": "3-seed neural molecular descriptor profile ensemble",
+ "started": "2026-12-03T17:21:04Z",
+ "ended": "2026-12-03T17:21:07Z",
+ "answer": {
+  "attempt": 15,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0338743585244945,
+    "b_F1": 0.9214139965808195,
+    "E_RMSE": 1.2976753812402875,
+    "Spearman_mean": 0.9371268398987069
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03285841110898546
+  },
+  "aggregate_improvement": 0.03285841110898546,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

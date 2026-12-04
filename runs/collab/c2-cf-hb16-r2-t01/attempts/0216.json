@@ -1,0 +1,41 @@
+{
+ "attempt": 216,
+ "who": "codex-16",
+ "host": "5d986d772dfa",
+ "folder": "/workspace/work/codex16/output_focal",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 36,
+ "note": "Pooled CatBoost focal loss gamma=1 for twin mortality; latent response surfaces elsewhere",
+ "started": "2026-12-03T13:53:49Z",
+ "ended": "2026-12-03T13:53:50Z",
+ "answer": {
+  "attempt": 216,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.677029,
+    "Factual F1-Score": 0.623249
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18430240963855418
+  },
+  "aggregate_improvement": 0.02084119108660417,
+  "best_aggregate_improvement": 0.02444299831551984,
+  "best_attempt": 142
+ }
+}

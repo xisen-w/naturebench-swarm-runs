@@ -1,0 +1,28 @@
+{
+ "attempt": 44,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend38_0.025",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "2.5% RBF blend into split-target MLP ensemble",
+ "started": "2026-12-03T17:26:21Z",
+ "ended": "2026-12-03T17:26:23Z",
+ "answer": {
+  "attempt": 44,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.028397625632755,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9342065879816205
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03798164112932181
+  },
+  "aggregate_improvement": 0.03798164112932181,
+  "best_aggregate_improvement": 0.03798164112932181,
+  "best_attempt": 44
+ }
+}

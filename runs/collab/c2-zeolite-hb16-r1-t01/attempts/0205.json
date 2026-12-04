@@ -1,0 +1,28 @@
+{
+ "attempt": 205,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/jointcat0.150_wide0.150",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 16,
+ "note": "Set 15% static CatBoost plus 15% width768 MLP from clean #144 base using OOF grid",
+ "started": "2026-12-03T17:57:16Z",
+ "ended": "2026-12-03T17:57:20Z",
+ "answer": {
+  "attempt": 205,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0148586260253272,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9346206001865092
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050646748339263595
+  },
+  "aggregate_improvement": 0.050646748339263595,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

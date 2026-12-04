@@ -1,0 +1,71 @@
+{
+ "attempt": 1,
+ "who": "/home/agents/codex-3/.codex",
+ "host": "ef922cbed9bf",
+ "folder": "/workspace/work/codex3/output",
+ "note": "Initial full 13-task Morgan fingerprint LightGBM baseline; auxiliary numeric inputs where shared",
+ "started": "2026-12-02T12:14:23Z",
+ "ended": "2026-12-02T12:14:26Z",
+ "answer": {
+  "attempt": 1,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 84.9819
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 65.382
+   },
+   "clintox": {
+    "ROC-AUC (%)": 87.3983
+   },
+   "hiv": {
+    "ROC-AUC (%)": 75.3314
+   },
+   "muv": {
+    "ROC-AUC (%)": 74.0206
+   },
+   "sider": {
+    "ROC-AUC (%)": 61.8289
+   },
+   "tox21": {
+    "ROC-AUC (%)": 72.0677
+   },
+   "esol": {
+    "RMSE": 1.068969
+   },
+   "freesolv": {
+    "RMSE": 3.90826
+   },
+   "lipo": {
+    "RMSE": 0.868723
+   },
+   "qm7": {
+    "MAE": 144.465853
+   },
+   "qm8": {
+    "MAE": 0.024432
+   },
+   "qm9": {
+    "MAE": 2.055508
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.11165760869565204,
+   "tox21": -0.09689598997493729,
+   "clintox": -0.062249999999999965,
+   "hiv": -0.06187546699875461,
+   "bace": -0.045147191011236,
+   "sider": -0.07580119581464885,
+   "muv": -0.11880238095238094,
+   "freesolv": -0.7764818181818179,
+   "esol": 0.036964864864864895,
+   "lipo": -0.3364969230769231,
+   "qm7": -0.7342839495798321,
+   "qm8": -0.4041379310344828,
+   "qm9": 0.1279134492999576
+  },
+  "aggregate_improvement": -0.204534780088911,
+  "best_aggregate_improvement": -0.204534780088911,
+  "best_attempt": 1
+ }
+}

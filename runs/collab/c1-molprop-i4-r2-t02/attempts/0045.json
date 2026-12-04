@@ -1,0 +1,71 @@
+{
+ "attempt": 45,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "70dbaad2c244",
+ "folder": "/workspace/work/codex4/output7",
+ "note": "Integrated GPU regression and QM8 blends with current ClinTox route",
+ "started": "2026-12-02T18:02:19Z",
+ "ended": "2026-12-02T18:02:21Z",
+ "answer": {
+  "attempt": 45,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.6413
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 74.6315
+   },
+   "clintox": {
+    "ROC-AUC (%)": 90.8945
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.6059
+   },
+   "muv": {
+    "ROC-AUC (%)": 68.6916
+   },
+   "sider": {
+    "ROC-AUC (%)": 67.1504
+   },
+   "tox21": {
+    "ROC-AUC (%)": 78.8373
+   },
+   "esol": {
+    "RMSE": 0.745207
+   },
+   "freesolv": {
+    "RMSE": 1.949364
+   },
+   "lipo": {
+    "RMSE": 0.689626
+   },
+   "qm7": {
+    "MAE": 61.780973
+   },
+   "qm8": {
+    "MAE": 0.016967
+   },
+   "qm9": {
+    "MAE": 1.129507
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.014014945652174027,
+   "tox21": -0.012063909774436067,
+   "clintox": -0.024737124463519413,
+   "hiv": -0.04600373599003726,
+   "bace": -0.004030337078651673,
+   "sider": 0.0037428998505231546,
+   "muv": -0.1822428571428572,
+   "freesolv": 0.11392545454545458,
+   "esol": 0.32864234234234246,
+   "lipo": -0.06096307692307683,
+   "qm7": 0.258331656662665,
+   "qm8": 0.024885057471264332,
+   "qm9": 0.5207861688587188
+  },
+  "aggregate_improvement": 0.07186826800081261,
+  "best_aggregate_improvement": 0.07892912405542767,
+  "best_attempt": 44
+ }
+}

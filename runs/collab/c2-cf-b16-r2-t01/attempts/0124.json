@@ -1,0 +1,39 @@
+{
+ "attempt": 124,
+ "who": "/home/agents/codex-12/.codex",
+ "host": "593d14d15909",
+ "folder": "/workspace/work/codex12/uy_output",
+ "note": "Add Uy interactions with gestat/preterm and related risk features to twin pooled blend",
+ "started": "2026-12-03T17:28:47Z",
+ "ended": "2026-12-03T17:28:48Z",
+ "answer": {
+  "attempt": 124,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678291,
+    "Factual F1-Score": 0.648557
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18278192771084337
+  },
+  "aggregate_improvement": 0.021221311568531874,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

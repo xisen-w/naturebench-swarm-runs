@@ -1,0 +1,41 @@
+{
+ "attempt": 285,
+ "who": "codex-10",
+ "host": "5321cd4f1ce1",
+ "folder": "/workspace/work/codex10/et_split20/output",
+ "code_folder": "/workspace/work/codex10/et_split20",
+ "code_files": 1,
+ "note": "Current #257 blend with ET min_samples_split=20",
+ "started": "2026-12-03T14:26:31Z",
+ "ended": "2026-12-03T14:26:33Z",
+ "answer": {
+  "attempt": 285,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.68838,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17062650602409635
+  },
+  "aggregate_improvement": 0.02426016699021863,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

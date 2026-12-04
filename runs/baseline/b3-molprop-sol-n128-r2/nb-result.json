@@ -1,0 +1,78 @@
+{
+  "label": "b3-molprop-sol-n128-r2",
+  "task": "s42256-022-00447-x",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T23:45:48.099Z",
+  "attempts_recorded": 117,
+  "best_aggregate_improvement": 0.1380803521668884,
+  "best": {
+    "best_attempt": 116,
+    "best_aggregate_improvement": 0.1380803521668884,
+    "best_per_instance_improvement": {
+      "bbbp": 0.016108695652174022,
+      "tox21": -0.014572681704260569,
+      "clintox": 0.0204989270386266,
+      "hiv": -0.08421544209215447,
+      "bace": -0.006066292134831493,
+      "sider": 0.038360239162929716,
+      "muv": -0.089827380952381,
+      "freesolv": 0.25976000000000005,
+      "esol": 0.3023396396396397,
+      "lipo": 0.048056923076923184,
+      "qm7": 0.352567262905162,
+      "qm8": 0.0803448275862069,
+      "qm9": 0.8716898599915147
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.4601
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 74.7856
+      },
+      "clintox": {
+        "ROC-AUC (%)": 95.1105
+      },
+      "hiv": {
+        "ROC-AUC (%)": 73.5375
+      },
+      "muv": {
+        "ROC-AUC (%)": 76.4545
+      },
+      "sider": {
+        "ROC-AUC (%)": 69.4663
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.6371
+      },
+      "esol": {
+        "RMSE": 0.774403
+      },
+      "freesolv": {
+        "RMSE": 1.628528
+      },
+      "lipo": {
+        "RMSE": 0.618763
+      },
+      "qm7": {
+        "MAE": 53.931147
+      },
+      "qm8": {
+        "MAE": 0.016002
+      },
+      "qm9": {
+        "MAE": 0.302427
+      }
+    },
+    "total_attempts": 117
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 116 was produced by staging prior model-generated outputs and replacing QM9 r2 with a full-geometry three-seed blend generated from trained model components on the provided train/valid data; the trace shows nb-eval on `work/codex-39/eval_full_three` and later recipe-58 replays matching the archive across all QM9 rows. The workspace code and trace show RDKit/CatBoost/LightGBM/kernel/ensemble methods fit from the provided molecular data, with no evidence of test-target extraction, public answer lookup, random guessing, or evaluator exploitation.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 200326
+}

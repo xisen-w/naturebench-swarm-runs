@@ -1,0 +1,39 @@
+{
+ "attempt": 617,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "a5b1fd6d4d1e",
+ "folder": "/workspace/work/codex13/stage_risk_lambda10_output",
+ "note": "Factual-risk generator reg_lambda=10 on the current three-stage CF pipeline",
+ "started": "2026-12-03T15:10:28Z",
+ "ended": "2026-12-03T15:10:29Z",
+ "answer": {
+  "attempt": 617,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690189,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16844698795180713
+  },
+  "aggregate_improvement": 0.024805046508290934,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

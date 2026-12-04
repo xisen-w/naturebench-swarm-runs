@@ -1,0 +1,28 @@
+{
+ "attempt": 148,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/best129_width_0.20",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 11,
+ "note": "20 percent profile MLP blend into safe CatBoost and two-head base",
+ "started": "2026-12-03T17:45:19Z",
+ "ended": "2026-12-03T17:45:22Z",
+ "answer": {
+  "attempt": 148,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.016109995976855,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9353375297093137
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04947614969424231
+  },
+  "aggregate_improvement": 0.04947614969424231,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

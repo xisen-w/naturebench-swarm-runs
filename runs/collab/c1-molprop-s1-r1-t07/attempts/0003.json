@@ -1,0 +1,71 @@
+{
+ "attempt": 3,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "3ea1c6314c2e",
+ "folder": "/workspace/work/ens3",
+ "note": "Blend Tanimoto SVM with LightGBM; add MUV positive similarity; cached molecular descriptors",
+ "started": "2026-12-02T13:19:53Z",
+ "ended": "2026-12-02T13:19:56Z",
+ "answer": {
+  "attempt": 3,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.5311
+   },
+   "clintox": {
+    "ROC-AUC (%)": 86.6015
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.9315
+   },
+   "muv": {
+    "ROC-AUC (%)": 65.6796
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.347
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.4964
+   },
+   "esol": {
+    "RMSE": 0.799459
+   },
+   "freesolv": {
+    "RMSE": 2.69644
+   },
+   "lipo": {
+    "RMSE": 0.876535
+   },
+   "qm7": {
+    "MAE": 74.676146
+   },
+   "qm8": {
+    "MAE": 0.022228
+   },
+   "qm9": {
+    "MAE": 4.877245
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.014523097826086948,
+   "tox21": -0.041398496240601546,
+   "clintox": -0.07079935622317597,
+   "hiv": -0.029495641344956382,
+   "bace": -0.03374831460674164,
+   "sider": -0.008266068759342472,
+   "muv": -0.21810000000000007,
+   "freesolv": -0.22565454545454533,
+   "esol": 0.2797666666666667,
+   "lipo": -0.3485153846153845,
+   "qm7": 0.10352765906362539,
+   "qm8": -0.2774712643678163,
+   "qm9": -1.0692596521001272
+  },
+  "aggregate_improvement": -0.1503028842929605,
+  "best_aggregate_improvement": -0.14811981565362828,
+  "best_attempt": 2
+ }
+}

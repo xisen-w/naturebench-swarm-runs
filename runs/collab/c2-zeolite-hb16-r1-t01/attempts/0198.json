@@ -1,0 +1,28 @@
+{
+ "attempt": 198,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/wide144_0.18",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 4,
+ "note": "18% width-profile blend into p^.72 safe CatBoost/dual-head/raw base",
+ "started": "2026-12-03T17:55:01Z",
+ "ended": "2026-12-03T17:55:04Z",
+ "answer": {
+  "attempt": 198,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0155614611248602,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.934529449171412
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.049989278648400116
+  },
+  "aggregate_improvement": 0.049989278648400116,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 216,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/final_repro",
+ "code_folder": "/workspace",
+ "code_files": 2027,
+ "note": "verify shared root run.py reproduces clean width-only model",
+ "started": "2026-12-03T18:03:05Z",
+ "ended": "2026-12-03T18:03:10Z",
+ "answer": {
+  "attempt": 216,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0147750821188508,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.936118074482861
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050724899795275155
+  },
+  "aggregate_improvement": 0.050724899795275155,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

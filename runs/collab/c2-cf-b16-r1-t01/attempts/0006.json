@@ -1,0 +1,39 @@
+{
+ "attempt": 6,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "a209330e92f0",
+ "folder": "/workspace/work/codex15/output2",
+ "note": "CatBoost semisynthetic baseline plus pooled twin with validation F1 thresholds",
+ "started": "2026-12-03T13:14:39Z",
+ "ended": "2026-12-03T13:14:42Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 0.998724,
+    "Factual F1-Score": 0.999213
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678808,
+    "Factual F1-Score": 0.630031
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12456254926247037,
+   "twin_mortality": -0.18215903614457832
+  },
+  "aggregate_improvement": 0.021017840675614387,
+  "best_aggregate_improvement": 0.021017840675614387,
+  "best_attempt": 6
+ }
+}

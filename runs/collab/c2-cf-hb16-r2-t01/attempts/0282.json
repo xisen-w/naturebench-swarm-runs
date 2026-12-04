@@ -1,0 +1,41 @@
+{
+ "attempt": 282,
+ "who": "codex-8",
+ "host": "b96630569fdd",
+ "folder": "/workspace/codex8/output_ordered",
+ "code_folder": "/workspace/codex8",
+ "code_files": 31,
+ "note": "CatBoost Ordered boosting replaces default tree boosting in current ET/CatBoost ensemble",
+ "started": "2026-12-03T14:25:18Z",
+ "ended": "2026-12-03T14:25:21Z",
+ "answer": {
+  "attempt": 282,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.677138,
+    "Factual F1-Score": 0.648208
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18417108433734933
+  },
+  "aggregate_improvement": 0.020874022411905384,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

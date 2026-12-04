@@ -1,0 +1,39 @@
+{
+ "attempt": 161,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "e173cf351d96",
+ "folder": "/workspace/work/codex13/factarm_out",
+ "note": "70/30 CatBoost/XGB, factual thresholds .25 for X=0 and .315 for X=1, CF .30",
+ "started": "2026-12-03T17:32:11Z",
+ "ended": "2026-12-03T17:32:13Z",
+ "answer": {
+  "attempt": 161,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.691036,
+    "Factual F1-Score": 0.641148
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16742650602409637
+  },
+  "aggregate_improvement": 0.025060166990218624,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

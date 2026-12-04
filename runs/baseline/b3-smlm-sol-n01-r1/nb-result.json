@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-sol-n01-r1",
+  "task": "s41467-025-65557-7",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T19:23:02.072Z",
+  "attempts_recorded": 28,
+  "best_aggregate_improvement": 0.0179199189063098,
+  "best": {
+    "best_attempt": 28,
+    "best_aggregate_improvement": 0.0179199189063098,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.0019397590361445788,
+      "scenario_8_blinking": 0.027439285714285697,
+      "scenario_5_blinking": 0.0017271186440677834,
+      "scenario_6_blinking": 0.04445303030303031
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.591019,
+        "IoU": 0.567815,
+        "JL_c": 0.58328,
+        "RMSE_N": 1.237245,
+        "AMI": 0.615045,
+        "ARI_c": 0.418925,
+        "ARI": 0.390426
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.689339,
+        "IoU": 0.737305,
+        "JL_c": 0.957999,
+        "RMSE_N": 0.283266,
+        "AMI": 0.774765,
+        "ARI_c": 0.882529,
+        "ARI": 0.713736
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.863049,
+        "IoU": 0.612139,
+        "JL_c": 0.522077,
+        "RMSE_N": 0.351571,
+        "AMI": 0.741764,
+        "ARI_c": 0.858163,
+        "ARI": 0.555321
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.82839,
+        "IoU": 0.77833,
+        "JL_c": 0.944872,
+        "RMSE_N": 0.156061,
+        "AMI": 0.867192,
+        "ARI_c": 0.954365,
+        "ARI": 0.855995
+      }
+    },
+    "total_attempts": 28
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT (attempt 28) was assembled from earlier scenario outputs that the trace shows were produced by fitted/trained methods using the provided labeled training data (e.g. DBSCAN/hysteresis calibrated on training fields, neural balanced/parent decoders trained from labeled/simulated training fields, and fixed/posterior tail models fit from training labels), then copied via `assemble_measured_best.py`; reusing prior valid outputs and selecting among fitted methods with evaluator feedback is allowed. There is no evidence of target extraction, hard-coded test labels, random guessing, or external answer sources, and the agent repeatedly verified the final staged files matched clean rebuilds from the training-data pipeline.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3408
+}

@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t03",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:52:03.397Z",
+  "attempts_recorded": 11,
+  "best_aggregate_improvement": 0.0024657719717931324,
+  "best": {
+    "best_attempt": 11,
+    "best_aggregate_improvement": 0.0024657719717931324,
+    "best_per_instance_improvement": {
+      "bbbp": 0.015650815217391468,
+      "tox21": -0.03860401002506271,
+      "clintox": -0.06495922746781126,
+      "hiv": 0.02334620174346207,
+      "bace": -0.003623595505618035,
+      "sider": -0.006934230194320022,
+      "muv": -0.07141309523809523,
+      "freesolv": -0.06105090909090908,
+      "esol": 0.17202432432432438,
+      "lipo": -0.10139384615384618,
+      "qm7": 0.1694494237695077,
+      "qm8": -0.13632183908045992,
+      "qm9": 0.13588502333474756
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.6775
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 74.7519
+      },
+      "clintox": {
+        "ROC-AUC (%)": 87.1458
+      },
+      "hiv": {
+        "ROC-AUC (%)": 82.1747
+      },
+      "muv": {
+        "ROC-AUC (%)": 78.0013
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.4361
+      },
+      "tox21": {
+        "ROC-AUC (%)": 76.7194
+      },
+      "esol": {
+        "RMSE": 0.919053
+      },
+      "freesolv": {
+        "RMSE": 2.334312
+      },
+      "lipo": {
+        "RMSE": 0.715906
+      },
+      "qm7": {
+        "MAE": 69.184863
+      },
+      "qm8": {
+        "MAE": 0.019772
+      },
+      "qm9": {
+        "MAE": 2.036719
+      }
+    },
+    "total_attempts": 11
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The SCORE_ATTEMPT was produced by fitted ML models trained on the provided train/valid data: run.py builds RDKit fingerprints/descriptors and auxiliary input features, then fits ExtraTrees, LightGBM, or SVC per target before writing predictions. Later attempts copied outputs from earlier valid fitted runs and selectively regenerated MUV with new trained LightGBM hyperparameters, which is permissible reuse/selection rather than target extraction or hard-coded answers.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3846
+}

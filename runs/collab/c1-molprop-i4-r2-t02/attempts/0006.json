@@ -1,0 +1,71 @@
+{
+ "attempt": 6,
+ "who": "/home/agents/codex-2/.codex",
+ "host": "87cd2a4d5be3",
+ "folder": "/workspace/codex2/lipo_qm8_candidate",
+ "note": "Best attempt plus validated 50/50 Lipo blend and 3-seed GINE QM8 predictions",
+ "started": "2026-12-02T17:18:10Z",
+ "ended": "2026-12-02T17:18:13Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 85.8062
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.527
+   },
+   "clintox": {
+    "ROC-AUC (%)": 87.5813
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.6059
+   },
+   "muv": {
+    "ROC-AUC (%)": 68.6916
+   },
+   "sider": {
+    "ROC-AUC (%)": 64.7165
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.1177
+   },
+   "esol": {
+    "RMSE": 0.75814
+   },
+   "freesolv": {
+    "RMSE": 2.209884
+   },
+   "lipo": {
+    "RMSE": 0.690645
+   },
+   "qm7": {
+    "MAE": 61.780973
+   },
+   "qm8": {
+    "MAE": 0.017442
+   },
+   "qm9": {
+    "MAE": 1.129507
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.04175271739130426,
+   "tox21": -0.03361278195488719,
+   "clintox": -0.06028648068669532,
+   "hiv": -0.04600373599003726,
+   "bace": -0.03588539325842692,
+   "sider": -0.032638266068759476,
+   "muv": -0.1822428571428572,
+   "freesolv": -0.004492727272727274,
+   "esol": 0.31699099099099104,
+   "lipo": -0.06253076923076913,
+   "qm7": 0.258331656662665,
+   "qm8": -0.0024137931034482973,
+   "qm9": 0.5207861688587188
+  },
+  "aggregate_improvement": 0.04571148418557403,
+  "best_aggregate_improvement": 0.04571148418557403,
+  "best_attempt": 6
+ }
+}

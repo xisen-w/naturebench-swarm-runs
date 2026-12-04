@@ -1,0 +1,28 @@
+{
+ "attempt": 25,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/output",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "RBF multi-output KRR on numeric molecule descriptors; direct BE selected by split-1 validation",
+ "started": "2026-12-03T17:23:56Z",
+ "ended": "2026-12-03T17:23:59Z",
+ "answer": {
+  "attempt": 25,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.117280317244494,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.5485710435205646,
+    "Spearman_mean": 0.9298393911731612
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.04516400116416661
+  },
+  "aggregate_improvement": -0.04516400116416661,
+  "best_aggregate_improvement": 0.03519282304370976,
+  "best_attempt": 22
+ }
+}

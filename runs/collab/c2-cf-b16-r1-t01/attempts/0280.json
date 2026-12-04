@@ -1,0 +1,39 @@
+{
+ "attempt": 280,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "a5b1fd6d4d1e",
+ "folder": "/workspace/work/codex13/meta_fast_output",
+ "note": "weight2 pY meta; CF head lr .05 trees315, q=.594",
+ "started": "2026-12-03T13:56:37Z",
+ "ended": "2026-12-03T13:56:38Z",
+ "answer": {
+  "attempt": 280,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686131,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17333614457831314
+  },
+  "aggregate_improvement": 0.02358275735166443,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

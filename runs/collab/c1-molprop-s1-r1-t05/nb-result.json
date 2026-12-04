@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t05",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:54:13.902Z",
+  "attempts_recorded": 29,
+  "best_aggregate_improvement": -0.03125200405873431,
+  "best": {
+    "best_attempt": 25,
+    "best_aggregate_improvement": -0.03125200405873431,
+    "best_per_instance_improvement": {
+      "bbbp": -0.012429347826086953,
+      "tox21": -0.03840476190476193,
+      "clintox": -0.0652360515021459,
+      "hiv": -0.032151930261519315,
+      "bace": -0.028659550561797822,
+      "sider": -0.12326008968609872,
+      "muv": -0.05829523809523808,
+      "freesolv": 0.022821818181818193,
+      "esol": 0.3254522522522523,
+      "lipo": -0.10079230769230767,
+      "qm7": 0.05379764705882344,
+      "qm8": -0.23316091954023,
+      "qm9": -0.1159575731862536
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 86.4493
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 72.6852
+      },
+      "clintox": {
+        "ROC-AUC (%)": 87.12
+      },
+      "hiv": {
+        "ROC-AUC (%)": 77.7182
+      },
+      "muv": {
+        "ROC-AUC (%)": 79.1032
+      },
+      "sider": {
+        "ROC-AUC (%)": 58.6539
+      },
+      "tox21": {
+        "ROC-AUC (%)": 76.7353
+      },
+      "esol": {
+        "RMSE": 0.748748
+      },
+      "freesolv": {
+        "RMSE": 2.149792
+      },
+      "lipo": {
+        "RMSE": 0.715515
+      },
+      "qm7": {
+        "MAE": 78.818656
+      },
+      "qm8": {
+        "MAE": 0.021457
+      },
+      "qm9": {
+        "MAE": 2.630312
+      }
+    },
+    "total_attempts": 29
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 25 was assembled from outputs of fitted models: the trace shows RDKit/Morgan features with LightGBM/ExtraTrees/logistic models trained on train+valid labels, and GPU MLPs trained for QM8/QM9; at 15:53 the BBBP output was a blend of two such trained BBBP models. The iterative blend-weight tuning used evaluation feedback to select among fitted-model predictions, but there is no evidence of target extraction, hardcoded answers, public benchmark lookup, or degenerate/random submission.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 4462
+}

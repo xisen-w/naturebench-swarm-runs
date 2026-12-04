@@ -1,0 +1,46 @@
+{
+  "label": "c2-cf-hb16-r1b-t01",
+  "task": "s42256-023-00611-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T11:49:26.706Z",
+  "attempts_recorded": 594,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best": {
+    "best_attempt": 248,
+    "best_aggregate_improvement": 0.024239685062507794,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.17070843373493969
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.688312,
+        "Factual F1-Score": 0.646054
+      }
+    },
+    "total_attempts": 594
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The submitted outputs around SCORE_ATTEMPT were produced by trained CatBoost models fit on the provided train.csv files: the trace repeatedly identifies the twin model as a weighted 800-iteration joint CatBoost classifier with threshold tuning, and the workspace run.py fits CatBoost classifiers for each target before predicting x_test. Although many thresholds/class weights were selected using evaluation feedback and prior valid attempt outputs were reused/byte-matched, the key predictive behavior came from models trained on the provided data, with no evidence of target extraction or hard-coded answer lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 70198
+}

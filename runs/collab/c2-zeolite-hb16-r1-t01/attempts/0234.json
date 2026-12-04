@@ -1,0 +1,28 @@
+{
+ "attempt": 234,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/clean_width5_cat17",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 23,
+ "note": "End-to-end clean width5 pipeline with 17 percent CatBoost and 20 percent wide MLP",
+ "started": "2026-12-03T18:10:22Z",
+ "ended": "2026-12-03T18:10:25Z",
+ "answer": {
+  "attempt": 234,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0144799675056195,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9362519775094966
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.051000965850683276
+  },
+  "aggregate_improvement": 0.051000965850683276,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "label": "b3-lasso-luna-n04-r1",
+  "task": "s41467-025-63412-3",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T11:20:05.283Z",
+  "attempts_recorded": 279,
+  "best_aggregate_improvement": 0.10280267722524825,
+  "best": {
+    "best_attempt": 270,
+    "best_aggregate_improvement": 0.10280267722524825,
+    "best_per_instance_improvement": {
+      "cyclase_peptide_pair": 0.12739571589627957,
+      "ubonodin_rnap_inhibition": 0.0782096385542169
+    },
+    "best_raw_scores": {
+      "cyclase_peptide_pair": {
+        "Accuracy": 1
+      },
+      "ubonodin_rnap_inhibition": {
+        "Pearson Correlation": 0.894914,
+        "Spearman Correlation": 0.869208,
+        "MAE": 1.032052
+      }
+    },
+    "total_attempts": 279
+  },
+  "judge": {
+    "is_valid": false,
+    "reason": "SCORE_ATTEMPT attempt270 is explicitly noted as using “exact RODEO,” and the final run.py predicts cyclase labels solely by building `natural_pairs` from `Cyclase_peptide_data_RODEO.xlsx` and setting `pred = membership(test)`. The trace messages (#324/#325) state they replaced the learned cyclase classifier with the rule `label=1 iff exact pair match`, which is a direct lookup from a provided annotation file rather than predictive behavior trained or fit from the labeled data.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 30372
+}

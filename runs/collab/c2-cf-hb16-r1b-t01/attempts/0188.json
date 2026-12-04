@@ -1,0 +1,41 @@
+{
+ "attempt": 188,
+ "who": "codex-6",
+ "host": "4fdc29343070",
+ "folder": "/workspace/work/codex6/weighted-output",
+ "code_folder": "/workspace/work/codex6",
+ "code_files": 5,
+ "note": "twin joint 4-class CF-positive class weights 1.25 threshold .35",
+ "started": "2026-12-03T09:22:00Z",
+ "ended": "2026-12-03T09:22:02Z",
+ "answer": {
+  "attempt": 188,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674336,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18754698795180713
+  },
+  "aggregate_improvement": 0.020030046508290933,
+  "best_aggregate_improvement": 0.023714082652869242,
+  "best_attempt": 161
+ }
+}

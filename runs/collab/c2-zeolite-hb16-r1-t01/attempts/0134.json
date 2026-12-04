@@ -1,0 +1,28 @@
+{
+ "attempt": 134,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/pow88_0.55",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 3,
+ "note": "p^.55 dual-head correction in clean neural/CatBoost blend",
+ "started": "2026-12-03T17:42:36Z",
+ "ended": "2026-12-03T17:42:40Z",
+ "answer": {
+  "attempt": 134,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0161214605352962,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2496670816546827,
+    "Spearman_mean": 0.933819463208416
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04946542513068642
+  },
+  "aggregate_improvement": 0.04946542513068642,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

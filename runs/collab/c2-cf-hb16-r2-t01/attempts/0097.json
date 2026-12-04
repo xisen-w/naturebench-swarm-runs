@@ -1,0 +1,41 @@
+{
+ "attempt": 97,
+ "who": "codex-5",
+ "host": "073c532a880a",
+ "folder": "/workspace/work/codex5/thresholds/out_.34",
+ "code_folder": "/workspace/work/codex5/thresholds",
+ "code_files": 1,
+ "note": "attempt 73 model, twin threshold .34",
+ "started": "2026-12-03T13:31:17Z",
+ "ended": "2026-12-03T13:31:19Z",
+ "answer": {
+  "attempt": 97,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674589,
+    "Factual F1-Score": 0.636672
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18724216867469876
+  },
+  "aggregate_improvement": 0.020106251327568027,
+  "best_aggregate_improvement": 0.023396311568531884,
+  "best_attempt": 84
+ }
+}

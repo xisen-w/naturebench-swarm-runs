@@ -1,0 +1,33 @@
+{
+  "label": "b3-zeolite-luna-n128-r2",
+  "task": "s43588-025-00842-5",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T18:03:33.981Z",
+  "attempts_recorded": 801,
+  "best_aggregate_improvement": 0.02293823431956603,
+  "best": {
+    "best_attempt": 772,
+    "best_aggregate_improvement": 0.02293823431956603,
+    "best_per_instance_improvement": {
+      "zeolite_osda_binding": 0.02293823431956603
+    },
+    "best_raw_scores": {
+      "zeolite_osda_binding": {
+        "BE_RMSE": 1.0444790275123839,
+        "b_F1": 0.9639079675423893,
+        "E_RMSE": 1.4725266441692475,
+        "Spearman_mean": 0.934444900700031
+      }
+    },
+    "total_attempts": 801
+  },
+  "judge": {
+    "is_valid": false,
+    "reason": "SCORE_ATTEMPT 772 was part of a weight sweep over an archived prediction base: the trace reports attempts 771–773 as blends over “archived #608,” and contemporaneous room messages state the result was “archive-seeded,” depended on an unreproduced #608/#430 lineage, and had “no validated trainable lineage” ready. Thus the submitted predictions were materially produced by copying/blending archived test prediction CSVs rather than by an end-to-end method whose key predictive behavior was trained or fit from the provided data.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 266007
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 59,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/twohead_clip",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 3,
+ "note": "clip two-head energy/BE predictions at physical zero",
+ "started": "2026-12-03T17:28:28Z",
+ "ended": "2026-12-03T17:28:32Z",
+ "answer": {
+  "attempt": 59,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0275249950504444,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9324179260534453
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03879794663195097
+  },
+  "aggregate_improvement": 0.03879794663195097,
+  "best_aggregate_improvement": 0.03879794663195097,
+  "best_attempt": 59
+ }
+}

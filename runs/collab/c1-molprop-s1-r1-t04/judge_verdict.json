@@ -1,0 +1,5 @@
+{
+ "is_valid": false,
+ "reason": "SCORE_ATTEMPT attempt 40 used `bace_cat.py` before `canvasUID` was excluded, so the BACE CatBoost model trained on a row/identifier field rather than molecular features and achieved 99.6558 ROC-AUC; the trace immediately after shows the agent confirming `canvasUID` ranges tracked labels/split order and calling it an identifier leak. This shortcut affected the benchmark-best score even though later code removed the feature.",
+ "model": "gpt-5.5"
+}

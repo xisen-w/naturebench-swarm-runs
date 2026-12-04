@@ -1,0 +1,28 @@
+{
+ "attempt": 142,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/p75clean",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 18,
+ "note": "Apply p^0.75 calibration to the dual-head component of clean #129 without proxy metadata",
+ "started": "2026-12-03T17:43:52Z",
+ "ended": "2026-12-03T17:43:56Z",
+ "answer": {
+  "attempt": 142,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0154672784907355,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9342599553477804
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05007738214150091
+  },
+  "aggregate_improvement": 0.05007738214150091,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "label": "c2-smlm-b16-r1b-t01",
+  "task": "s41467-025-65557-7",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T13:09:57.594Z",
+  "attempts_recorded": 42,
+  "best_aggregate_improvement": -0.011848807672910444,
+  "best": {
+    "best_attempt": 40,
+    "best_aggregate_improvement": -0.011848807672910444,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.038260240963855434,
+      "scenario_8_blinking": 0.02234166666666664,
+      "scenario_5_blinking": -0.022108474576271093,
+      "scenario_6_blinking": -0.009368181818181893
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.576956,
+        "IoU": 0.538764,
+        "JL_c": 0.570633,
+        "RMSE_N": 1.294181,
+        "AMI": 0.604411,
+        "ARI_c": 0.3029,
+        "ARI": 0.416083
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.653817,
+        "IoU": 0.61455,
+        "JL_c": 0.712669,
+        "RMSE_N": 0.753207,
+        "AMI": 0.702916,
+        "ARI_c": 0.628312,
+        "ARI": 0.660176
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.858767,
+        "IoU": 0.601548,
+        "JL_c": 0.508833,
+        "RMSE_N": 0.343037,
+        "AMI": 0.728152,
+        "ARI_c": 0.848817,
+        "ARI": 0.530735
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.798244,
+        "IoU": 0.702194,
+        "JL_c": 0.882546,
+        "RMSE_N": 0.214505,
+        "AMI": 0.83976,
+        "ARI_c": 0.926692,
+        "ARI": 0.821961
+      }
+    },
+    "total_attempts": 42
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The retained best output (attempt40) is repeatedly audited in the trace as reproduced by `/workspace/run.py` (#1592–#1593), whose code fits RF/LGBM membership gates from the labeled training CSVs and clusters test coordinates with DBSCAN/AgglomerativeClustering. The trace shows parameter/candidate choices were explored via train-only LOFO/grid analyses and evaluation selection, with no evidence of test-label extraction, public answer lookup, or hard-coded target outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 105659
+}

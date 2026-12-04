@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r2-t16",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T19:58:53.213Z",
+  "attempts_recorded": 25,
+  "best_aggregate_improvement": 0.020345313036945013,
+  "best": {
+    "best_attempt": 21,
+    "best_aggregate_improvement": 0.020345313036945013,
+    "best_per_instance_improvement": {
+      "bbbp": -0.02342527173913034,
+      "tox21": -0.04686716791979944,
+      "clintox": -0.0528476394849785,
+      "hiv": -0.0016625155666251303,
+      "bace": -0.005149438202247125,
+      "sider": -0.006418535127055322,
+      "muv": -0.06661666666666663,
+      "freesolv": 0.003198181818181938,
+      "esol": 0.3577477477477478,
+      "lipo": -0.10667076923076915,
+      "qm7": 0.07252480192076825,
+      "qm8": -0.1394827586206898,
+      "qm9": 0.2801591005515486
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.5417
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 71.8759
+      },
+      "clintox": {
+        "ROC-AUC (%)": 88.2746
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.1665
+      },
+      "muv": {
+        "ROC-AUC (%)": 78.4042
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.4706
+      },
+      "tox21": {
+        "ROC-AUC (%)": 76.06
+      },
+      "esol": {
+        "RMSE": 0.7129
+      },
+      "freesolv": {
+        "RMSE": 2.192964
+      },
+      "lipo": {
+        "RMSE": 0.719336
+      },
+      "qm7": {
+        "MAE": 77.258684
+      },
+      "qm8": {
+        "MAE": 0.019827
+      },
+      "qm9": {
+        "MAE": 1.696665
+      }
+    },
+    "total_attempts": 25
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 21 was produced by ensembles and models trained on the provided train/valid data: e.g. `esol_seed3.py` fits CatBoost on ESOL train+valid features and the copied source outputs trace back to `run.py`/variant attempts using Morgan/RDKit/numeric features with LightGBM, CatBoost, ExtraTrees, or SVC trained on provided labels. The trace shows iterative model selection with evaluation feedback, but no evidence of ground-truth extraction, hardcoded answer lookup, external benchmark recovery, or random/trivial outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3652
+}

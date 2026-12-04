@@ -1,0 +1,28 @@
+{
+ "attempt": 38,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/output",
+ "code_folder": "/workspace/work/codex12",
+ "code_files": 5,
+ "note": "75% raw-target and 25% standardized-target MLP profile ensemble; blend selected on split-1 validation",
+ "started": "2026-12-03T17:25:51Z",
+ "ended": "2026-12-03T17:25:54Z",
+ "answer": {
+  "attempt": 38,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0285098275328435,
+    "b_F1": 0.9279655722912473,
+    "E_RMSE": 1.291761751181062,
+    "Spearman_mean": 0.9385393421986336
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03787668144729324
+  },
+  "aggregate_improvement": 0.03787668144729324,
+  "best_aggregate_improvement": 0.03787668144729324,
+  "best_attempt": 38
+ }
+}

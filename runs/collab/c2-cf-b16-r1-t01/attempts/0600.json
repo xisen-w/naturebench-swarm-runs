@@ -1,0 +1,39 @@
+{
+ "attempt": 600,
+ "who": "/home/agents/codex-13/.codex",
+ "host": "a5b1fd6d4d1e",
+ "folder": "/workspace/work/codex13/cf_base_margin_debiased_output",
+ "note": "Use class-weight-corrected 450-round factual-risk log-odds as a CF-head base margin on current stage-risk pipeline",
+ "started": "2026-12-03T15:07:09Z",
+ "ended": "2026-12-03T15:07:11Z",
+ "answer": {
+  "attempt": 600,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686904,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17240481927710843
+  },
+  "aggregate_improvement": 0.023815588676965607,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "attempt": 3,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fdabf37bf92d",
+ "folder": "/workspace/work/tani",
+ "note": "Tanimoto SVM for small classification sets, composition features for QM energies, auxiliary descriptors",
+ "started": "2026-12-02T16:31:51Z",
+ "ended": "2026-12-02T16:31:54Z",
+ "answer": {
+  "attempt": 3,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2593
+   },
+   "clintox": {
+    "ROC-AUC (%)": 85.9964
+   },
+   "hiv": {
+    "ROC-AUC (%)": 71.1904
+   },
+   "muv": {
+    "ROC-AUC (%)": 76.4614
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.4179
+   },
+   "tox21": {
+    "ROC-AUC (%)": 73.6692
+   },
+   "esol": {
+    "RMSE": 0.980667
+   },
+   "freesolv": {
+    "RMSE": 3.133417
+   },
+   "lipo": {
+    "RMSE": 0.910202
+   },
+   "qm7": {
+    "MAE": 82.536087
+   },
+   "qm8": {
+    "MAE": 0.026863
+   },
+   "qm9": {
+    "MAE": 9.011043
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.031802989130434764,
+   "tox21": -0.07682706766917285,
+   "clintox": -0.07729184549356233,
+   "hiv": -0.11344458281444583,
+   "bace": -0.02173932584269658,
+   "sider": -0.022153961136023952,
+   "muv": -0.08974523809523813,
+   "freesolv": -0.4242804545454545,
+   "esol": 0.11651621621621633,
+   "lipo": -0.40031076923076914,
+   "qm7": 0.009170624249699907,
+   "qm8": -0.5438505747126439,
+   "qm9": -2.8230984302078914
+  },
+  "aggregate_improvement": -0.346066030647109,
+  "best_aggregate_improvement": -0.346066030647109,
+  "best_attempt": 3
+ }
+}

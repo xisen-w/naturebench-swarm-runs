@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-i4-r3-t04",
+  "task": "s42256-022-00447-x",
+  "seats": 4,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T04:14:21.441Z",
+  "attempts_recorded": 28,
+  "best_aggregate_improvement": 0.09216051014471376,
+  "best": {
+    "best_attempt": 26,
+    "best_aggregate_improvement": 0.09216051014471376,
+    "best_per_instance_improvement": {
+      "bbbp": 0.03692391304347832,
+      "tox21": -0.013760651629072711,
+      "clintox": -0.04419527896995708,
+      "hiv": 0.025703611457036205,
+      "bace": -0.0128842696629213,
+      "sider": 0.03383707025411061,
+      "muv": -0.06099166666666667,
+      "freesolv": 0.13354954545454553,
+      "esol": 0.32415855855855863,
+      "lipo": -0.06149846153846147,
+      "qm7": 0.24512252100840337,
+      "qm8": -0.125632183908046,
+      "qm9": 0.7177539244802715
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 87.8533
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 76.3176
+      },
+      "clintox": {
+        "ROC-AUC (%)": 89.081
+      },
+      "hiv": {
+        "ROC-AUC (%)": 82.364
+      },
+      "muv": {
+        "ROC-AUC (%)": 78.8767
+      },
+      "sider": {
+        "ROC-AUC (%)": 69.1637
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.7019
+      },
+      "esol": {
+        "RMSE": 0.750184
+      },
+      "freesolv": {
+        "RMSE": 1.906191
+      },
+      "lipo": {
+        "RMSE": 0.689974
+      },
+      "qm7": {
+        "MAE": 62.881294
+      },
+      "qm8": {
+        "MAE": 0.019586
+      },
+      "qm9": {
+        "MAE": 0.665254
+      }
+    },
+    "total_attempts": 28
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 26 was made by copying prior prediction folders and rank-blending Tox21 outputs (`attempt22_hivrf` and `.nb/attempts/0018.output/tox21`), but the trace and final code show those component predictions came from fitted models on the provided train/valid data (RF/LGBM/SVC/CatBoost/Ridge using RDKit features), and reusing earlier valid model outputs is permitted. The noted leakage diagnostic for Tox21 was explicitly identified as invalid and rerun with corrected feature selection before the RF/blend used in attempt26, so there is no evidence the submitted best output was produced by target extraction, hard-coded answers, or random/trivial shortcuts.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 17184
+}

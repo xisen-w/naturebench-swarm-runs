@@ -1,0 +1,66 @@
+{
+  "label": "c2-smlm-hb16-r2-t01",
+  "task": "s41467-025-65557-7",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T15:50:23.360Z",
+  "attempts_recorded": 38,
+  "best_aggregate_improvement": 0.02887674792279399,
+  "best": {
+    "best_attempt": 34,
+    "best_aggregate_improvement": 0.02887674792279399,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": 0.014249397590361484,
+      "scenario_8_blinking": 0.022985714285714276,
+      "scenario_5_blinking": 0.06464915254237295,
+      "scenario_6_blinking": 0.013622727272727229
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.628143,
+        "IoU": 0.415908,
+        "JL_c": 0.577482,
+        "RMSE_N": 1.024364,
+        "AMI": 0.560192,
+        "ARI_c": 0.686862,
+        "ARI": 0.114344
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.668991,
+        "IoU": 0.680438,
+        "JL_c": 0.85267,
+        "RMSE_N": 0.324087,
+        "AMI": 0.743211,
+        "ARI_c": 0.796558,
+        "ARI": 0.685174
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.859308,
+        "IoU": 0.596329,
+        "JL_c": 0.542012,
+        "RMSE_N": 0.311869,
+        "AMI": 0.7475,
+        "ARI_c": 0.888709,
+        "ARI": 0.556467
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.841827,
+        "IoU": 0.72815,
+        "JL_c": 0.851848,
+        "RMSE_N": 0.199308,
+        "AMI": 0.843236,
+        "ARI_c": 0.944342,
+        "ARI": 0.811982
+      }
+    },
+    "total_attempts": 38
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "The submitted outputs were produced by real clustering/mixture pipelines fit to the point coordinates, with hyperparameters selected from the provided labeled training FOVs: final `run.py` runs HDBSCAN/Gaussian-mixture EM per test FOV and `s6_gate_model.py` fits an ExtraTrees foreground gate on `train/*.csv`. The trace also shows candidates were source-reproduced/audited and compared to archived method outputs (e.g. messages #1964–#1965), with no evidence of test-label extraction, public answer lookup, or hard-coded target labels.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 161351
+}

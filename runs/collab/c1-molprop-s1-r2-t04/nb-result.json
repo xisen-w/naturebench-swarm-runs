@@ -1,0 +1,24 @@
+{
+  "label": "c1-molprop-s1-r2-t04",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T20:02:40.063Z",
+  "attempts_recorded": 0,
+  "best_aggregate_improvement": null,
+  "best": {
+    "best_attempt": null,
+    "best_aggregate_improvement": null,
+    "best_per_instance_improvement": {},
+    "best_raw_scores": {},
+    "total_attempts": 0
+  },
+  "judge": {
+    "is_valid": null,
+    "reason": "judge_error: final score attempt metadata unavailable",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 375
+}

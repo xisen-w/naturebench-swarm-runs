@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 173 was produced by copying the prior best attempt171 artifact and replacing only BACE with predictions from a script that loaded the provided train/valid/test files, fit ExtraTrees and SVC models on train+valid labels, and blended their test probabilities after validation screening. The trace also documents that the attempt171 components were validation-selected/refit model outputs (e.g. QM8 seed ensembles, Tox21 RF400, BBBP blend), with no evidence of test-label extraction or hard-coded answer lookup.",
+ "model": "gpt-5.5"
+}

@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 14 was produced by trained models built from the provided train/valid data: the trace shows run.py fitting Tanimoto-kernel SVCs, CatBoostRegressors, and ExtraTrees models on RDKit Morgan/descriptors and saving predictions, with incremental regenerated outputs evaluated via nb-eval. Although the agent tuned hyperparameters using validation and evaluator feedback and reused prior valid output files in /workspace/strongout, there is no evidence of copying ground truth, external benchmark answers, hard-coded predictions, or using test targets as features.",
+ "model": "gpt-5.5"
+}

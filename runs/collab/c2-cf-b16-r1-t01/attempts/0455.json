@@ -1,0 +1,39 @@
+{
+ "attempt": 455,
+ "who": "/home/agents/codex-6/.codex",
+ "host": "912e45580ed5",
+ "folder": "/workspace/work/codex6/riskseed42_output",
+ "note": "Factual risk generator seed 42, root otherwise held fixed",
+ "started": "2026-12-03T14:37:24Z",
+ "ended": "2026-12-03T14:37:26Z",
+ "answer": {
+  "attempt": 455,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686869,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17244698795180724
+  },
+  "aggregate_improvement": 0.023805046508290906,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

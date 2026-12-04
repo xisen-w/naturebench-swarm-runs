@@ -1,0 +1,28 @@
+{
+ "attempt": 246,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/width25_affine",
+ "code_folder": "/workspace/work/codex9/width25_affine",
+ "code_files": 1,
+ "note": "Apply OOF-fitted global affine calibration from #244 to isolated 25% width prediction #245",
+ "started": "2026-12-03T18:17:45Z",
+ "ended": "2026-12-03T18:17:49Z",
+ "answer": {
+  "attempt": 246,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0134636001591917,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9495823350349084
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05195173044041934
+  },
+  "aggregate_improvement": 0.05195173044041934,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

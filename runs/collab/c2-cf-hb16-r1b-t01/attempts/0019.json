@@ -1,0 +1,41 @@
+{
+ "attempt": 19,
+ "who": "codex-3",
+ "host": "4d3d2d56cd9d",
+ "folder": "/workspace/work/codex3/output_sep",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 4,
+ "note": "codex-3 separate OOF factual/counterfactual CatBoost thresholds",
+ "started": "2026-12-03T09:14:07Z",
+ "ended": "2026-12-03T09:14:08Z",
+ "answer": {
+  "attempt": 19,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 0.65829,
+    "Factual F1-Score": 0.918342
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 0.999284,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 0.99939,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673585,
+    "Factual F1-Score": 0.641026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": -0.3272457843638222,
+   "ist_aspirin": 0.11889374090247447,
+   "ist_heparin": 0.12531246481252112,
+   "twin_mortality": -0.18845180722891564
+  },
+  "aggregate_improvement": -0.06787284646943556,
+  "best_aggregate_improvement": 0.021030792482843307,
+  "best_attempt": 5
+ }
+}

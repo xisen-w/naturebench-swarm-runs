@@ -1,0 +1,61 @@
+{
+ "attempt": 30,
+ "who": "codex-15",
+ "host": "ae96d9e486e7",
+ "folder": "/workspace/work/codex15/s5_supervised_gate_v24/output",
+ "code_folder": "/workspace/work/codex15/s5_supervised_gate_v24/code",
+ "code_files": 2,
+ "note": "S5 supervised HDBSCAN+BIC false-positive gate; controls #20 S6, #24 S8 blink, #19 no-blink",
+ "started": "2026-12-03T14:15:09Z",
+ "ended": "2026-12-03T14:26:05Z",
+ "answer": {
+  "attempt": 30,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.559554,
+    "IoU": 0.565725,
+    "JL_c": 0.637518,
+    "RMSE_N": 0.824513,
+    "AMI": 0.609571,
+    "ARI_c": 0.454695,
+    "ARI": 0.398322
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.658481,
+    "IoU": 0.662528,
+    "JL_c": 0.863586,
+    "RMSE_N": 0.325631,
+    "AMI": 0.739387,
+    "ARI_c": 0.783013,
+    "ARI": 0.686934
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.859308,
+    "IoU": 0.596329,
+    "JL_c": 0.542012,
+    "RMSE_N": 0.311869,
+    "AMI": 0.7475,
+    "ARI_c": 0.888709,
+    "ARI": 0.556467
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.841827,
+    "IoU": 0.72815,
+    "JL_c": 0.851848,
+    "RMSE_N": 0.199308,
+    "AMI": 0.843236,
+    "ARI_c": 0.944342,
+    "ARI": 0.811982
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": 0.014249397590361484,
+   "scenario_8_blinking": 0.022985714285714276,
+   "scenario_5_blinking": -0.05160338983050843,
+   "scenario_6_blinking": -0.0023015151515152245
+  },
+  "aggregate_improvement": -0.004167448276486974,
+  "best_aggregate_improvement": 0.023924629278726187,
+  "best_attempt": 29
+ }
+}

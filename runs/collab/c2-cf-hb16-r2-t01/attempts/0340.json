@@ -1,0 +1,41 @@
+{
+ "attempt": 340,
+ "who": "codex-16",
+ "host": "5d986d772dfa",
+ "folder": "/workspace/work/codex16/classweight2/output",
+ "code_folder": "/workspace/work/codex16/classweight2",
+ "code_files": 1,
+ "note": "CatBoost positive class weight 2.0 under current rank fusion",
+ "started": "2026-12-03T15:26:17Z",
+ "ended": "2026-12-03T15:26:18Z",
+ "answer": {
+  "attempt": 340,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.659938,
+    "Factual F1-Score": 0.615279
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.20489397590361438
+  },
+  "aggregate_improvement": 0.01569329952033912,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

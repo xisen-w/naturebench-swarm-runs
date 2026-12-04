@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 107 was submitted as a fresh component refit (`nb-eval /workspace/work/codex-1/verified104 \"Fresh end-to-end component refits...\"`), and the trace/source show the predictions came from trained models using the provided train/valid data (e.g. `run.py` calls supervised RDKit/kernel/CatBoost/Torch/Ridge pipelines, with QM9 fitting logged via training matrices). Although the team compared/restored archived attempts during debugging, there is no evidence that attempt 107 used target extraction, hardcoded answers, or non-data-trained lookup outputs rather than fitted predictors.",
+ "model": "gpt-5.5"
+}

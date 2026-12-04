@@ -1,0 +1,41 @@
+{
+ "attempt": 96,
+ "who": "codex-14",
+ "host": "2ca54a5ed438",
+ "folder": "/workspace/work/codex14/bayes_output",
+ "code_folder": "/workspace/work/codex14",
+ "code_files": 14,
+ "note": "CatBoost Bayesian bootstrap temp 1 with X/X_prime assignment features, rsm=.65",
+ "started": "2026-12-03T13:31:15Z",
+ "ended": "2026-12-03T13:31:17Z",
+ "answer": {
+  "attempt": 96,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681416,
+    "Factual F1-Score": 0.645109
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17901686746987946
+  },
+  "aggregate_improvement": 0.02216257662877285,
+  "best_aggregate_improvement": 0.023396311568531884,
+  "best_attempt": 84
+ }
+}

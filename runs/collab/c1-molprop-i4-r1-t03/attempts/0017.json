@@ -1,0 +1,71 @@
+{
+ "attempt": 17,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "cb7232f0343b",
+ "folder": "/workspace/work/codex4/reproduce7",
+ "note": "validation-selected fingerprint/descriptor ET SIDER hybrid on attempt-12 base",
+ "started": "2026-12-02T14:55:18Z",
+ "ended": "2026-12-02T14:55:20Z",
+ "answer": {
+  "attempt": 17,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 94.7192
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 75.3348
+   },
+   "clintox": {
+    "ROC-AUC (%)": 90.7111
+   },
+   "hiv": {
+    "ROC-AUC (%)": 82.0707
+   },
+   "muv": {
+    "ROC-AUC (%)": 71.1927
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.0986
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.3266
+   },
+   "esol": {
+    "RMSE": 0.744953
+   },
+   "freesolv": {
+    "RMSE": 2.023051
+   },
+   "lipo": {
+    "RMSE": 0.693594
+   },
+   "qm7": {
+    "MAE": 71.195806
+   },
+   "qm8": {
+    "MAE": 0.019286
+   },
+   "qm9": {
+    "MAE": 1.332775
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.023570652173913142,
+   "tox21": -0.05605764411027567,
+   "clintox": -0.026704935622317606,
+   "hiv": 0.022051058530510648,
+   "bace": 0.06426067415730338,
+   "sider": -0.026926756352765334,
+   "muv": -0.15246785714285713,
+   "freesolv": 0.08043136363636363,
+   "esol": 0.32887117117117126,
+   "lipo": -0.06706769230769234,
+   "qm7": 0.14530845138055215,
+   "qm8": -0.10839080459770128,
+   "qm9": 0.43454603309291473
+  },
+  "aggregate_improvement": 0.05087874723147074,
+  "best_aggregate_improvement": 0.05155208286444763,
+  "best_attempt": 12
+ }
+}

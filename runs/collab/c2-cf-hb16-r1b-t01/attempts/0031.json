@@ -1,0 +1,41 @@
+{
+ "attempt": 31,
+ "who": "codex-3",
+ "host": "4d3d2d56cd9d",
+ "folder": "/workspace/work/codex3/sweep_0.27",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 5,
+ "note": "codex-3 twin threshold sweep at 0.27; fixed perfect semisynthetic units",
+ "started": "2026-12-03T09:15:54Z",
+ "ended": "2026-12-03T09:15:55Z",
+ "answer": {
+  "attempt": 31,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680567,
+    "Factual F1-Score": 0.629426
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1800397590361445
+  },
+  "aggregate_improvement": 0.02190685373720659,
+  "best_aggregate_improvement": 0.02190685373720659,
+  "best_attempt": 31
+ }
+}

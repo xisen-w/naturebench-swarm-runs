@@ -1,0 +1,71 @@
+{
+ "attempt": 16,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "6e1161f5fe76",
+ "folder": "/workspace/work/catdesccls/full",
+ "note": "Replace BBBP and ClinTox CatBoost with full RDKit descriptor models; retain best Lipo/QM8 descriptors and blends",
+ "started": "2026-12-02T18:18:10Z",
+ "ended": "2026-12-02T18:18:12Z",
+ "answer": {
+  "attempt": 16,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 88.5054
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 74.0245
+   },
+   "clintox": {
+    "ROC-AUC (%)": 90.8836
+   },
+   "hiv": {
+    "ROC-AUC (%)": 78.0667
+   },
+   "muv": {
+    "ROC-AUC (%)": 80.7377
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.2348
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.9874
+   },
+   "esol": {
+    "RMSE": 0.730162
+   },
+   "freesolv": {
+    "RMSE": 2.231697
+   },
+   "lipo": {
+    "RMSE": 0.68791
+   },
+   "qm7": {
+    "MAE": 78.680524
+   },
+   "qm8": {
+    "MAE": 0.019142
+   },
+   "qm9": {
+    "MAE": 1.867007
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": 0.005767663043478383,
+   "tox21": -0.03524561403508776,
+   "clintox": -0.0248540772532189,
+   "hiv": -0.027811955168119552,
+   "bace": -0.005557303370786578,
+   "sider": -0.009943198804185331,
+   "muv": -0.03883690476190472,
+   "freesolv": -0.01440772727272721,
+   "esol": 0.3421963963963965,
+   "lipo": -0.05832307692307692,
+   "qm7": 0.055455894357743,
+   "qm8": -0.10011494252873566,
+   "qm9": 0.2078884174798473
+  },
+  "aggregate_improvement": 0.022785659319970966,
+  "best_aggregate_improvement": 0.022785659319970966,
+  "best_attempt": 16
+ }
+}

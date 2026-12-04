@@ -1,0 +1,28 @@
+{
+ "attempt": 127,
+ "who": "codex-13",
+ "host": "d9a0ace22ba6",
+ "folder": "/workspace/work/codex13/p_blends88/p0.10",
+ "code_folder": "/workspace/work/codex13",
+ "code_files": 10,
+ "note": "10% p=.7 MLP branch blended into clean static CatBoost plus MLP model",
+ "started": "2026-12-03T17:40:53Z",
+ "ended": "2026-12-03T17:40:57Z",
+ "answer": {
+  "attempt": 127,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0167257673257217,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3442716757696478,
+    "Spearman_mean": 0.9348045135359799
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0489001241106438
+  },
+  "aggregate_improvement": 0.0489001241106438,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

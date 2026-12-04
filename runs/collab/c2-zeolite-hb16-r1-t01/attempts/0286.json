@@ -1,0 +1,28 @@
+{
+ "attempt": 286,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/seed_blend/01/output",
+ "code_folder": "/workspace/work/codex11/seed_blend",
+ "code_files": 1,
+ "note": "exploratory 10% blend of clean 4-seed and 3-seed BE predictions; preserve other #281 outputs",
+ "started": "2026-12-03T19:22:59Z",
+ "ended": "2026-12-03T19:23:01Z",
+ "answer": {
+  "attempt": 286,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007812449194814,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9497095298255213
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.057238120491287195
+  },
+  "aggregate_improvement": 0.057238120491287195,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

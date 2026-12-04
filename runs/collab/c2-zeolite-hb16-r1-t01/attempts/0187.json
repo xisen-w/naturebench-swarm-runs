@@ -1,0 +1,28 @@
+{
+ "attempt": 187,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/best144_wideapprox6",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 14,
+ "note": "20 percent blended 6-seed-equivalent width MLP into p^0.72 base",
+ "started": "2026-12-03T17:53:02Z",
+ "ended": "2026-12-03T17:53:05Z",
+ "answer": {
+  "attempt": 187,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.01476652633874,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.93470725098086
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0507329033313938
+  },
+  "aggregate_improvement": 0.0507329033313938,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

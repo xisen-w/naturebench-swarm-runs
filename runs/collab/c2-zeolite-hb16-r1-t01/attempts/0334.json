@@ -1,0 +1,28 @@
+{
+ "attempt": 334,
+ "who": "codex-8",
+ "host": "1fd8ec787ad5",
+ "folder": "/workspace/work/codex8/fourseed_cond50_affine/output",
+ "code_folder": "/workspace/work/codex8/fourseed_cond50_affine",
+ "code_files": 1,
+ "note": "Four-seed conditional .25 branch + 50:50 final mix with matched nested OOF affine maps",
+ "started": "2026-12-03T21:04:08Z",
+ "ended": "2026-12-03T21:04:11Z",
+ "answer": {
+  "attempt": 334,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0072824503109952,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9555824863126053
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05773390990552365
+  },
+  "aggregate_improvement": 0.05773390990552365,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

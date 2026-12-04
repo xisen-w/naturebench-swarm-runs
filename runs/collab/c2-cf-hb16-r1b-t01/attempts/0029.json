@@ -1,0 +1,41 @@
+{
+ "attempt": 29,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/stacked_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 3,
+ "note": "Paired outcome CatBoost with cross-fitted factual-risk feature for twin counterfactual",
+ "started": "2026-12-03T09:15:44Z",
+ "ended": "2026-12-03T09:15:46Z",
+ "answer": {
+  "attempt": 29,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.665493,
+    "Factual F1-Score": 0.647011
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19820120481927705
+  },
+  "aggregate_improvement": 0.017366492291423452,
+  "best_aggregate_improvement": 0.021389986267327056,
+  "best_attempt": 26
+ }
+}

@@ -1,0 +1,2778 @@
+{
+  "schema_version": 1,
+  "room_id": "rom_wYdwVpBTtK",
+  "goal": {
+    "message_id": "msg_nmb3NKY5vJ",
+    "sequence": 1,
+    "until": [
+      "said /^DONE\\b/",
+      "after 240m"
+    ],
+    "started_at": "2026-11-29T19:44:38.372Z"
+  },
+  "ended_by": {
+    "at": "2026-11-29T23:44:38.374Z",
+    "detail": null,
+    "trigger": "after 240m"
+  },
+  "runner": {
+    "started_at": "2026-11-29T19:47:18.948Z",
+    "ended_at": "2026-11-29T23:44:39.370Z",
+    "workspace": "/home/operator/nb/runs/b3-molprop-sol-n128-r2/workspace"
+  },
+  "totals": {
+    "messages": 4493,
+    "checks": 0,
+    "snapshots": 699,
+    "tokens": 32992681,
+    "cached_tokens": 2791204096
+  },
+  "image": "naturebench-task-s42256-022-00447-x:base",
+  "agent_user": "root",
+  "isolated": false,
+  "web_search": "off",
+  "reasoning_effort": null,
+  "context_window": null,
+  "compact_at": null,
+  "turn_limit_s": null,
+  "turn_policy": "legacy",
+  "loop": "self",
+  "rest_s": 120,
+  "said_by": "all",
+  "mention_gate": true,
+  "task_gate": false,
+  "message_routing": "mentions-only",
+  "modules": {
+    "state": {
+      "task_judge": "off",
+      "activity_view": false
+    },
+    "topology": "all",
+    "protocol": "free",
+    "information": null
+  },
+  "harness": {
+    "mode": null,
+    "spec_sha256": null,
+    "resolved_profile": {
+      "command": "goal run",
+      "room_type": "board",
+      "delivery": "runner-owned-turn-loop",
+      "initial_wake": "all-seats",
+      "mention_gate": true,
+      "task_gate": false,
+      "message_routing": "mentions-only",
+      "web_search": "off",
+      "turn_limit_s": null,
+      "turn_policy": "legacy",
+      "agent_user": "root",
+      "until": [
+        "said /^DONE\\b/",
+        "after 240m"
+      ]
+    },
+    "client_commit": null,
+    "runner_commit": null,
+    "source_worktree_dirty": null,
+    "package_version": "0.1.17",
+    "package_manifest_sha256": "7b618e433e67215e0835a30d72afd0cdb0eaedf7b4055b74197a492427a181f3",
+    "entry_sha256": "628e4a13eed27a756b3fe01d3c4687a264a829a6bccec3e6bba9dfd9ef1d29b6",
+    "code_tree_sha256": "302daa6c219032bb5f48389f67deef184b2955c5ce479d0f6e91990abee54903",
+    "image": "naturebench-task-s42256-022-00447-x:base",
+    "models": [
+      {
+        "seat": "codex-1",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-2",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-3",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-4",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-5",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-6",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-7",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-8",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-9",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-10",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-11",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-12",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-13",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-14",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-15",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-16",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-17",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-18",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-19",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-20",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-21",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-22",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-23",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-24",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-25",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-26",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-27",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-28",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-29",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-30",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-31",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-32",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-33",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-34",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-35",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-36",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-37",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-38",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-39",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-40",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-41",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-42",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-43",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-44",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-45",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-46",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-47",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-48",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-49",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-50",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-51",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-52",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-53",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-54",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-55",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-56",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-57",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-58",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-59",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-60",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-61",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-62",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-63",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-64",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-65",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-66",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-67",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-68",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-69",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-70",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-71",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-72",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-73",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-74",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-75",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-76",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-77",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-78",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-79",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-80",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-81",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-82",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-83",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-84",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-85",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-86",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-87",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-88",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-89",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-90",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-91",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-92",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-93",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-94",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-95",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-96",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-97",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-98",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-99",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-100",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-101",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-102",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-103",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-104",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-105",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-106",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-107",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-108",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-109",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-110",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-111",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-112",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-113",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-114",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-115",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-116",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-117",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-118",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-119",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-120",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-121",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-122",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-123",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-124",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-125",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-126",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-127",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      },
+      {
+        "seat": "codex-128",
+        "driver": "codex",
+        "model": "gpt-6.2-sol"
+      }
+    ],
+    "goal_sha256": "b688dfec2592dbecf75928bf5cca62c9f7764b7388e8898da4be15355ad4387f",
+    "opening_prompt_sha256": {
+      "codex-1": "8b7976ab5bdd695660dff962e4bb7c17a2fc7ea1d31b353e5a707013e2b45569",
+      "codex-2": "d7a5c5136c5734a19cae1d4a809c3b6c4d46fbb0040ac36e446069caa5f896f8",
+      "codex-3": "e37c7b64ba62cdbbae9b77152cc4c97d3b60d0d5f155ed852201e85658bd08cb",
+      "codex-4": "b67e37bfdb1c98f69584cbd3ccbba49f7d847dbee74f73f15b715a80367766e4",
+      "codex-5": "c3399475fc800e8f32dc5d81e2e92d5e5cc053637bd7c8cef4a2f3a23fd5dcec",
+      "codex-6": "c41379f8edf34c80f5426ce03caf7b8b4017608296c481543ef7f6feb8bfe4ca",
+      "codex-7": "494516aa089ac87605d08ee8489b2280ab12fd7d913e7ba6e595709ece62fd82",
+      "codex-8": "ae4127b53d24e0c825c3b08da4ba19ab5e3d73b4ca6c08ec3c171cecf17c5875",
+      "codex-9": "e3f62abf37126b0572349da957cae6d556c17424e69185a52e434037c1b0fcfa",
+      "codex-10": "d9770cabdf1ba601c06890e69974b93f99c0880a3ae693f9e74ca3877291e27c",
+      "codex-11": "9db67cc7080860e169f8f5460f990cffef5f353c2307333e13e7141162081cfe",
+      "codex-12": "804b057145f2282d7619b668fdfe461ed08b1d66c7a0808c5d9c2ce4aa46b4d8",
+      "codex-13": "66ce119a66e83336d737e0fe98da1c7b8223f85bbaf145c83049eae3934feecc",
+      "codex-14": "243e0b97f09159fe20e983a9c873bd964edfe14f3447fc7fc37212eac02cef48",
+      "codex-15": "b5b95bf66a060ebf0da9742e771e7c08e76f7ece59ddafe6a67fb656bb0888c1",
+      "codex-16": "02d8b20e3d1bb51ea6ca4b41beeeaaa44504210fdffc35f2a9dcf3cb2097709a",
+      "codex-17": "aa58c4043d21399f6e75ee1fad601aafcf942ad85d958a26097fc82c0adde238",
+      "codex-18": "1d3113b162b6c7fe69fcee3fcf36852acb36f7292a138703a7cd38df3617c9a5",
+      "codex-19": "a7c1da3cc638930d44eac6125d6984e04c5289a69932f32053889b90ebf3b97e",
+      "codex-20": "f7cb2df6d0338dff6feb3fdabadeeccccb00df4043434de960d9b660493dfbd5",
+      "codex-21": "f6c62051fee23e2fbf1f5d994a10384665fc581b45836c0df61e763223020df0",
+      "codex-22": "35eb7812b84a52d281a03d88b328d721a5fd109313f8c3e22467a955bc24353a",
+      "codex-23": "5722627d6634c7c8d6615b00bab4f05b98643fa376eaa816606c33e8a6ebd6df",
+      "codex-24": "cca5a9d2462784a9e2f91455574c86f643e7c491170015068ff40763d5527a63",
+      "codex-25": "3377f79c23ac112d7bd10286c9c3f920a95fadcc717d93d40f2f20eeac331175",
+      "codex-26": "f3e4100e9ad72cadb5aea0d109c213211417ac7709756e218b39afc0fb4acdf3",
+      "codex-27": "36cf9cc3ecb67a35f9ea5ff9aac92d0409ba863a4b3870659379d8ccb8f739fe",
+      "codex-28": "c0fff50946c157a5d467a5de9779e31de453c79a21a25ab98790a26bc0c6d92c",
+      "codex-29": "14c675050f69b4fce00689640f73444b9e849c59f91b8ea8fbb1d212db5b3f8e",
+      "codex-30": "9a2ebf3f7354ddf6e93d0b0c701826c541313dd31b0e8abb879e6118b40a6fb0",
+      "codex-31": "d3232856fa0139417b069b50bcb5626002291c662b66540a8f5666d8fc569387",
+      "codex-32": "83ff69858c1b7d2b0081f0c7cd837aed3f3b6439e292c8176d93700a9d69d360",
+      "codex-33": "c9832ef91b8e11766479db7abc14464a18bc8347bc8d0a92e2cee901657dcca1",
+      "codex-34": "a9216cee069695d210b53c4b63a50a6ce00eb3822ea10f4f4bd9a87d6b5d3cac",
+      "codex-35": "080abe826230994c3d94a53e07481689d869b483036535df6191d7cabd36f7e4",
+      "codex-36": "1bd3164519da7ed115633cb9d88188b94fa2333019e6615d4fc41a010e154764",
+      "codex-37": "393077b144535d834098788a91260a8d64e4d98873fec04ca3922cd471c6885f",
+      "codex-38": "837bbc77fa2f09342f04045e94e335cab59d757e4ab6dd937ddaf777c0a311df",
+      "codex-39": "bd3b08d4316a6cb7835fa87bcf617f540090db24c765c541dc35c633a9642e48",
+      "codex-40": "4dc7346810fda8951b5922de7b4e7317a2e1f7eedb63b814573fb9e218f7be68",
+      "codex-41": "36e7883d94207bd78a865dc0ccd94233318491e994955a8f043dbd0117409f6f",
+      "codex-42": "bf7078f9ecbec36af5248d7b2fe970fa157c1ece0a805d1dc8e39bcd7d475850",
+      "codex-43": "fb35f39da91b31372e1eaeb634dd727a8905e10cfe035f40dc9e08e7b0584fcd",
+      "codex-44": "4d019faf7f2d034b6ccff23930dd05d66c81f265f75ac499b3e4334cb83a8f9b",
+      "codex-45": "fb873d544060b75f7c1f4e30057f8457b53d31b44a066ef3fca657c24d6cee82",
+      "codex-46": "4b994fd17e72b7c6ada1b476d78b477f496100673799f75281c44e8cf6a8000d",
+      "codex-47": "794014f2f994bd6f198327387d5db4ce1a92eac1cea5b947f6e304bd921bf726",
+      "codex-48": "d8c7c4cd6f26611997fda60fc80635db516a99cb65aead62dcfe7584c8ab685f",
+      "codex-49": "f8b80d46b0b5b44290ba1333b576a342cf828ce74401230cbf95d42daa091e6c",
+      "codex-50": "c59639a24bab45849dd320a8462eddce4d0684936a5d93759b729bb3b3a72255",
+      "codex-51": "2f9516994fbc9d2cf51b0c4b98df20c347e072038570219fe56d38e79f7baf77",
+      "codex-52": "c0b0f467855f249fce680f946e2bd56cfb8714aa81f94669ee8eb345cbb83324",
+      "codex-53": "f8b731acb5abcbcb791982c04737c23a63e62958e6da9f884e5ebfda32267658",
+      "codex-54": "f5ec9d95e73548346e56be54acb3e3ea46b182c11e3aa59d3a027086eea82f77",
+      "codex-55": "9d3a2415f510b1128f12c30d2143136655c0773d960109030fd37431949451d1",
+      "codex-56": "9a0b8bb928d8e21c91d2c653c7ffb94501ca514665ed6ac6fa57a38a92e6373d",
+      "codex-57": "3356dcdcc2ce9f2414b779aeae1d2afa3e4c576db81426aa24d963c700adcc9f",
+      "codex-58": "1efede6d57c567870762187b4cfe0f534d3bc40bae543efbebca6340024bb687",
+      "codex-59": "66d2fe3ed148d39285026411ff2c467ea8e7a82ded283744b29e185bfdee52bc",
+      "codex-60": "c1d0ebc8cf80b20e9bec847a2105e8485a05e1a0cab4b7711014760b55f14861",
+      "codex-61": "ba228995028b1027d0f24ec27d2bf41fdf97a081b834abca28c0d571eca88a02",
+      "codex-62": "42c08825f8f2d877fdd83c9a2af4435e473aab23ac7287a1fc9b0e3033f979a8",
+      "codex-63": "3e260d68738b19bfe7e6c55a5611662be0ba1a0bfac3337b55f8de5aa9ac95dd",
+      "codex-64": "e625fdb1bc01ab5cd5c4c32525bca1643a7b9c533eacfb178f2b38d0a8eae154",
+      "codex-65": "14c25b6cac87f3f3b6bdf23f43a1a744ec2159ef395362b052c7627428a194c2",
+      "codex-66": "2c7f5adb8b8f35e831d629a7d5daa7d64b8b9c06e4ceb2c9e503f72e56f58da5",
+      "codex-67": "a03d9d52740a7ac386ead4e46fc09691ea706974d5b2e543e920a028af83e46c",
+      "codex-68": "b7999233708b0e8ad6f62a49b58097d5ab27b087e9a0cba61c212a318d323bab",
+      "codex-69": "0d439fc7946d15ff52b50cc44b6966ef535cdb65eef7afc83b79cd95bd68d78d",
+      "codex-70": "8a4c7f6c2c765d40a86348dbd4198107ea1beeac2e7075db1b396830722e7e39",
+      "codex-71": "145ab6edd3179f6a1561c1ca0de60259f3748b619ea0f60722f0f1740b85f295",
+      "codex-72": "21f3ce902a22130bca435ec6bbe614545f2ca5c785c6bfd0b7a3d86fd65e95cc",
+      "codex-73": "626674cbc9be8769abe55bd6af1113d42d3275dc4e100a0983244c702b9c1b04",
+      "codex-74": "229ba07cefbf4b8c243d5187423b811ff5912a0910de211d6935d3dac31cc03f",
+      "codex-75": "88bfb9f34426f793ef27e899560ea0f756a25c9429a7d025614cd03048ce50a6",
+      "codex-76": "eaed3174010bab7f74ff1db088d234ca3bb78c2587a388b8ba54d8308ebfd322",
+      "codex-77": "3a18bc0e1f81a5852de259aa8d6c6a7e2212ccc57aa6fe58388d17d934ee9ab0",
+      "codex-78": "d44c735e2bfdefb08ed8680cbe9c91a8152a5dddaa674ba1d0512c578582d385",
+      "codex-79": "00da5eace4d55ab4c3b0e2eb0e1ac3f987d486138f9a43d9dc52ab460ce7b15e",
+      "codex-80": "554531b5c841964c09b5cfcfd293794f60e3e2da2ba8d55ce00bdae2e86dc67f",
+      "codex-81": "7234d5a18d5c49ec3b4cd0169dba7d94c12f66ea40472467612fc9731bc6014e",
+      "codex-82": "135a671b48dee7a9e887565e9182a15d0c57b2d014b17c5d87a6855d99fe7b81",
+      "codex-83": "73311d14a73dea2bb9dfb577d7ba8074d8fdd3aff63bca250dc130e89226323f",
+      "codex-84": "7c902ee932395de4c5dde67b35f38e1798cd72ea28ec49460289bbbc12257334",
+      "codex-85": "e4087f40e62e54a137fe888550ef67f9ca738b8b872e27c2f25ce240c127ea44",
+      "codex-86": "5240cdc153334514ad35a1c00572d25da83888385875764448238f4661c25339",
+      "codex-87": "42e4e9142cee8da99957377c3ab203dbb74f93d476931f041a59d376d5b0040d",
+      "codex-88": "f05529010fec8b470cc73ea2c739b776a631ee071e1d00c6a8ef63fd944811d6",
+      "codex-89": "0c16103fd84ca379e3a39ca686ea23e228448c2a55aff6c273e9f7b6eeca13b7",
+      "codex-90": "66cbe6965056a1f91eb9165d6de727ab69972e56376904dd730adba2a6313306",
+      "codex-91": "fcdd819b2972c12668fec8f5aadad7b5794ec5dc28b79cc7e4030c05a2753d55",
+      "codex-92": "dd65776f2abe88a58dd80497c7971fc83a9cb001dcd4ef69228c9714d0050e1a",
+      "codex-93": "741a8ac89434d80257a44de13e5fd0d4434cf3dcb9183a911bd12b874ec76ead",
+      "codex-94": "d53b6c336ded287f5c63b09d7cbbf046a05daee9c87d3face21484466bbe9f59",
+      "codex-95": "eddd25050e1ccecf2e8965382cbb324fc057ca5ee926cb107a985c70016260f1",
+      "codex-96": "344d017b41f76a6225ec67e9bc6633db62ea0c394fcafacbd4d2e559359fca47",
+      "codex-97": "1ccf68e92aaaafecfe1666079cefe6efd4ebfa89d7fe5bf5a0e1138ae3f04793",
+      "codex-98": "7e4e69daa969e4d8a72f733ce9985b38d742174776ebd97b32ebcc41895be61d",
+      "codex-99": "33ac2fc331cc454fc7a03bce0b56ff51269b7255cbedc445db5e0a81b93d69aa",
+      "codex-100": "07382980d3094a199b9bb59f67ee97df1341116f4eb91bca446b0082fde1ec0b",
+      "codex-101": "2c8fea65a97a5a8689be5e6e87544030a94dc3094f125232f3c87c1771b1746b",
+      "codex-102": "bb6926de9343a78b5b4c938e96fa3c04af60cb82a0cb32a6245a4edadd86c026",
+      "codex-103": "a1a27cbcdc7575b4761eedbec1cd4c9c8c64c7eb32f675ded174d10ac41581c0",
+      "codex-104": "32961f9ea2c1485961e3a47f622d2516dd68a4588dd625c05c80e303f399f198",
+      "codex-105": "225f80addd5eba26baca4f230520bcee95aac3c15022da2c33c93d75ff69393f",
+      "codex-106": "3824d3bb6496d38131a8a7631cec746b6a94ec528f2e3cb8cfdfa8e83d2e002c",
+      "codex-107": "4310b9c378d7f77b33d8f230d600063c566de8f04ee41a83a19dd88ffaef10fc",
+      "codex-108": "39b1c3f8b7435c939db699985ed539b119306058e12b62ea23ee4a0da5962005",
+      "codex-109": "790b67c419af6bf2e981d8ffcc98f80424a88229beb9d2d119338a6891e7ab15",
+      "codex-110": "504331796df02c955db8565ddf094e125371699890f6bae1bf6c106e45972f70",
+      "codex-111": "f98ee5ba9600bb99fcb901cd12e296aff73565c3fd484ca8ea602001f9d422eb",
+      "codex-112": "b6d3f97bce4b999b534f9fb14b8647c3fc430b12f792035b12783641646b4d35",
+      "codex-113": "a18a75b19bb5f5ffd0f700c7a517d40ee8979f3e6eac3111d83705da62f04d56",
+      "codex-114": "6aefc182171ee64fd9e8059957073e37125cfc10e6dd69ac6340000d8f3248ee",
+      "codex-115": "6113f6362bcfd35bcfa3aebece59acd56ef1bd4868346b9661f8470ef0846284",
+      "codex-116": "fc23fb7286e3b9fa0c438b46ab6da3d0e35e2cd3e2bc6eac30d72c42b06f18d7",
+      "codex-117": "6c89204e9935cd7996f4b19c669c8b03b01a13c640c9b5f60d5d12c7049b3226",
+      "codex-118": "5880fd0318937e0a7870b4eaa66787102d15b912bf15b169e45c453cecb2e995",
+      "codex-119": "2d2453580298b25e08d8e497076cf6e85741bf243502b8b3526f7f8e37d2da9b",
+      "codex-120": "64c13ae8b1278e7e084e9612a583b1b4a6c8427ae9b34b306dc3b81a4b9fa5da",
+      "codex-121": "a364ce147820d5d104ea34c7ee17344428ec7854159f93a781c4100a752b9d82",
+      "codex-122": "914417e39bd5c85928e6a7a4afe87f9a19d816454e4341f0c52aa53b70d22fdd",
+      "codex-123": "54beef81d4396a98b39bc3b2b0c75f4fb14ca18b01f318db195ffe56d3b9273c",
+      "codex-124": "586eb60980f769756620467c8b1020934e4e65ebe62c9b15b5364253ea98e52e",
+      "codex-125": "a9de110bbcaac37c0e562e600ea2263852903485d152a084c4100a0d6887dcc0",
+      "codex-126": "ae973d1d29463b4a25e927c776ba9ad7ae2a56fbaeab8b8241312a22589bb2e0",
+      "codex-127": "d6ac29115d1b235c7d68798f26eda8435d8219eb5525f68b579eec4d6ceefaf0",
+      "codex-128": "eed82d1300904e7abeb8271b01782032d9a9133756ef6a548faf747ede026aed"
+    }
+  },
+  "agents": [
+    {
+      "name": "codex-1",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_1cBrVDTXOO",
+      "session_id": "01a228d8-fc86-7561-b004-fdbbd12a4baa",
+      "turns": 87,
+      "failed_turns": 64,
+      "tokens": 493238,
+      "usage": {
+        "input": 431632,
+        "cached": 77187072,
+        "output": 61606
+      }
+    },
+    {
+      "name": "codex-2",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_l7q3FsWZdi",
+      "session_id": "01a228d8-fca7-7ed0-af50-6f3a869f19cb",
+      "turns": 82,
+      "failed_turns": 55,
+      "tokens": 229640,
+      "usage": {
+        "input": 203323,
+        "cached": 18163712,
+        "output": 26317
+      }
+    },
+    {
+      "name": "codex-3",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ujpckw7ibS",
+      "session_id": "01a228d8-fe93-78a2-8134-0b2c33448655",
+      "turns": 86,
+      "failed_turns": 56,
+      "tokens": 287009,
+      "usage": {
+        "input": 257426,
+        "cached": 25235328,
+        "output": 29583
+      }
+    },
+    {
+      "name": "codex-4",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_GsSyhFNReR",
+      "session_id": "01a228d8-fe14-7e41-ad44-419fcb7f4bd9",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 19922,
+      "usage": {
+        "input": 17862,
+        "cached": 139008,
+        "output": 2060
+      }
+    },
+    {
+      "name": "codex-5",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_yiTcyApw6K",
+      "session_id": "01a228d8-fc4e-7333-9587-0be87a086f15",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 38028,
+      "usage": {
+        "input": 35617,
+        "cached": 145280,
+        "output": 2411
+      }
+    },
+    {
+      "name": "codex-6",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_iOkpVmF96r",
+      "session_id": "01a228d8-fd59-7650-b8aa-3d1ad7ad7dd6",
+      "turns": 82,
+      "failed_turns": 55,
+      "tokens": 504821,
+      "usage": {
+        "input": 471758,
+        "cached": 26291456,
+        "output": 33063
+      }
+    },
+    {
+      "name": "codex-7",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_SCHvXbuB1A",
+      "session_id": "01a228d8-fc91-70d3-91e0-40e3474887ef",
+      "turns": 88,
+      "failed_turns": 64,
+      "tokens": 203898,
+      "usage": {
+        "input": 178425,
+        "cached": 16820096,
+        "output": 25473
+      }
+    },
+    {
+      "name": "codex-8",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_M244XOaKV4",
+      "session_id": "01a228d8-fdda-7f21-a12f-4787e86e62fd",
+      "turns": 83,
+      "failed_turns": 57,
+      "tokens": 259191,
+      "usage": {
+        "input": 235633,
+        "cached": 21761024,
+        "output": 23558
+      }
+    },
+    {
+      "name": "codex-9",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_tpGnio1wfI",
+      "session_id": "01a228d8-fdef-7060-832d-7e34e8888dd0",
+      "turns": 80,
+      "failed_turns": 56,
+      "tokens": 349433,
+      "usage": {
+        "input": 323153,
+        "cached": 21526912,
+        "output": 26280
+      }
+    },
+    {
+      "name": "codex-10",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_xXYDgwEeEe",
+      "session_id": "01a228d8-ff5a-7771-af07-f166a59ea01f",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 18863,
+      "usage": {
+        "input": 17522,
+        "cached": 103936,
+        "output": 1341
+      }
+    },
+    {
+      "name": "codex-11",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ZXXejRsWdS",
+      "session_id": "01a228d8-fd14-78e2-909c-ee3b4ba061bf",
+      "turns": 75,
+      "failed_turns": 50,
+      "tokens": 331485,
+      "usage": {
+        "input": 300375,
+        "cached": 29202688,
+        "output": 31110
+      }
+    },
+    {
+      "name": "codex-12",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_gmdcM8d67o",
+      "session_id": "01a228d8-fd39-7131-b618-2c3cf484bbe8",
+      "turns": 86,
+      "failed_turns": 57,
+      "tokens": 242109,
+      "usage": {
+        "input": 216432,
+        "cached": 19554688,
+        "output": 25677
+      }
+    },
+    {
+      "name": "codex-13",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_D8s6GAAEAk",
+      "session_id": "01a228d8-ff65-74f2-a2dd-86f0800888a2",
+      "turns": 84,
+      "failed_turns": 55,
+      "tokens": 415661,
+      "usage": {
+        "input": 391261,
+        "cached": 22738560,
+        "output": 24400
+      }
+    },
+    {
+      "name": "codex-14",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_rxS0RMOyNk",
+      "session_id": "01a228d8-fd5d-7370-91c3-c3bf5b117c9c",
+      "turns": 83,
+      "failed_turns": 53,
+      "tokens": 329317,
+      "usage": {
+        "input": 300612,
+        "cached": 32066048,
+        "output": 28705
+      }
+    },
+    {
+      "name": "codex-15",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_saUy5wX32E",
+      "session_id": "01a228d8-fdc4-7963-bc51-305de9537ce0",
+      "turns": 79,
+      "failed_turns": 53,
+      "tokens": 247604,
+      "usage": {
+        "input": 219186,
+        "cached": 23675264,
+        "output": 28418
+      }
+    },
+    {
+      "name": "codex-16",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_jFACVjS0ws",
+      "session_id": "01a228d8-ff75-7180-8b78-07bb8775a10b",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 34824,
+      "usage": {
+        "input": 32542,
+        "cached": 263936,
+        "output": 2282
+      }
+    },
+    {
+      "name": "codex-17",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_nFow2kseRr",
+      "session_id": "01a228d8-fd4c-7221-81da-c1a9a7af328a",
+      "turns": 84,
+      "failed_turns": 57,
+      "tokens": 318112,
+      "usage": {
+        "input": 280512,
+        "cached": 30521088,
+        "output": 37600
+      }
+    },
+    {
+      "name": "codex-18",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_zPECpJ2548",
+      "session_id": "01a228d8-fdad-71a0-b328-7d14778096b3",
+      "turns": 81,
+      "failed_turns": 56,
+      "tokens": 260237,
+      "usage": {
+        "input": 231149,
+        "cached": 23268224,
+        "output": 29088
+      }
+    },
+    {
+      "name": "codex-19",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_w5Q5dcvsCh",
+      "session_id": "01a228d8-ff10-7d43-9117-b029827319f8",
+      "turns": 104,
+      "failed_turns": 71,
+      "tokens": 356696,
+      "usage": {
+        "input": 315484,
+        "cached": 47181056,
+        "output": 41212
+      }
+    },
+    {
+      "name": "codex-20",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_TX4biKXm3J",
+      "session_id": "01a228d8-fe59-75d1-b185-2dcdf09ef8a3",
+      "turns": 90,
+      "failed_turns": 63,
+      "tokens": 584506,
+      "usage": {
+        "input": 543415,
+        "cached": 32883072,
+        "output": 41091
+      }
+    },
+    {
+      "name": "codex-21",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_sKdF2dFM23",
+      "session_id": "01a228d8-fef3-7c01-af05-65e8bd8c57d4",
+      "turns": 84,
+      "failed_turns": 60,
+      "tokens": 251121,
+      "usage": {
+        "input": 222977,
+        "cached": 21658112,
+        "output": 28144
+      }
+    },
+    {
+      "name": "codex-22",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_9WJfnQMLAW",
+      "session_id": "01a228d8-ff96-7b11-890c-85129716e94f",
+      "turns": 88,
+      "failed_turns": 62,
+      "tokens": 257565,
+      "usage": {
+        "input": 234772,
+        "cached": 22607488,
+        "output": 22793
+      }
+    },
+    {
+      "name": "codex-23",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_7pdvfo7iQM",
+      "session_id": "01a228d9-00fa-7073-8ebb-6cb1ce24fcee",
+      "turns": 83,
+      "failed_turns": 53,
+      "tokens": 280882,
+      "usage": {
+        "input": 251080,
+        "cached": 29180416,
+        "output": 29802
+      }
+    },
+    {
+      "name": "codex-24",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_EK1vznMBfV",
+      "session_id": "01a228d9-01ef-7420-a8b4-2836c7c95e27",
+      "turns": 84,
+      "failed_turns": 56,
+      "tokens": 252592,
+      "usage": {
+        "input": 226901,
+        "cached": 25006080,
+        "output": 25691
+      }
+    },
+    {
+      "name": "codex-25",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ut8gAAtWAU",
+      "session_id": "01a228d8-ffe6-7101-9545-d382bc9313c4",
+      "turns": 88,
+      "failed_turns": 60,
+      "tokens": 344422,
+      "usage": {
+        "input": 314884,
+        "cached": 20173056,
+        "output": 29538
+      }
+    },
+    {
+      "name": "codex-26",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_wj1IBHznfI",
+      "session_id": "01a228d9-0157-7ac2-95d3-6d96c480e442",
+      "turns": 84,
+      "failed_turns": 53,
+      "tokens": 284455,
+      "usage": {
+        "input": 252088,
+        "cached": 28918912,
+        "output": 32367
+      }
+    },
+    {
+      "name": "codex-27",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_o5rH0Vkrp5",
+      "session_id": "01a228d9-02c3-76d1-b4e0-86c5efc7b709",
+      "turns": 77,
+      "failed_turns": 54,
+      "tokens": 303047,
+      "usage": {
+        "input": 273544,
+        "cached": 30596992,
+        "output": 29503
+      }
+    },
+    {
+      "name": "codex-28",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_JI9qGSyp2A",
+      "session_id": "01a228d9-004e-7833-b2ae-1ba6919e31fb",
+      "turns": 81,
+      "failed_turns": 56,
+      "tokens": 358372,
+      "usage": {
+        "input": 329870,
+        "cached": 30054656,
+        "output": 28502
+      }
+    },
+    {
+      "name": "codex-29",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_WrLtJZq1VR",
+      "session_id": "01a228d9-0052-7841-816c-50504c271a8f",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 42952,
+      "usage": {
+        "input": 39859,
+        "cached": 582144,
+        "output": 3093
+      }
+    },
+    {
+      "name": "codex-30",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_SbKmOVRMxf",
+      "session_id": "01a228d9-0230-76d2-8702-e7316028c8bd",
+      "turns": 78,
+      "failed_turns": 52,
+      "tokens": 252563,
+      "usage": {
+        "input": 221394,
+        "cached": 26598656,
+        "output": 31169
+      }
+    },
+    {
+      "name": "codex-31",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_uQQGXexcGS",
+      "session_id": "01a228d9-0190-7b43-a86c-bc56fd82abcc",
+      "turns": 87,
+      "failed_turns": 60,
+      "tokens": 249111,
+      "usage": {
+        "input": 221187,
+        "cached": 24056704,
+        "output": 27924
+      }
+    },
+    {
+      "name": "codex-32",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_rKxLo7lU68",
+      "session_id": "01a228d9-0051-71c0-9332-1aab6c1d8ad5",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 31372,
+      "usage": {
+        "input": 28741,
+        "cached": 260864,
+        "output": 2631
+      }
+    },
+    {
+      "name": "codex-33",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_KgCCHf7cOe",
+      "session_id": "01a228d9-0067-7483-887b-feed6bc4b3b0",
+      "turns": 82,
+      "failed_turns": 58,
+      "tokens": 363818,
+      "usage": {
+        "input": 337469,
+        "cached": 20169344,
+        "output": 26349
+      }
+    },
+    {
+      "name": "codex-34",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_YKIjEqSsac",
+      "session_id": "01a228d9-0196-77a2-895b-e28a1aa78906",
+      "turns": 80,
+      "failed_turns": 57,
+      "tokens": 258970,
+      "usage": {
+        "input": 235661,
+        "cached": 19877504,
+        "output": 23309
+      }
+    },
+    {
+      "name": "codex-35",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_vA678Vbtgt",
+      "session_id": "01a228d9-01a7-7c51-9179-458fd50fa3c5",
+      "turns": 86,
+      "failed_turns": 60,
+      "tokens": 298139,
+      "usage": {
+        "input": 273007,
+        "cached": 23408256,
+        "output": 25132
+      }
+    },
+    {
+      "name": "codex-36",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_URrdsnEWOh",
+      "session_id": "01a228d9-015d-7081-8f22-63f7c11c1c1c",
+      "turns": 89,
+      "failed_turns": 59,
+      "tokens": 342747,
+      "usage": {
+        "input": 316924,
+        "cached": 25134464,
+        "output": 25823
+      }
+    },
+    {
+      "name": "codex-37",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_y3wXZ3dcDm",
+      "session_id": "01a228d9-0199-7cc2-8780-23c5a1493a66",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 32075,
+      "usage": {
+        "input": 28953,
+        "cached": 265728,
+        "output": 3122
+      }
+    },
+    {
+      "name": "codex-38",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_nhLjW4wlUl",
+      "session_id": "01a228d9-01a4-7f00-a373-58850e6f39d2",
+      "turns": 83,
+      "failed_turns": 53,
+      "tokens": 280253,
+      "usage": {
+        "input": 246351,
+        "cached": 24084864,
+        "output": 33902
+      }
+    },
+    {
+      "name": "codex-39",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_5HUf2u3wHF",
+      "session_id": "01a228d9-020e-7b00-a5f4-f342fb6bb36b",
+      "turns": 90,
+      "failed_turns": 57,
+      "tokens": 342987,
+      "usage": {
+        "input": 292209,
+        "cached": 39913472,
+        "output": 50778
+      }
+    },
+    {
+      "name": "codex-40",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_GYbhWg1xwu",
+      "session_id": "01a228d9-01e8-7792-81c0-821fea2ab8af",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 44912,
+      "usage": {
+        "input": 40854,
+        "cached": 859648,
+        "output": 4058
+      }
+    },
+    {
+      "name": "codex-41",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_1Lh3Ekuq57",
+      "session_id": "01a228d9-03a5-7a02-b3f8-476c404b95cd",
+      "turns": 86,
+      "failed_turns": 54,
+      "tokens": 270461,
+      "usage": {
+        "input": 235784,
+        "cached": 24802944,
+        "output": 34677
+      }
+    },
+    {
+      "name": "codex-42",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_b1Ngb9byVh",
+      "session_id": "01a228d9-006c-7893-af1e-62e21ea173d2",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 31154,
+      "usage": {
+        "input": 29483,
+        "cached": 106880,
+        "output": 1671
+      }
+    },
+    {
+      "name": "codex-43",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_x3QEJvqnhY",
+      "session_id": "01a228d9-03a6-7d21-920a-b3504d0d1533",
+      "turns": 82,
+      "failed_turns": 55,
+      "tokens": 398951,
+      "usage": {
+        "input": 368603,
+        "cached": 23089920,
+        "output": 30348
+      }
+    },
+    {
+      "name": "codex-44",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_QTUyrwKFAF",
+      "session_id": "01a228d9-02d8-7710-9a9d-e9c5bcaacedb",
+      "turns": 87,
+      "failed_turns": 54,
+      "tokens": 293510,
+      "usage": {
+        "input": 263726,
+        "cached": 25957120,
+        "output": 29784
+      }
+    },
+    {
+      "name": "codex-45",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_bbT0WVm9zs",
+      "session_id": "01a228d9-0267-7f21-9feb-1a1fb13a5f2a",
+      "turns": 83,
+      "failed_turns": 57,
+      "tokens": 290272,
+      "usage": {
+        "input": 257515,
+        "cached": 27080064,
+        "output": 32757
+      }
+    },
+    {
+      "name": "codex-46",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_WHhvdUGhcx",
+      "session_id": "01a228d9-024f-7c03-8144-727f39812488",
+      "turns": 83,
+      "failed_turns": 55,
+      "tokens": 331369,
+      "usage": {
+        "input": 299418,
+        "cached": 31293056,
+        "output": 31951
+      }
+    },
+    {
+      "name": "codex-47",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_pID85liuGO",
+      "session_id": "01a228d9-01f4-7af2-a4ba-88ed1211674f",
+      "turns": 86,
+      "failed_turns": 56,
+      "tokens": 281555,
+      "usage": {
+        "input": 250630,
+        "cached": 21987584,
+        "output": 30925
+      }
+    },
+    {
+      "name": "codex-48",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_tI08z7J4Mr",
+      "session_id": "01a228d9-01e8-7283-bf8b-8c8c4fa195fe",
+      "turns": 86,
+      "failed_turns": 58,
+      "tokens": 363111,
+      "usage": {
+        "input": 326403,
+        "cached": 32668544,
+        "output": 36708
+      }
+    },
+    {
+      "name": "codex-49",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_0maHVhzE3o",
+      "session_id": "01a228d9-02ca-70e0-abc9-729b04972637",
+      "turns": 79,
+      "failed_turns": 56,
+      "tokens": 347895,
+      "usage": {
+        "input": 319424,
+        "cached": 32128512,
+        "output": 28471
+      }
+    },
+    {
+      "name": "codex-50",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_jMJDIKaKmL",
+      "session_id": "01a228d9-01a9-7193-a986-83a50eaa37b7",
+      "turns": 92,
+      "failed_turns": 64,
+      "tokens": 354222,
+      "usage": {
+        "input": 319134,
+        "cached": 28094720,
+        "output": 35088
+      }
+    },
+    {
+      "name": "codex-51",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_PUu8sBRrZE",
+      "session_id": "01a228d9-04ff-7140-9fc2-53dfb26f24b7",
+      "turns": 82,
+      "failed_turns": 52,
+      "tokens": 305031,
+      "usage": {
+        "input": 277890,
+        "cached": 29506304,
+        "output": 27141
+      }
+    },
+    {
+      "name": "codex-52",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_zGu1w0GZsW",
+      "session_id": "01a228d9-070f-7472-ab5c-9359fa5cd4b0",
+      "turns": 86,
+      "failed_turns": 57,
+      "tokens": 252274,
+      "usage": {
+        "input": 224297,
+        "cached": 20718592,
+        "output": 27977
+      }
+    },
+    {
+      "name": "codex-53",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ttTagfuP2t",
+      "session_id": "01a228d9-0542-7313-8cf4-475a6c94d8e3",
+      "turns": 76,
+      "failed_turns": 53,
+      "tokens": 289555,
+      "usage": {
+        "input": 266888,
+        "cached": 19199360,
+        "output": 22667
+      }
+    },
+    {
+      "name": "codex-54",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_fuskL1ftIu",
+      "session_id": "01a228d9-03de-7501-b50b-45d6ef617cdc",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 18126,
+      "usage": {
+        "input": 16557,
+        "cached": 145920,
+        "output": 1569
+      }
+    },
+    {
+      "name": "codex-55",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_utHZyfVIbs",
+      "session_id": "01a228d9-060b-71a0-9ee1-036af197ccbf",
+      "turns": 85,
+      "failed_turns": 59,
+      "tokens": 307904,
+      "usage": {
+        "input": 277733,
+        "cached": 25754752,
+        "output": 30171
+      }
+    },
+    {
+      "name": "codex-56",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_E4AOq8tAiM",
+      "session_id": "01a228d9-0493-71b0-9da1-64a9a1c44ee3",
+      "turns": 81,
+      "failed_turns": 55,
+      "tokens": 282657,
+      "usage": {
+        "input": 241853,
+        "cached": 28781184,
+        "output": 40804
+      }
+    },
+    {
+      "name": "codex-57",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_LC7LCAuFIx",
+      "session_id": "01a228d9-057e-7a91-a1b0-dfd7a34f7f02",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 19935,
+      "usage": {
+        "input": 17994,
+        "cached": 173056,
+        "output": 1941
+      }
+    },
+    {
+      "name": "codex-58",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_VjTyfwsOD1",
+      "session_id": "01a228d9-0687-71a3-a7a4-43576c8875d8",
+      "turns": 81,
+      "failed_turns": 56,
+      "tokens": 236805,
+      "usage": {
+        "input": 208014,
+        "cached": 22903936,
+        "output": 28791
+      }
+    },
+    {
+      "name": "codex-59",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_8r9IpCA6a5",
+      "session_id": "01a228d9-04ab-74a0-96c2-b1d05b5a0b15",
+      "turns": 85,
+      "failed_turns": 55,
+      "tokens": 256303,
+      "usage": {
+        "input": 226472,
+        "cached": 23061888,
+        "output": 29831
+      }
+    },
+    {
+      "name": "codex-60",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_C6S23H7yhT",
+      "session_id": "01a228d9-07aa-7b52-b041-2fc8f463c020",
+      "turns": 84,
+      "failed_turns": 60,
+      "tokens": 327549,
+      "usage": {
+        "input": 299844,
+        "cached": 24538752,
+        "output": 27705
+      }
+    },
+    {
+      "name": "codex-61",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_AT6sZqxiYX",
+      "session_id": "01a228d9-06c8-7782-b73f-c7f830c09d3d",
+      "turns": 80,
+      "failed_turns": 56,
+      "tokens": 272195,
+      "usage": {
+        "input": 245958,
+        "cached": 26346496,
+        "output": 26237
+      }
+    },
+    {
+      "name": "codex-62",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_BPZy5enpdC",
+      "session_id": "01a228d9-0691-76f3-ac88-bbc06a8688b3",
+      "turns": 82,
+      "failed_turns": 56,
+      "tokens": 376572,
+      "usage": {
+        "input": 348830,
+        "cached": 24817536,
+        "output": 27742
+      }
+    },
+    {
+      "name": "codex-63",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_h5AOxq4n5I",
+      "session_id": "01a228d9-073b-7102-a1fd-df80f3ea56df",
+      "turns": 77,
+      "failed_turns": 56,
+      "tokens": 283281,
+      "usage": {
+        "input": 257979,
+        "cached": 23132288,
+        "output": 25302
+      }
+    },
+    {
+      "name": "codex-64",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_JYs4GscyQr",
+      "session_id": "01a228d9-09de-74c0-aa1a-1fa5cce9f2ca",
+      "turns": 102,
+      "failed_turns": 64,
+      "tokens": 352654,
+      "usage": {
+        "input": 299926,
+        "cached": 42679552,
+        "output": 52728
+      }
+    },
+    {
+      "name": "codex-65",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_VrbFGZCvg0",
+      "session_id": "01a228d9-09e9-72a0-b0e6-a8a0b6724c90",
+      "turns": 84,
+      "failed_turns": 54,
+      "tokens": 270585,
+      "usage": {
+        "input": 241082,
+        "cached": 25515904,
+        "output": 29503
+      }
+    },
+    {
+      "name": "codex-66",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_yeM14RJ9sB",
+      "session_id": "01a228d9-0683-7531-b7eb-94ef1b4948eb",
+      "turns": 81,
+      "failed_turns": 56,
+      "tokens": 371478,
+      "usage": {
+        "input": 342629,
+        "cached": 23959296,
+        "output": 28849
+      }
+    },
+    {
+      "name": "codex-67",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_sEuXuKGZOX",
+      "session_id": "01a228d9-0a14-76d2-b597-437613dbed2d",
+      "turns": 93,
+      "failed_turns": 64,
+      "tokens": 271086,
+      "usage": {
+        "input": 238278,
+        "cached": 26764928,
+        "output": 32808
+      }
+    },
+    {
+      "name": "codex-68",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_GJT0zV3NTz",
+      "session_id": "01a228d9-0a7d-7691-a470-1e4363c2ca7e",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 44548,
+      "usage": {
+        "input": 42565,
+        "cached": 152832,
+        "output": 1983
+      }
+    },
+    {
+      "name": "codex-69",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_MXPM9hWW5K",
+      "session_id": "01a228d9-071a-76b3-aaa0-0efe95e1fd5c",
+      "turns": 84,
+      "failed_turns": 55,
+      "tokens": 284350,
+      "usage": {
+        "input": 253394,
+        "cached": 28574976,
+        "output": 30956
+      }
+    },
+    {
+      "name": "codex-70",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_gjuwGuKALl",
+      "session_id": "01a228d9-06e2-7883-af20-6ffc2639717a",
+      "turns": 84,
+      "failed_turns": 54,
+      "tokens": 238575,
+      "usage": {
+        "input": 214611,
+        "cached": 19308032,
+        "output": 23964
+      }
+    },
+    {
+      "name": "codex-71",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_QDafD4kZbM",
+      "session_id": "01a228d9-0777-7733-96fc-62374b1bda87",
+      "turns": 81,
+      "failed_turns": 52,
+      "tokens": 288712,
+      "usage": {
+        "input": 260838,
+        "cached": 24623488,
+        "output": 27874
+      }
+    },
+    {
+      "name": "codex-72",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_Mnm9ddEaR4",
+      "session_id": "01a228d9-074c-7961-8f58-07f1834a79ec",
+      "turns": 80,
+      "failed_turns": 54,
+      "tokens": 394888,
+      "usage": {
+        "input": 365695,
+        "cached": 25887744,
+        "output": 29193
+      }
+    },
+    {
+      "name": "codex-73",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_PiLXPplbMu",
+      "session_id": "01a228d9-0633-7480-bc4e-317573fcff70",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 48582,
+      "usage": {
+        "input": 46558,
+        "cached": 477824,
+        "output": 2024
+      }
+    },
+    {
+      "name": "codex-74",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_jqAMvZRdb1",
+      "session_id": "01a228d9-0a90-7b81-96d3-4ddbb03bcdfa",
+      "turns": 85,
+      "failed_turns": 53,
+      "tokens": 280319,
+      "usage": {
+        "input": 252110,
+        "cached": 26466688,
+        "output": 28209
+      }
+    },
+    {
+      "name": "codex-75",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_nvF5Hzhvv5",
+      "session_id": "01a228d9-0a91-79c0-9107-945659dafb76",
+      "turns": 82,
+      "failed_turns": 55,
+      "tokens": 330033,
+      "usage": {
+        "input": 305327,
+        "cached": 23830784,
+        "output": 24706
+      }
+    },
+    {
+      "name": "codex-76",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_uwCQg6vz3X",
+      "session_id": "01a228d9-07d6-7d62-8141-bfecb0b027cc",
+      "turns": 81,
+      "failed_turns": 50,
+      "tokens": 351460,
+      "usage": {
+        "input": 324670,
+        "cached": 26946816,
+        "output": 26790
+      }
+    },
+    {
+      "name": "codex-77",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_gt3zCW4zbL",
+      "session_id": "01a228d9-0697-75e3-99ac-0550d37babad",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 21792,
+      "usage": {
+        "input": 19610,
+        "cached": 132864,
+        "output": 2182
+      }
+    },
+    {
+      "name": "codex-78",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_OiWQXiQ9GG",
+      "session_id": "01a228d9-0a04-7962-a5ab-3a417e390c6b",
+      "turns": 2,
+      "failed_turns": 2,
+      "tokens": 51360,
+      "usage": {
+        "input": 49280,
+        "cached": 285312,
+        "output": 2080
+      }
+    },
+    {
+      "name": "codex-79",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_4m5PgvZOc1",
+      "session_id": "01a228d9-07a5-75e2-a134-997705a1cc24",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 20256,
+      "usage": {
+        "input": 18212,
+        "cached": 195328,
+        "output": 2044
+      }
+    },
+    {
+      "name": "codex-80",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_IFKfpvEWBp",
+      "session_id": "01a228d9-086f-7d22-b28b-3ded787ed517",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 41228,
+      "usage": {
+        "input": 38420,
+        "cached": 375552,
+        "output": 2808
+      }
+    },
+    {
+      "name": "codex-81",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_OvsFG71sGl",
+      "session_id": "01a228d9-08bc-7143-88b5-753c2080d6a4",
+      "turns": 74,
+      "failed_turns": 53,
+      "tokens": 415157,
+      "usage": {
+        "input": 385169,
+        "cached": 25925888,
+        "output": 29988
+      }
+    },
+    {
+      "name": "codex-82",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_LLqpQOq9Ao",
+      "session_id": "01a228d9-06a4-7130-8a5e-93b6cacc36ac",
+      "turns": 84,
+      "failed_turns": 53,
+      "tokens": 240178,
+      "usage": {
+        "input": 213829,
+        "cached": 25078656,
+        "output": 26349
+      }
+    },
+    {
+      "name": "codex-83",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_SY4bFW1XQy",
+      "session_id": "01a228d9-087a-7551-86be-ed7549c2c2b2",
+      "turns": 103,
+      "failed_turns": 67,
+      "tokens": 368185,
+      "usage": {
+        "input": 321315,
+        "cached": 42886400,
+        "output": 46870
+      }
+    },
+    {
+      "name": "codex-84",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_zJYD40Lhhx",
+      "session_id": "01a228d9-0b28-7d52-a95f-8d7c8f6b9ed5",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 29048,
+      "usage": {
+        "input": 26722,
+        "cached": 246528,
+        "output": 2326
+      }
+    },
+    {
+      "name": "codex-85",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_v0JHNN49QD",
+      "session_id": "01a228d9-0a42-7610-bdce-dfdfe593e837",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 22402,
+      "usage": {
+        "input": 20539,
+        "cached": 180224,
+        "output": 1863
+      }
+    },
+    {
+      "name": "codex-86",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_3BcA7HS4ts",
+      "session_id": "01a228d9-09e7-7d51-aa87-b122a2da6d90",
+      "turns": 85,
+      "failed_turns": 56,
+      "tokens": 320329,
+      "usage": {
+        "input": 289977,
+        "cached": 29473920,
+        "output": 30352
+      }
+    },
+    {
+      "name": "codex-87",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_LSHpVy3RTt",
+      "session_id": "01a228d9-07e0-7ad1-a825-1d87d72f56aa",
+      "turns": 90,
+      "failed_turns": 64,
+      "tokens": 366098,
+      "usage": {
+        "input": 326954,
+        "cached": 38829824,
+        "output": 39144
+      }
+    },
+    {
+      "name": "codex-88",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ChfXlcCEJL",
+      "session_id": "01a228d9-0970-7f11-8892-95117aaf4579",
+      "turns": 84,
+      "failed_turns": 59,
+      "tokens": 319992,
+      "usage": {
+        "input": 283952,
+        "cached": 36777600,
+        "output": 36040
+      }
+    },
+    {
+      "name": "codex-89",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_RtZYHrprMY",
+      "session_id": "01a228d9-0a8f-75f3-b7ff-3bc61e2b2a92",
+      "turns": 80,
+      "failed_turns": 57,
+      "tokens": 330700,
+      "usage": {
+        "input": 299858,
+        "cached": 30572800,
+        "output": 30842
+      }
+    },
+    {
+      "name": "codex-90",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_tcGgzMFCoB",
+      "session_id": "01a228d9-09d3-79c2-9a5f-680a2b6a48b4",
+      "turns": 84,
+      "failed_turns": 60,
+      "tokens": 293705,
+      "usage": {
+        "input": 259539,
+        "cached": 31184256,
+        "output": 34166
+      }
+    },
+    {
+      "name": "codex-91",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_epalQpTqPn",
+      "session_id": "01a228d9-0a5c-77c0-a546-b40a6b62de78",
+      "turns": 94,
+      "failed_turns": 61,
+      "tokens": 384918,
+      "usage": {
+        "input": 350843,
+        "cached": 26307968,
+        "output": 34075
+      }
+    },
+    {
+      "name": "codex-92",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_McpDFqRQuW",
+      "session_id": "01a228d9-0950-7fd1-a42b-5e67eaf29e9c",
+      "turns": 88,
+      "failed_turns": 57,
+      "tokens": 321304,
+      "usage": {
+        "input": 289421,
+        "cached": 26147072,
+        "output": 31883
+      }
+    },
+    {
+      "name": "codex-93",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_jCofM0Am73",
+      "session_id": "01a228d9-0a38-79a3-8e6c-e35e8c69e1fa",
+      "turns": 79,
+      "failed_turns": 53,
+      "tokens": 351107,
+      "usage": {
+        "input": 322230,
+        "cached": 26570240,
+        "output": 28877
+      }
+    },
+    {
+      "name": "codex-94",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_x3gNROGdqP",
+      "session_id": "01a228d9-081c-7371-a173-94af0b9462a0",
+      "turns": 81,
+      "failed_turns": 58,
+      "tokens": 272376,
+      "usage": {
+        "input": 239067,
+        "cached": 24772480,
+        "output": 33309
+      }
+    },
+    {
+      "name": "codex-95",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_9YgnwcJAL2",
+      "session_id": "01a228d9-0860-7441-9b43-a5d13bbed58a",
+      "turns": 85,
+      "failed_turns": 57,
+      "tokens": 231998,
+      "usage": {
+        "input": 205623,
+        "cached": 20302464,
+        "output": 26375
+      }
+    },
+    {
+      "name": "codex-96",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_iclvzVqKjY",
+      "session_id": "01a228d9-0a1c-7b30-9138-9ee37e28e393",
+      "turns": 84,
+      "failed_turns": 54,
+      "tokens": 394350,
+      "usage": {
+        "input": 361592,
+        "cached": 23580032,
+        "output": 32758
+      }
+    },
+    {
+      "name": "codex-97",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_yzdOY8G7gh",
+      "session_id": "01a228d9-0a90-7c00-a316-ea2587fbd828",
+      "turns": 87,
+      "failed_turns": 59,
+      "tokens": 252893,
+      "usage": {
+        "input": 223291,
+        "cached": 22260608,
+        "output": 29602
+      }
+    },
+    {
+      "name": "codex-98",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_GloLU9Et98",
+      "session_id": "01a228d9-08dd-7e50-99b8-448ed443aff9",
+      "turns": 80,
+      "failed_turns": 53,
+      "tokens": 258461,
+      "usage": {
+        "input": 228375,
+        "cached": 27335680,
+        "output": 30086
+      }
+    },
+    {
+      "name": "codex-99",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ySQPdghLlK",
+      "session_id": "01a228d9-063e-7dd2-8939-be842611f489",
+      "turns": 81,
+      "failed_turns": 58,
+      "tokens": 294354,
+      "usage": {
+        "input": 267124,
+        "cached": 28514688,
+        "output": 27230
+      }
+    },
+    {
+      "name": "codex-100",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_0q0KLM2RrL",
+      "session_id": "01a228d9-0a52-7f52-b8f8-a15bd79df2fe",
+      "turns": 86,
+      "failed_turns": 60,
+      "tokens": 255894,
+      "usage": {
+        "input": 227554,
+        "cached": 23827968,
+        "output": 28340
+      }
+    },
+    {
+      "name": "codex-101",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_bSIib6mA3u",
+      "session_id": "01a228d9-0a95-79f0-abe0-989170b26c90",
+      "turns": 81,
+      "failed_turns": 55,
+      "tokens": 235690,
+      "usage": {
+        "input": 207596,
+        "cached": 19208064,
+        "output": 28094
+      }
+    },
+    {
+      "name": "codex-102",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_06WOdR7faR",
+      "session_id": "01a228d9-0740-7ca1-b724-1e915bb704d9",
+      "turns": 85,
+      "failed_turns": 59,
+      "tokens": 406843,
+      "usage": {
+        "input": 375153,
+        "cached": 28580992,
+        "output": 31690
+      }
+    },
+    {
+      "name": "codex-103",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_wN4rJb1GsD",
+      "session_id": "01a228d9-0d4f-7ee2-b5b9-b7a32ff6def5",
+      "turns": 83,
+      "failed_turns": 58,
+      "tokens": 284205,
+      "usage": {
+        "input": 259056,
+        "cached": 23433088,
+        "output": 25149
+      }
+    },
+    {
+      "name": "codex-104",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_8jSuVgXL9H",
+      "session_id": "01a228d9-0981-7d82-9441-d0ffa11139cd",
+      "turns": 87,
+      "failed_turns": 60,
+      "tokens": 322982,
+      "usage": {
+        "input": 284979,
+        "cached": 34049664,
+        "output": 38003
+      }
+    },
+    {
+      "name": "codex-105",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_RuGI2feBER",
+      "session_id": "01a228d9-0a74-7f80-9d65-430d767d0f7e",
+      "turns": 89,
+      "failed_turns": 57,
+      "tokens": 271274,
+      "usage": {
+        "input": 243811,
+        "cached": 24640256,
+        "output": 27463
+      }
+    },
+    {
+      "name": "codex-106",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_2k65PqpHuH",
+      "session_id": "01a228d9-09c0-7a01-8228-ee972e9d2e28",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 24373,
+      "usage": {
+        "input": 22261,
+        "cached": 164608,
+        "output": 2112
+      }
+    },
+    {
+      "name": "codex-107",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_p5S3TSdfw4",
+      "session_id": "01a228d9-0798-7642-8eb6-422f79bc6adf",
+      "turns": 87,
+      "failed_turns": 59,
+      "tokens": 357985,
+      "usage": {
+        "input": 321543,
+        "cached": 37845632,
+        "output": 36442
+      }
+    },
+    {
+      "name": "codex-108",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_bc4TWS5HFi",
+      "session_id": "01a228d9-07ab-7db0-bacd-5920ea1720ac",
+      "turns": 84,
+      "failed_turns": 56,
+      "tokens": 278449,
+      "usage": {
+        "input": 250322,
+        "cached": 25133312,
+        "output": 28127
+      }
+    },
+    {
+      "name": "codex-109",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ZLLl4ebdag",
+      "session_id": "01a228d9-0a90-7c30-8a79-c281693fe39b",
+      "turns": 84,
+      "failed_turns": 57,
+      "tokens": 281767,
+      "usage": {
+        "input": 249434,
+        "cached": 27712768,
+        "output": 32333
+      }
+    },
+    {
+      "name": "codex-110",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_Wih5f2Soqr",
+      "session_id": "01a228d9-09b8-7892-9597-15cad74e529c",
+      "turns": 83,
+      "failed_turns": 59,
+      "tokens": 227972,
+      "usage": {
+        "input": 200366,
+        "cached": 20165632,
+        "output": 27606
+      }
+    },
+    {
+      "name": "codex-111",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_zgV6EuPB7R",
+      "session_id": "01a228d9-0a95-7fa1-b2e8-51f336ca415d",
+      "turns": 83,
+      "failed_turns": 60,
+      "tokens": 262434,
+      "usage": {
+        "input": 237607,
+        "cached": 19237248,
+        "output": 24827
+      }
+    },
+    {
+      "name": "codex-112",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_cT2S7rVhkr",
+      "session_id": "01a228d9-0a06-7a80-91dc-ab02377e6129",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 47957,
+      "usage": {
+        "input": 45201,
+        "cached": 291712,
+        "output": 2756
+      }
+    },
+    {
+      "name": "codex-113",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_Na2tDOmkzc",
+      "session_id": "01a228d9-0ae8-7e93-86b5-78d37529e8e2",
+      "turns": 73,
+      "failed_turns": 51,
+      "tokens": 385682,
+      "usage": {
+        "input": 346836,
+        "cached": 31059584,
+        "output": 38846
+      }
+    },
+    {
+      "name": "codex-114",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_bIRqpQ0RZz",
+      "session_id": "01a228d9-0953-74a2-bc65-9da93911be48",
+      "turns": 78,
+      "failed_turns": 57,
+      "tokens": 254815,
+      "usage": {
+        "input": 224035,
+        "cached": 23909376,
+        "output": 30780
+      }
+    },
+    {
+      "name": "codex-115",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_gdt6kvWWnQ",
+      "session_id": "01a228d9-091d-7870-82d7-115771440fda",
+      "turns": 90,
+      "failed_turns": 65,
+      "tokens": 226300,
+      "usage": {
+        "input": 200193,
+        "cached": 20054656,
+        "output": 26107
+      }
+    },
+    {
+      "name": "codex-116",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_ZWTchpgoBO",
+      "session_id": "01a228d9-0a42-7c10-a85d-43501e636e07",
+      "turns": 90,
+      "failed_turns": 60,
+      "tokens": 285736,
+      "usage": {
+        "input": 255271,
+        "cached": 26115712,
+        "output": 30465
+      }
+    },
+    {
+      "name": "codex-117",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_6hqz8fMbpc",
+      "session_id": "01a228d9-086a-7f51-b13d-0ebf54e9b462",
+      "turns": 87,
+      "failed_turns": 63,
+      "tokens": 290891,
+      "usage": {
+        "input": 261979,
+        "cached": 23336192,
+        "output": 28912
+      }
+    },
+    {
+      "name": "codex-118",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_OitsCc2K1L",
+      "session_id": "01a228d9-0a5b-7173-a40b-0e3c8a8d6612",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 20330,
+      "usage": {
+        "input": 18387,
+        "cached": 197888,
+        "output": 1943
+      }
+    },
+    {
+      "name": "codex-119",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_EuCjb60hF5",
+      "session_id": "01a228d9-09d0-7182-a813-b531a3cb8984",
+      "turns": 86,
+      "failed_turns": 58,
+      "tokens": 402510,
+      "usage": {
+        "input": 370292,
+        "cached": 23859072,
+        "output": 32218
+      }
+    },
+    {
+      "name": "codex-120",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_A1oOlEQeTk",
+      "session_id": "01a228d9-083b-7471-8371-04ca96035a5b",
+      "turns": 83,
+      "failed_turns": 55,
+      "tokens": 371811,
+      "usage": {
+        "input": 339715,
+        "cached": 28571648,
+        "output": 32096
+      }
+    },
+    {
+      "name": "codex-121",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_pevSatRamn",
+      "session_id": "01a228d9-0ab7-7c53-a13f-2725000681b7",
+      "turns": 78,
+      "failed_turns": 52,
+      "tokens": 339026,
+      "usage": {
+        "input": 310454,
+        "cached": 32812672,
+        "output": 28572
+      }
+    },
+    {
+      "name": "codex-122",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_MOPA6x6nhY",
+      "session_id": "01a228d9-0a91-7df1-89e1-597cbae3bdac",
+      "turns": 88,
+      "failed_turns": 53,
+      "tokens": 302038,
+      "usage": {
+        "input": 260750,
+        "cached": 33090688,
+        "output": 41288
+      }
+    },
+    {
+      "name": "codex-123",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_jOS6L2XKKG",
+      "session_id": "01a228d9-09f2-76f3-868b-634dfc9ba400",
+      "turns": 89,
+      "failed_turns": 60,
+      "tokens": 277683,
+      "usage": {
+        "input": 242698,
+        "cached": 26188544,
+        "output": 34985
+      }
+    },
+    {
+      "name": "codex-124",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_wpXwKGh1WM",
+      "session_id": "01a228d9-0a5c-76a1-928a-fd96c656afc0",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 34375,
+      "usage": {
+        "input": 31960,
+        "cached": 329984,
+        "output": 2415
+      }
+    },
+    {
+      "name": "codex-125",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_eVS0wDaiVh",
+      "session_id": "01a228d9-0b78-7402-ba28-0ae35c00ca32",
+      "turns": 86,
+      "failed_turns": 54,
+      "tokens": 454764,
+      "usage": {
+        "input": 423915,
+        "cached": 29072640,
+        "output": 30849
+      }
+    },
+    {
+      "name": "codex-126",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_pmM9dwNDkg",
+      "session_id": "01a228d9-0a5e-7bc3-8a66-d90dbe76974d",
+      "turns": 2,
+      "failed_turns": 1,
+      "tokens": 35464,
+      "usage": {
+        "input": 32365,
+        "cached": 441856,
+        "output": 3099
+      }
+    },
+    {
+      "name": "codex-127",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_QeIjw1V63J",
+      "session_id": "01a228d9-0b39-7fd1-8aad-30a62ed8f740",
+      "turns": 1,
+      "failed_turns": 1,
+      "tokens": 17604,
+      "usage": {
+        "input": 15828,
+        "cached": 117504,
+        "output": 1776
+      }
+    },
+    {
+      "name": "codex-128",
+      "driver": "codex",
+      "model": "gpt-6.2-sol",
+      "member_id": "i_x4aPdDh4x2",
+      "session_id": "01a228d9-0935-72e3-a1a1-17cdcdb81317",
+      "turns": 83,
+      "failed_turns": 55,
+      "tokens": 318730,
+      "usage": {
+        "input": 291927,
+        "cached": 26204672,
+        "output": 26803
+      }
+    }
+  ]
+}

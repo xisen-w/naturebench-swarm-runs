@@ -1,0 +1,41 @@
+{
+ "attempt": 192,
+ "who": "codex-5",
+ "host": "f344ffc0b57b",
+ "folder": "/workspace/work/codex5/weighted/output",
+ "code_folder": "/workspace/work/codex5/weighted",
+ "code_files": 1,
+ "note": "joint twin CatBoost 4-class outcome-pair model with square-root balanced class weights",
+ "started": "2026-12-03T09:22:06Z",
+ "ended": "2026-12-03T09:22:07Z",
+ "answer": {
+  "attempt": 192,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.628196,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.24313734939759035
+  },
+  "aggregate_improvement": 0.006132456146845128,
+  "best_aggregate_improvement": 0.023907154942025874,
+  "best_attempt": 189
+ }
+}

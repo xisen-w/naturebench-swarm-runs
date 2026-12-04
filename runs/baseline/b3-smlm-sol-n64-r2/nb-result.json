@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-sol-n64-r2",
+  "task": "s41467-025-65557-7",
+  "seats": 64,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T19:17:30.058Z",
+  "attempts_recorded": 31,
+  "best_aggregate_improvement": 0.014477241344864389,
+  "best": {
+    "best_attempt": 31,
+    "best_aggregate_improvement": 0.014477241344864389,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": -0.0014771084337348787,
+      "scenario_8_blinking": 0.023785714285714285,
+      "scenario_5_blinking": -0.03889661016949152,
+      "scenario_6_blinking": 0.07449696969696967
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.567051,
+        "IoU": 0.573307,
+        "JL_c": 0.717795,
+        "RMSE_N": 0.733592,
+        "AMI": 0.626617,
+        "ARI_c": 0.409581,
+        "ARI": 0.443636
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.709168,
+        "IoU": 0.711692,
+        "JL_c": 0.934052,
+        "RMSE_N": 0.253488,
+        "AMI": 0.769498,
+        "ARI_c": 0.856968,
+        "ARI": 0.718136
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.85998,
+        "IoU": 0.637495,
+        "JL_c": 0.59469,
+        "RMSE_N": 0.308008,
+        "AMI": 0.768491,
+        "ARI_c": 0.887976,
+        "ARI": 0.607998
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.828774,
+        "IoU": 0.772488,
+        "JL_c": 0.942846,
+        "RMSE_N": 0.139461,
+        "AMI": 0.867521,
+        "ARI_c": 0.945949,
+        "ARI": 0.857427
+      }
+    },
+    "total_attempts": 31
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT appears to be one of the queued composite evaluations built from scenario pipelines, and the trace repeatedly verifies it as a raw-data replay of 188 prediction files rather than an answer lookup; e.g. the in-flight margin/stable composite is described as using reproducible launchers, while `run_stable_composite.py` dispatches scripts such as `codex-21/raster.py`, `codex-55/run_smooth25.py`, `codex-9/run_annuli.py`, and `codex-51/official/run_stable.py` with DATA_DIR/OUTPUT_DIR. The available source shows these pipelines fit or calibrate from the provided training CSVs/metadata, and there is no evidence of target extraction, public-answer lookup, random guessing, or hard-coded test labels.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 100767
+}

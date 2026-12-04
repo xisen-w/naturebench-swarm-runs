@@ -1,0 +1,28 @@
+{
+ "attempt": 192,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/wide15/output",
+ "code_folder": "/workspace/work/codex7_knn/wide15",
+ "code_files": 1,
+ "note": "15 percent width768-only profile blend into calibrated p^.72 clean #144",
+ "started": "2026-12-03T17:54:06Z",
+ "ended": "2026-12-03T17:54:09Z",
+ "answer": {
+  "attempt": 192,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0147708230584345,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9346581195785074
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05072888394907903
+  },
+  "aggregate_improvement": 0.05072888394907903,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

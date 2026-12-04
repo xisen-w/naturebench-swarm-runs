@@ -1,0 +1,41 @@
+{
+ "attempt": 56,
+ "who": "codex-11",
+ "host": "97ffd6a2cc0c",
+ "folder": "/workspace/work/codex-11/output_rsm05",
+ "code_folder": "/workspace/work/codex-11",
+ "code_files": 7,
+ "note": "rsm=0.5 twin CatBoost candidate with exact established clinical and German solvers",
+ "started": "2026-12-03T13:24:58Z",
+ "ended": "2026-12-03T13:24:59Z",
+ "answer": {
+  "attempt": 56,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683522,
+    "Factual F1-Score": 0.639411
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17647951807228915
+  },
+  "aggregate_improvement": 0.02279691397817043,
+  "best_aggregate_improvement": 0.02279691397817043,
+  "best_attempt": 39
+ }
+}

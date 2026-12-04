@@ -1,0 +1,39 @@
+{
+ "attempt": 186,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "ccb806205dd1",
+ "folder": "/workspace/codex7/stack_output",
+ "note": "Cross-fitted logistic stack using paired XGB outcome probabilities, C=1",
+ "started": "2026-12-03T13:33:08Z",
+ "ended": "2026-12-03T13:33:10Z",
+ "answer": {
+  "attempt": 186,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683363,
+    "Factual F1-Score": 0.642978
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1766710843373493
+  },
+  "aggregate_improvement": 0.022749022411905392,
+  "best_aggregate_improvement": 0.0236896850625078,
+  "best_attempt": 160
+ }
+}

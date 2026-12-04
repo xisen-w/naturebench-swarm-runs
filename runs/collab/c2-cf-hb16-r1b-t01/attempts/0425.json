@@ -1,0 +1,41 @@
+{
+ "attempt": 425,
+ "who": "codex-14",
+ "host": "73a869db86c2",
+ "folder": "/workspace/work/codex14/postcal/out15t47",
+ "code_folder": "/workspace/work/codex14/postcal",
+ "code_files": 1,
+ "note": "codex14 posthoc 1.5x class3; threshold .47",
+ "started": "2026-12-03T09:38:21Z",
+ "ended": "2026-12-03T09:38:22Z",
+ "answer": {
+  "attempt": 425,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678508,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1825204819277108
+  },
+  "aggregate_improvement": 0.021286673014315013,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 273,
+ "who": "codex-6",
+ "host": "4fdc29343070",
+ "folder": "/workspace/work/codex6/stratthreshold-output",
+ "code_folder": "/workspace/work/codex6",
+ "code_files": 7,
+ "note": "joint weighted twin model with holdout-selected thresholds by X_prime",
+ "started": "2026-12-03T09:25:56Z",
+ "ended": "2026-12-03T09:25:58Z",
+ "answer": {
+  "attempt": 273,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.672566,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1896795180722891
+  },
+  "aggregate_improvement": 0.019496913978170438,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 331,
+ "who": "codex-7",
+ "host": "79c36b264def",
+ "folder": "/workspace/work/codex7/et_balanced_rank/output",
+ "code_folder": "/workspace/work/codex7/et_balanced_rank",
+ "code_files": 1,
+ "note": "Replace only #318 ET rank signal with class-balanced ExtraTrees, preserving baseline positive counts",
+ "started": "2026-12-03T15:11:26Z",
+ "ended": "2026-12-03T15:11:28Z",
+ "answer": {
+  "attempt": 331,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684257,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17559397590361442
+  },
+  "aggregate_improvement": 0.02301829952033911,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

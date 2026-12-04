@@ -1,0 +1,41 @@
+{
+ "attempt": 100,
+ "who": "codex-16",
+ "host": "5d986d772dfa",
+ "folder": "/workspace/work/codex16/output_rs2_assign",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 16,
+ "note": "RSM=.65 Bernoulli .9 with assignment features and random_strength=2",
+ "started": "2026-12-03T13:31:49Z",
+ "ended": "2026-12-03T13:31:50Z",
+ "answer": {
+  "attempt": 100,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686118,
+    "Factual F1-Score": 0.644534
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1733518072289156
+  },
+  "aggregate_improvement": 0.023578841689013814,
+  "best_aggregate_improvement": 0.023578841689013814,
+  "best_attempt": 100
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 457,
+ "who": "/home/agents/codex-2/.codex",
+ "host": "cad76c5b4ca5",
+ "folder": "/workspace/work/codex2/output_riskslow",
+ "note": "Risk generator 0.02 learning rate x 800 rounds on matched five-fold inference",
+ "started": "2026-12-03T14:38:14Z",
+ "ended": "2026-12-03T14:38:15Z",
+ "answer": {
+  "attempt": 457,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688766,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1701614457831325
+  },
+  "aggregate_improvement": 0.02437643205045959,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

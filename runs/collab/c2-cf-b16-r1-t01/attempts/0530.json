@@ -1,0 +1,39 @@
+{
+ "attempt": 530,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "0aff7aec7eda",
+ "folder": "/workspace/work/codex10/output_stage_q552",
+ "note": "CF threshold q=.552 on stage-150/300 risk-feature model; otherwise match attempt 517",
+ "started": "2026-12-03T14:49:37Z",
+ "ended": "2026-12-03T14:49:39Z",
+ "answer": {
+  "attempt": 530,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.693984,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16387469879518063
+  },
+  "aggregate_improvement": 0.02594811879744756,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 700,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "0aff7aec7eda",
+ "folder": "/workspace/work/codex10/stage_signed_contrast_q605_output",
+ "note": "signed stage-risk contrast at grouped CV cutoff q=.605",
+ "started": "2026-12-03T15:33:38Z",
+ "ended": "2026-12-03T15:33:40Z",
+ "answer": {
+  "attempt": 700,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.679139,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18176024096385532
+  },
+  "aggregate_improvement": 0.021476733255278886,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 336,
+ "who": "codex-10",
+ "host": "5321cd4f1ce1",
+ "folder": "/workspace/work/codex10/oof_risk_stack/output",
+ "code_folder": "/workspace/work/codex10/oof_risk_stack",
+ "code_files": 1,
+ "note": "OOF factual/CF risk features stacked into a 10% rank component under #318",
+ "started": "2026-12-03T15:19:11Z",
+ "ended": "2026-12-03T15:19:13Z",
+ "answer": {
+  "attempt": 336,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687775,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17135542168674692
+  },
+  "aggregate_improvement": 0.024077938074555987,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

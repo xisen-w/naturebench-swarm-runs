@@ -1,0 +1,41 @@
+{
+ "attempt": 83,
+ "who": "codex-3",
+ "host": "7c438df30d12",
+ "folder": "/workspace/work/codex3/repro73",
+ "code_folder": "/workspace",
+ "code_files": 824,
+ "note": "Reproduce best #73 pipeline with assignment features and rsm=.65",
+ "started": "2026-12-03T13:29:48Z",
+ "ended": "2026-12-03T13:29:50Z",
+ "answer": {
+  "attempt": 83,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684764,
+    "Factual F1-Score": 0.635997
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1749831325301204
+  },
+  "aggregate_improvement": 0.023171010363712614,
+  "best_aggregate_improvement": 0.023171010363712614,
+  "best_attempt": 73
+ }
+}

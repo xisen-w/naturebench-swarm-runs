@@ -1,0 +1,39 @@
+{
+ "attempt": 663,
+ "who": "/home/agents/codex-9/.codex",
+ "host": "d2b57881a796",
+ "folder": "/workspace/work/codex9/stage_cf_pw25_q540",
+ "note": "stage-risk CF head scale_pos_weight=2.5, q=.540",
+ "started": "2026-12-03T15:24:50Z",
+ "ended": "2026-12-03T15:24:52Z",
+ "answer": {
+  "attempt": 663,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690975,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16749999999999995
+  },
+  "aggregate_improvement": 0.025041793496242727,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

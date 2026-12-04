@@ -1,0 +1,28 @@
+{
+ "attempt": 27,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/cal",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 1,
+ "note": "apply shrunk split-1 per-framework residual calibration to MLP ensemble",
+ "started": "2026-12-03T17:24:31Z",
+ "ended": "2026-12-03T17:24:34Z",
+ "answer": {
+  "attempt": 27,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0371685253363345,
+    "b_F1": 0.9263954116620257,
+    "E_RMSE": 1.2964180174551425,
+    "Spearman_mean": 0.9331491239632891
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.029776870592764668
+  },
+  "aggregate_improvement": 0.029776870592764668,
+  "best_aggregate_improvement": 0.03519282304370976,
+  "best_attempt": 22
+ }
+}

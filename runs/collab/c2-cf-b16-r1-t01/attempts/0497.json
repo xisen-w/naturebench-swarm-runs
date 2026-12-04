@@ -1,0 +1,39 @@
+{
+ "attempt": 497,
+ "who": "/home/agents/codex-6/.codex",
+ "host": "912e45580ed5",
+ "folder": "/workspace/work/codex6/nativecb_sweep/q_0.54",
+ "note": "Native-categorical CatBoost CF threshold 0.54",
+ "started": "2026-12-03T14:47:31Z",
+ "ended": "2026-12-03T14:47:32Z",
+ "answer": {
+  "attempt": 497,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675886,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18567951807228913
+  },
+  "aggregate_improvement": 0.020496913978170432,
+  "best_aggregate_improvement": 0.026268600725158388,
+  "best_attempt": 493
+ }
+}

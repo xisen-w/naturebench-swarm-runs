@@ -1,0 +1,28 @@
+{
+ "attempt": 291,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/transfer_affine/output",
+ "code_folder": "/workspace/work/codex12/transfer_affine",
+ "code_files": 0,
+ "note": "4-seed 25% branch with affine coefficients transferred from 3-seed OOF map; exploratory postprocess",
+ "started": "2026-12-03T19:27:24Z",
+ "ended": "2026-12-03T19:27:26Z",
+ "answer": {
+  "attempt": 291,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0084957554172322,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9503569217693393
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05659891916068074
+  },
+  "aggregate_improvement": 0.05659891916068074,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

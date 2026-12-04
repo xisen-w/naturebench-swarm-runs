@@ -1,0 +1,28 @@
+{
+ "attempt": 92,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend88_0.0050",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "0.5% RBF addition to CatBoost plus neural ensemble",
+ "started": "2026-12-03T17:32:31Z",
+ "ended": "2026-12-03T17:32:33Z",
+ "answer": {
+  "attempt": 92,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0161943317292637,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2496670816546827,
+    "Spearman_mean": 0.9348191251769523
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.049397257503027404
+  },
+  "aggregate_improvement": 0.049397257503027404,
+  "best_aggregate_improvement": 0.04942841709594161,
+  "best_attempt": 88
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 40,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/raw_six",
+ "code_folder": "/workspace",
+ "code_files": 339,
+ "note": "Six-seed raw-centered masked profile MLP ensemble",
+ "started": "2026-12-03T17:25:56Z",
+ "ended": "2026-12-03T17:25:58Z",
+ "answer": {
+  "attempt": 40,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0307577868062363,
+    "b_F1": 0.9267900464407015,
+    "E_RMSE": 1.2947239835212916,
+    "Spearman_mean": 0.9387639699485286
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03577381963869377
+  },
+  "aggregate_improvement": 0.03577381963869377,
+  "best_aggregate_improvement": 0.03787668144729324,
+  "best_attempt": 38
+ }
+}

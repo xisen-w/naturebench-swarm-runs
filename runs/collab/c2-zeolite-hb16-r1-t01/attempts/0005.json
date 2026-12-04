@@ -1,0 +1,28 @@
+{
+ "attempt": 5,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/output",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 5,
+ "note": "Morgan Tanimoto KNN top-40 similarity squared tuned by five heldout splits",
+ "started": "2026-12-03T17:16:31Z",
+ "ended": "2026-12-03T17:16:35Z",
+ "answer": {
+  "attempt": 5,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 2.0847656383834723,
+    "b_F1": 0.9143324767059566,
+    "E_RMSE": 2.1823818855596664,
+    "Spearman_mean": 0.8932945188214011
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -0.9502017197226121
+  },
+  "aggregate_improvement": -0.9502017197226121,
+  "best_aggregate_improvement": -0.2325734531072099,
+  "best_attempt": 4
+ }
+}

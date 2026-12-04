@@ -1,0 +1,41 @@
+{
+ "attempt": 466,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/temp125_33_output",
+ "code_folder": "/workspace",
+ "code_files": 4397,
+ "note": "Joint class probability temperature 1.25, CF cutoff .33",
+ "started": "2026-12-03T09:47:33Z",
+ "ended": "2026-12-03T09:47:36Z",
+ "answer": {
+  "attempt": 466,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.661342,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.20320240963855418
+  },
+  "aggregate_improvement": 0.01611619108660417,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

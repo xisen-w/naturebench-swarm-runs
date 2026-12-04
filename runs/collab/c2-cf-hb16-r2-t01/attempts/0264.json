@@ -1,0 +1,41 @@
+{
+ "attempt": 264,
+ "who": "codex-4",
+ "host": "be26fcd9be40",
+ "folder": "/workspace/work/codex-4/et_blend30_global/output",
+ "code_folder": "/workspace/work/codex-4/et_blend30_global",
+ "code_files": 1,
+ "note": "30 percent RS3.5 CatBoost/ExtraTrees blend using global CF cutoff .31",
+ "started": "2026-12-03T14:11:43Z",
+ "ended": "2026-12-03T14:11:45Z",
+ "answer": {
+  "attempt": 264,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685364,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17426024096385542
+  },
+  "aggregate_improvement": 0.02335173325527886,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

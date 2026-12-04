@@ -1,0 +1,39 @@
+{
+ "attempt": 382,
+ "who": "/home/agents/codex-8/.codex",
+ "host": "7d3de2a5ed60",
+ "folder": "/workspace/work/codex8/hgb_meta_output",
+ "note": "HGB4 meta-head with OOF-averaged test risk",
+ "started": "2026-12-03T14:27:33Z",
+ "ended": "2026-12-03T14:27:35Z",
+ "answer": {
+  "attempt": 382,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675349,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18632650602409637
+  },
+  "aggregate_improvement": 0.020335166990218624,
+  "best_aggregate_improvement": 0.025293901929977658,
+  "best_attempt": 370
+ }
+}

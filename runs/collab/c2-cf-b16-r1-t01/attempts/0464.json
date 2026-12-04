@@ -1,0 +1,39 @@
+{
+ "attempt": 464,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "6a48f0229b7b",
+ "folder": "/workspace/work/codex16/cf300_output",
+ "note": "CF head 300 rounds, fixed q 0.5985, isolated transfer check",
+ "started": "2026-12-03T14:40:31Z",
+ "ended": "2026-12-03T14:40:33Z",
+ "answer": {
+  "attempt": 464,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690608,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16794216867469874
+  },
+  "aggregate_improvement": 0.02493125132756803,
+  "best_aggregate_improvement": 0.02548576939985718,
+  "best_attempt": 402
+ }
+}

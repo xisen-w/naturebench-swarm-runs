@@ -1,0 +1,41 @@
+{
+ "attempt": 276,
+ "who": "codex-12",
+ "host": "1c88bbc3219e",
+ "folder": "/workspace/work/codex12/iters500/output",
+ "code_folder": "/workspace/work/codex12/iters500",
+ "code_files": 1,
+ "note": "Current 30% ET blend and Uy-quartile CF cutoffs with CatBoost iterations=500",
+ "started": "2026-12-03T14:20:02Z",
+ "ended": "2026-12-03T14:20:04Z",
+ "answer": {
+  "attempt": 276,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684303,
+    "Factual F1-Score": 0.648824
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17553855421686743
+  },
+  "aggregate_improvement": 0.02303215494202586,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

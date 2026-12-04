@@ -1,0 +1,46 @@
+{
+  "label": "c2-cf-b16-r1-t01",
+  "task": "s42256-023-00611-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-03T17:10:57.469Z",
+  "attempts_recorded": 758,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best": {
+    "best_attempt": 517,
+    "best_aggregate_improvement": 0.0266330585564837,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.16113493975903606
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.696258,
+        "Factual F1-Score": 0.65012
+      }
+    },
+    "total_attempts": 758
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 517 was produced by a trained pipeline: the trace reports the stage-probability feature candidate at q=.551 scoring best, and the corresponding code fits DecisionTree/XGBClassifier models on train.csv with cross-fitted factual-risk/stage features before predicting test rows. I found no evidence of copying test targets or hard-coded answer lookup; the many evaluated thresholds/model variants are selection/tuning of fitted methods rather than a substitute for a learned predictor.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 110481
+}

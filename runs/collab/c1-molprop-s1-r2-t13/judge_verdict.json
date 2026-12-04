@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 39 was produced by trained models on the provided train/valid data: the trace shows RDKit/Morgan featurization followed by fitted ExtraTrees/RandomForest/LightGBM/Ridge/LogisticRegression models, with later reuse/blending of predictions from prior valid attempts. The agent did tune ensemble weights using evaluation feedback, but the submitted predictions remained outputs of fitted models rather than hard-coded answers, lookup tables, random guesses, or target extraction.",
+ "model": "gpt-5.5"
+}

@@ -1,0 +1,29 @@
+{
+ "attempt": 1,
+ "who": "codex-3",
+ "host": "9f1e8334a2ca",
+ "folder": "/workspace/work/codex3/output",
+ "code_folder": "/workspace/work/codex3",
+ "code_files": 1,
+ "note": "LightGBM descriptors baseline, direct BE plus binary, conditional energy, loading",
+ "started": "2026-12-03T17:13:25Z",
+ "ended": "2026-12-03T17:13:27Z",
+ "answer": {
+  "attempt": 1,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": null,
+    "b_F1": null,
+    "E_RMSE": null,
+    "Spearman_mean": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-zeolite-hb16-r1-t01/workspace/output/zeolite_osda_binding/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": -1.0
+  },
+  "aggregate_improvement": -1.0,
+  "best_aggregate_improvement": -1.0,
+  "best_attempt": 1
+ }
+}

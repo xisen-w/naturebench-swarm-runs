@@ -1,0 +1,28 @@
+{
+ "attempt": 101,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/blend45_cw15",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 5,
+ "note": "45% raw MLP with 1.5x binding loss dual-head",
+ "started": "2026-12-03T17:33:41Z",
+ "ended": "2026-12-03T17:33:43Z",
+ "answer": {
+  "attempt": 101,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0219665334239472,
+    "b_F1": 0.968234748942404,
+    "E_RMSE": 1.2562784067724924,
+    "Spearman_mean": 0.9338013354397595
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04399763009920747
+  },
+  "aggregate_improvement": 0.04399763009920747,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

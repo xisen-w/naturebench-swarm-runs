@@ -1,0 +1,28 @@
+{
+ "attempt": 312,
+ "who": "codex-4",
+ "host": "7506f3d5012f",
+ "folder": "/workspace/work/codex4/postaffine307/output",
+ "code_folder": "/workspace/work/codex4/postaffine307",
+ "code_files": 1,
+ "note": "Cached #307 post-blend affine transfer using OOF map 1.00305/.02521; preserve auxiliary predictions",
+ "started": "2026-12-03T20:35:13Z",
+ "ended": "2026-12-03T20:35:16Z",
+ "answer": {
+  "attempt": 312,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073482418004407,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9557751088728614
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05767236501361952
+  },
+  "aggregate_improvement": 0.05767236501361952,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

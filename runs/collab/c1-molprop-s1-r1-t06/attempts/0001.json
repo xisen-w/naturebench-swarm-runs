@@ -1,0 +1,71 @@
+{
+ "attempt": 1,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "bfc6710e7695",
+ "folder": "/workspace/work/quick",
+ "note": "First complete baseline: Morgan fingerprints with fast LightGBM for large sets and compact models for remaining tasks",
+ "started": "2026-12-02T12:55:24Z",
+ "ended": "2026-12-02T12:55:27Z",
+ "answer": {
+  "attempt": 1,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 86.4312
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.7631
+   },
+   "clintox": {
+    "ROC-AUC (%)": 80.002
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.641
+   },
+   "muv": {
+    "ROC-AUC (%)": 74.923
+   },
+   "sider": {
+    "ROC-AUC (%)": 65.058
+   },
+   "tox21": {
+    "ROC-AUC (%)": 75.5505
+   },
+   "esol": {
+    "RMSE": 0.91057
+   },
+   "freesolv": {
+    "RMSE": 2.758885
+   },
+   "lipo": {
+    "RMSE": 0.735935
+   },
+   "qm7": {
+    "MAE": 99.91224
+   },
+   "qm8": {
+    "MAE": 0.02986
+   },
+   "qm9": {
+    "MAE": 19.645483
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.03854483695652174,
+   "tox21": -0.05325187969924809,
+   "clintox": -0.1416094420600859,
+   "hiv": -0.04556662515566615,
+   "bace": -0.02886292134831456,
+   "sider": -0.027533632286995496,
+   "muv": -0.10805952380952379,
+   "freesolv": -0.25403863636363616,
+   "esol": 0.17966666666666675,
+   "lipo": -0.13220769230769228,
+   "qm7": -0.1994266506602641,
+   "qm8": -0.7160919540229886,
+   "qm9": -7.334952481968603
+  },
+  "aggregate_improvement": -0.684652277690221,
+  "best_aggregate_improvement": -0.684652277690221,
+  "best_attempt": 1
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 519,
+ "who": "codex-8",
+ "host": "ac292d588852",
+ "folder": "/workspace/codex8/iterations_output",
+ "code_folder": "/workspace/codex8",
+ "code_files": 22,
+ "note": "Twin weighted joint CatBoost 1000 iterations, depth 5, cutoff .38 from grouped holdout",
+ "started": "2026-12-03T10:05:11Z",
+ "ended": "2026-12-03T10:05:12Z",
+ "answer": {
+  "attempt": 519,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.678119,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18298915662650594
+  },
+  "aggregate_improvement": 0.02116950433961623,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

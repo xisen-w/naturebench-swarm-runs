@@ -1,0 +1,39 @@
+{
+ "attempt": 225,
+ "who": "/home/agents/codex-12/.codex",
+ "host": "e3807964e82e",
+ "folder": "/workspace/codex12/cat_meta_q0.64",
+ "note": "CatBoost meta-head test threshold 0.64, trained OOF factual-risk feature",
+ "started": "2026-12-03T13:41:54Z",
+ "ended": "2026-12-03T13:41:55Z",
+ "answer": {
+  "attempt": 225,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.669216,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19371566265060233
+  },
+  "aggregate_improvement": 0.018487877833592133,
+  "best_aggregate_improvement": 0.024114986267327068,
+  "best_attempt": 196
+ }
+}

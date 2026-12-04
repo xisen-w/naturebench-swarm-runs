@@ -1,0 +1,28 @@
+{
+ "attempt": 31,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/blend_0.05",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "5% RBF BE blend into best MLP; KRR binary prediction",
+ "started": "2026-12-03T17:24:58Z",
+ "ended": "2026-12-03T17:25:01Z",
+ "answer": {
+  "attempt": 31,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0308224259812981,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.295127174583788,
+    "Spearman_mean": 0.9341032920965492
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03571335268353771
+  },
+  "aggregate_improvement": 0.03571335268353771,
+  "best_aggregate_improvement": 0.03571335268353771,
+  "best_attempt": 31
+ }
+}

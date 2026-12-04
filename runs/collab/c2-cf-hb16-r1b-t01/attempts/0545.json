@@ -1,0 +1,41 @@
+{
+ "attempt": 545,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/pseudo_output",
+ "code_folder": "/workspace/codex13",
+ "code_files": 38,
+ "note": "Transductive weighted pseudo-labeling: .85 confidence, .2 pseudo weight, CF threshold .36",
+ "started": "2026-12-03T10:12:02Z",
+ "ended": "2026-12-03T10:12:03Z",
+ "answer": {
+  "attempt": 545,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673778,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1882192771084337
+  },
+  "aggregate_improvement": 0.01986197421913429,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

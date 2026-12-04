@@ -1,0 +1,39 @@
+{
+ "attempt": 279,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "44f5f851db96",
+ "folder": "/workspace/work/codex7/output_etleaves256",
+ "note": "CF-only ET with max_leaf_nodes=256",
+ "started": "2026-12-03T17:50:05Z",
+ "ended": "2026-12-03T17:50:06Z",
+ "answer": {
+  "attempt": 279,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.690497,
+    "Factual F1-Score": 0.649153
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.16807590361445776
+  },
+  "aggregate_improvement": 0.024897817592628275,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

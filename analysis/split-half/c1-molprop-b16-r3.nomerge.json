@@ -1,0 +1,77 @@
+{
+ "arm": "c1-molprop-b16-r3",
+ "runs": [
+  "c1-molprop-b16-r3-t01"
+ ],
+ "attempts_with_files": 16,
+ "excluded": 3,
+ "exclude": {
+  "who": [
+   "environment-merge"
+  ],
+  "note": "merg"
+ },
+ "unique_predictions_per_unit": {
+  "bace": 1,
+  "bbbp": 1,
+  "clintox": 1,
+  "hiv": 1,
+  "muv": 2,
+  "sider": 1,
+  "tox21": 1,
+  "esol": 2,
+  "freesolv": 2,
+  "lipo": 2,
+  "qm7": 1,
+  "qm8": 2,
+  "qm9": 8
+ },
+ "best_single_full": 0.0853,
+ "merged_full": 0.0853,
+ "single_half": 0.0845,
+ "merged_half": 0.0842,
+ "merge_gain_half": -0.0003,
+ "merge_gain_half_sd": 0.0016,
+ "splits": 40,
+ "unit_owner_share": {
+  "bace": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "bbbp": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "clintox": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "hiv": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "muv": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "sider": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "tox21": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "esol": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "freesolv": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "lipo": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "qm7": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "qm8": {
+   "c1-molprop-b16-r3-t01": 1.0
+  },
+  "qm9": {
+   "c1-molprop-b16-r3-t01": 1.0
+  }
+ }
+}

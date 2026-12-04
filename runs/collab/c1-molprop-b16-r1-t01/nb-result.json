@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-b16-r1-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T20:12:04.267Z",
+  "attempts_recorded": 31,
+  "best_aggregate_improvement": 0.08451283108407821,
+  "best": {
+    "best_attempt": 31,
+    "best_aggregate_improvement": 0.08451283108407821,
+    "best_per_instance_improvement": {
+      "bbbp": 0.03378125,
+      "tox21": -0.015819548872180445,
+      "clintox": -0.005311158798283311,
+      "hiv": -0.05121917808219174,
+      "bace": -0.029270786516853855,
+      "sider": 0.013511210762331733,
+      "muv": -0.09199166666666667,
+      "freesolv": 0.05611818181818187,
+      "esol": 0.30657927927927936,
+      "lipo": -0.06971846153846145,
+      "qm7": 0.30706771908763497,
+      "qm8": 0.011436781609195276,
+      "qm9": 0.633503182011031
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 86.3949
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 76.0863
+      },
+      "clintox": {
+        "ROC-AUC (%)": 92.705
+      },
+      "hiv": {
+        "ROC-AUC (%)": 76.1871
+      },
+      "muv": {
+        "ROC-AUC (%)": 76.2727
+      },
+      "sider": {
+        "ROC-AUC (%)": 67.8039
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.5376
+      },
+      "esol": {
+        "RMSE": 0.769697
+      },
+      "freesolv": {
+        "RMSE": 2.07654
+      },
+      "lipo": {
+        "RMSE": 0.695317
+      },
+      "qm7": {
+        "MAE": 57.721259
+      },
+      "qm8": {
+        "MAE": 0.017201
+      },
+      "qm9": {
+        "MAE": 0.863833
+      }
+    },
+    "total_attempts": 31
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 31 was made by merging previously evaluated attempt-26 outputs with a newly generated Lipo output; the trace shows the Lipo replacement was produced by running an isolated `run.py` that fit LightGBM and CatBoost on train/validation data and selected the blend by validation RMSE (`lipo exp lgb...`, `lgbcatmix...`, then `finished lipo`). The archived attempt-26 outputs were repeatedly audited as reproducing trained model paths in `run.py`, and there is no evidence of test-target extraction, hard-coded answers, or random/trivial predictions.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 21113
+}

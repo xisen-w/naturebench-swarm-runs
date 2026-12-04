@@ -1,0 +1,39 @@
+{
+ "attempt": 756,
+ "who": "/home/agents/codex-5/.codex",
+ "host": "73a9087156e2",
+ "folder": "/workspace/work/codex5/stage_dart_q51_output",
+ "note": "DART CF calibration follow-up q=.51",
+ "started": "2026-12-03T16:21:38Z",
+ "ended": "2026-12-03T16:21:39Z",
+ "answer": {
+  "attempt": 756,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.665597,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1980759036144578
+  },
+  "aggregate_improvement": 0.01739781759262827,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

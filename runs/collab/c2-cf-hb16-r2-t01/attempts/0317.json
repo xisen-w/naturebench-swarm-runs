@@ -1,0 +1,41 @@
+{
+ "attempt": 317,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/l2_10_blend/output",
+ "code_folder": "/workspace/work/codex9/l2_10_blend/code",
+ "code_files": 1,
+ "note": "Current CatBoost/ExtraTrees blend with L2 leaf regularization 10",
+ "started": "2026-12-03T14:49:34Z",
+ "ended": "2026-12-03T14:49:36Z",
+ "answer": {
+  "attempt": 317,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681261,
+    "Factual F1-Score": 0.645004
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17920361445783128
+  },
+  "aggregate_improvement": 0.022115889881784895,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

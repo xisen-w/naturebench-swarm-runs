@@ -1,0 +1,28 @@
+{
+ "attempt": 99,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/lgbcat_0.10",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 14,
+ "note": "10% static CatBoost blended into current best LightGBM/MLP model",
+ "started": "2026-12-03T17:33:14Z",
+ "ended": "2026-12-03T17:33:16Z",
+ "answer": {
+  "attempt": 99,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 0.9747923404697973,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9369372893934567
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.08812690320879571
+  },
+  "aggregate_improvement": 0.08812690320879571,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

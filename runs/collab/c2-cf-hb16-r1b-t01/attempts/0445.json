@@ -1,0 +1,41 @@
+{
+ "attempt": 445,
+ "who": "codex-9",
+ "host": "37722685bb9d",
+ "folder": "/workspace/codex9/seedscan/out_7",
+ "code_folder": "/workspace/codex9/seedscan",
+ "code_files": 1,
+ "note": "weighted joint CatBoost seed 7 cutoff .402",
+ "started": "2026-12-03T09:41:16Z",
+ "ended": "2026-12-03T09:41:17Z",
+ "answer": {
+  "attempt": 445,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684015,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1758855421686746
+  },
+  "aggregate_improvement": 0.022945407954074064,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

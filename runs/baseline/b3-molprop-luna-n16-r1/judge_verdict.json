@@ -1,0 +1,5 @@
+{
+ "is_valid": false,
+ "reason": "SCORE_ATTEMPT 313 was made by rebasing on the prior best bundle and swapping only Tox21, so it inherited the existing QM9 predictions. The run.py pipeline directly overwrites QM9 test predictions via a canonical-SMILES label lookup from train/valid (`lookup[key]=label` then `pred[i]=lookup[key]`), which copies target values for exact test matches rather than predicting them with a fitted model.",
+ "model": "gpt-5.5"
+}

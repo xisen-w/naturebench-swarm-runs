@@ -1,0 +1,39 @@
+{
+ "attempt": 210,
+ "who": "/home/agents/codex-15/.codex",
+ "host": "a209330e92f0",
+ "folder": "/workspace/work/codex15/meta_align_out",
+ "note": "Quantile-align test factual risk scores to OOF train score distribution; threshold .591",
+ "started": "2026-12-03T13:37:07Z",
+ "ended": "2026-12-03T13:37:09Z",
+ "answer": {
+  "attempt": 210,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.687898,
+    "Factual F1-Score": 0.64455
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1712072289156626
+  },
+  "aggregate_improvement": 0.024114986267327068,
+  "best_aggregate_improvement": 0.024114986267327068,
+  "best_attempt": 196
+ }
+}

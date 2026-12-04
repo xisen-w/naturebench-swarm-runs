@@ -1,0 +1,28 @@
+{
+ "attempt": 95,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/blend35",
+ "code_folder": "/workspace/work/codex6",
+ "code_files": 3,
+ "note": "35 percent LightGBM pair regression blend into current best model",
+ "started": "2026-12-03T17:32:55Z",
+ "ended": "2026-12-03T17:32:58Z",
+ "answer": {
+  "attempt": 95,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 0.9516124812902549,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.2579816990355421,
+    "Spearman_mean": 0.9375768035194888
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.10981058812885414
+  },
+  "aggregate_improvement": 0.10981058812885414,
+  "best_aggregate_improvement": 0.10981058812885414,
+  "best_attempt": 95
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 220,
+ "who": "codex-7",
+ "host": "cdea0193643d",
+ "folder": "/workspace/work/codex7_knn/cat17_on218",
+ "code_folder": "/workspace/work/codex7_knn",
+ "code_files": 31,
+ "note": "transfer five-seed CatBoost correction from cached candidate onto self-contained #218",
+ "started": "2026-12-03T18:05:21Z",
+ "ended": "2026-12-03T18:05:25Z",
+ "answer": {
+  "attempt": 220,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0144753419923849,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9345235553718243
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.0510052928041301
+  },
+  "aggregate_improvement": 0.0510052928041301,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

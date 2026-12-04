@@ -1,0 +1,28 @@
+{
+ "attempt": 179,
+ "who": "codex-1",
+ "host": "1e9ce241a80f",
+ "folder": "/workspace/work/codex1/safelgbmblend_0.10",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 20,
+ "note": "10% safe LightGBM descriptors blend into clean MLP/CatBoost model",
+ "started": "2026-12-03T17:50:01Z",
+ "ended": "2026-12-03T17:50:04Z",
+ "answer": {
+  "attempt": 179,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0236185661177841,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.934077888463468
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.042452230011427346
+  },
+  "aggregate_improvement": 0.042452230011427346,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

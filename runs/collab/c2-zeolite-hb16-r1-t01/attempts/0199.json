@@ -1,0 +1,28 @@
+{
+ "attempt": 199,
+ "who": "codex-5",
+ "host": "e8461ec0e28f",
+ "folder": "/workspace/work/codex5/cb175_width20",
+ "code_folder": "/workspace/work/codex5",
+ "code_files": 6,
+ "note": "17.5% CatBoost and 20% width profile blend on clean p^.72 base",
+ "started": "2026-12-03T17:55:16Z",
+ "ended": "2026-12-03T17:55:19Z",
+ "answer": {
+  "attempt": 199,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.014868818971746,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9346423733643971
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05063721330987266
+  },
+  "aggregate_improvement": 0.05063721330987266,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 165,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/threshold160_0425",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 3,
+ "note": "Apply p>=.425 classification threshold to #160 while preserving BE predictions",
+ "started": "2026-12-03T17:47:55Z",
+ "ended": "2026-12-03T17:47:59Z",
+ "answer": {
+  "attempt": 165,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0154090061799992,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3010416925554873,
+    "Spearman_mean": 0.9343427955438505
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050131893189897817
+  },
+  "aggregate_improvement": 0.050131893189897817,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

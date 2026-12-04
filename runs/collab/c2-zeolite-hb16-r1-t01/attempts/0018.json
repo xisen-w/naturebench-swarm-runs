@@ -1,0 +1,28 @@
+{
+ "attempt": 18,
+ "who": "codex-12",
+ "host": "ba79760f4691",
+ "folder": "/workspace/work/codex12/output",
+ "code_folder": "/workspace/work/codex12",
+ "code_files": 4,
+ "note": "Four-seed MLP molecule-profile ensemble; held-out seed ensemble RMSE .963",
+ "started": "2026-12-03T17:21:49Z",
+ "ended": "2026-12-03T17:21:52Z",
+ "answer": {
+  "attempt": 18,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0337733237214006,
+    "b_F1": 0.9218293153858884,
+    "E_RMSE": 1.2978789805414543,
+    "Spearman_mean": 0.9374229858530796
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.03295292448886747
+  },
+  "aggregate_improvement": 0.03295292448886747,
+  "best_aggregate_improvement": 0.03340096893643725,
+  "best_attempt": 13
+ }
+}

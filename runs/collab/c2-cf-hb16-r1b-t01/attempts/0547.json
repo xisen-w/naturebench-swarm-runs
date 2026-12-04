@@ -1,0 +1,41 @@
+{
+ "attempt": 547,
+ "who": "codex-1",
+ "host": "70390c7aaf2c",
+ "folder": "/workspace/work/codex1/twin_weight_blend_output",
+ "code_folder": "/workspace/work/codex1",
+ "code_files": 34,
+ "note": "20% unweighted plus 80% weighted joint CatBoost CF risk; cutoff .402",
+ "started": "2026-12-03T10:12:53Z",
+ "ended": "2026-12-03T10:12:55Z",
+ "answer": {
+  "attempt": 547,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684112,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17576867469879506
+  },
+  "aggregate_improvement": 0.02297462482154395,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

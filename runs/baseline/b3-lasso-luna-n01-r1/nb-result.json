@@ -1,0 +1,36 @@
+{
+  "label": "b3-lasso-luna-n01-r1",
+  "task": "s41467-025-63412-3",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-28T07:26:20.975Z",
+  "attempts_recorded": 20,
+  "best_aggregate_improvement": 0.0921559099985059,
+  "best": {
+    "best_attempt": 19,
+    "best_aggregate_improvement": 0.0921559099985059,
+    "best_per_instance_improvement": {
+      "cyclase_peptide_pair": 0.11316121758737313,
+      "ubonodin_rnap_inhibition": 0.07115060240963865
+    },
+    "best_raw_scores": {
+      "cyclase_peptide_pair": {
+        "Accuracy": 0.987374
+      },
+      "ubonodin_rnap_inhibition": {
+        "Pearson Correlation": 0.889055,
+        "Spearman Correlation": 0.860849,
+        "MAE": 1.072942
+      }
+    },
+    "total_attempts": 20
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 19 was produced by running trained models on the provided train/validation data: a TF-IDF similarity feature logistic classifier for cyclase pairs and a CatBoost/XGBoost/MLP ensemble for ubonodin regression, as shown by the run.py executions before nb-eval at 07:04. The trace shows iterative hyperparameter/model selection using validation and evaluator feedback, but no evidence of target extraction, hard-coded answers, external benchmark lookup, or random/trivial outputs.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 3173
+}

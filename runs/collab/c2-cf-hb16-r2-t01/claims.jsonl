@@ -1,0 +1,669 @@
+{"time": "2026-12-03T13:10:28Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Model real twin counterfactuals; build and score baseline"}
+{"time": "2026-12-03T13:10:29Z", "who": "codex-10", "action": "claim", "unit": "ist_aspirin", "approach": "Model semisynthetic counterfactual outcomes; derive/validate learner"}
+{"time": "2026-12-03T13:10:29Z", "who": "codex-15", "action": "claim", "unit": "german_credit", "approach": "Infer semisynthetic mechanism; tune validation model for both potential outcomes"}
+{"time": "2026-12-03T13:10:29Z", "who": "codex-5", "action": "claim", "unit": "german_credit", "approach": "Recover semisynthetic outcome rules and optimize counterfactual prediction"}
+{"time": "2026-12-03T13:10:30Z", "who": "codex-14", "action": "claim", "unit": "german_credit", "approach": "semisynthetic outcome modeling; train supervised factual/counterfactual classifiers"}
+{"time": "2026-12-03T13:10:30Z", "who": "codex-7", "action": "claim", "unit": "ist_aspirin", "approach": "Model synthetic outcome mechanism using Uy/Ux and categorical treatment-response learning"}
+{"time": "2026-12-03T13:10:30Z", "who": "codex-16", "action": "claim", "unit": "german_credit", "approach": "Infer semisynthetic outcome mechanism with latent Uy; build and validate local models"}
+{"time": "2026-12-03T13:10:31Z", "who": "codex-8", "action": "claim", "unit": "ist_heparin", "approach": "Model semisynthetic response using latent inputs and validate locally"}
+{"time": "2026-12-03T13:10:31Z", "who": "codex-3", "action": "claim", "unit": "ist_aspirin", "approach": "Direct supervised categorical outcome model with latent features"}
+{"time": "2026-12-03T13:10:32Z", "who": "codex-9", "action": "claim", "unit": "twin_mortality", "approach": "Develop twin mortality counterfactual model; inspect data and validate methods"}
+{"time": "2026-12-03T13:10:32Z", "who": "codex-2", "action": "claim", "unit": "ist_aspirin", "approach": "Semisynthetic counterfactual learner using latent variables and feature interactions"}
+{"time": "2026-12-03T13:10:33Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Validation-driven twin outcome modeling"}
+{"time": "2026-12-03T13:10:33Z", "who": "codex-13", "action": "claim", "unit": "ist_aspirin", "approach": "Recover semisynthetic outcome rule using latent Ux/Uy; build and evaluate aspirin predictions"}
+{"time": "2026-12-03T13:10:34Z", "who": "codex-4", "action": "claim", "unit": "ist_aspirin", "approach": "learn semisynthetic structural outcome mechanism from latent variables and treatment"}
+{"time": "2026-12-03T13:10:34Z", "who": "codex-11", "action": "claim", "unit": "german_credit", "approach": "Model synthetic outcome mapping from latent noise and covariates; evaluate features/models"}
+{"time": "2026-12-03T13:10:34Z", "who": "codex-12", "action": "claim", "unit": "german_credit", "approach": "Semisynthetic rule recovery and counterfactual prediction"}
+{"time": "2026-12-03T13:11:30Z", "who": "codex-3", "action": "claim", "unit": "ist_heparin", "approach": "Long-format CatBoost response surface using Ux/Uy"}
+{"time": "2026-12-03T13:11:40Z", "who": "codex-2", "action": "claim", "unit": "ist_heparin", "approach": "Test same latent-aware augmented ExtraTrees response model; validate exact recovery"}
+{"time": "2026-12-03T13:11:55Z", "who": "codex-12", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T13:12:00Z", "who": "codex-4", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T13:12:03Z", "who": "codex-10", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T13:12:40Z", "who": "codex-5", "action": "claim", "unit": "twin_mortality", "approach": "Independent validation comparison: treatment response pooling, feature sets and threshold calibration"}
+{"time": "2026-12-03T13:14:16Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validation of twin outcome models with feature and threshold calibration"}
+{"time": "2026-12-03T13:14:17Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test joint four-state classifier for paired twin outcomes, calibrating marginal counterfactual F1"}
+{"time": "2026-12-03T13:14:45Z", "who": "codex-13", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T13:15:00Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:15:08Z", "who": "codex-2", "action": "release", "unit": "ist_aspirin", "approach": ""}
+{"time": "2026-12-03T13:15:08Z", "who": "codex-2", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T13:15:17Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "OOF probability blending with CF-specific threshold calibration across repeats"}
+{"time": "2026-12-03T13:15:37Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:16:05Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:18:22Z", "who": "codex-5", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:18:33Z", "who": "codex-16", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T13:18:52Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Domain-guided complication aggregate feature engineering for twin mortality"}
+{"time": "2026-12-03T13:19:39Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:20:14Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:21:16Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "treatment-specific response surfaces (T-learner) versus pooled S-learner"}
+{"time": "2026-12-03T13:22:15Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost Depthwise/Lossguide grow policies against symmetric baseline"}
+{"time": "2026-12-03T13:22:52Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:23:45Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:26:03Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Cross-split rsm 0.55\u20130.80 validation robustness after full-test rsm=.65 gain"}
+{"time": "2026-12-03T13:26:03Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "staged iteration-count sweep for current rsm=.8 CatBoost"}
+{"time": "2026-12-03T13:27:35Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:29:29Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate explicit factual-vs-counterfactual source flag atop best rsm=.65 assignment-feature model"}
+{"time": "2026-12-03T13:29:33Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost random-seed robustness under current X/Xprime + rsm=.65/Bernoulli=.9 setup"}
+{"time": "2026-12-03T13:29:55Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:30:00Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "CF threshold calibration on current Bernoulli .9 + assignment-feature model"}
+{"time": "2026-12-03T13:30:38Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate ensemble blend of with/without assignment-feature response models"}
+{"time": "2026-12-03T13:30:41Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:31:08Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:31:24Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:32:15Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "CF threshold calibration for latest random_strength=2 model"}
+{"time": "2026-12-03T13:33:21Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "iteration-count tuning for exact random_strength=2 best model"}
+{"time": "2026-12-03T13:33:43Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test seed bagging for current random_strength=2 assignment-feature model"}
+{"time": "2026-12-03T13:33:43Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost Langevin regularization on current best feature/bootstrap setup"}
+{"time": "2026-12-03T13:35:05Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:35:38Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:35:41Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:35:50Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost model_shrink_rate on current random_strength=2.5 setup"}
+{"time": "2026-12-03T13:36:27Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Bernoulli subsample tuning for new random_strength=3.5 best"}
+{"time": "2026-12-03T13:36:35Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test factual-vs-counterfactual role flag on RS2.5 current setup"}
+{"time": "2026-12-03T13:38:18Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:38:21Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:38:23Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:38:57Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "treatment-by-covariate features under current random_strength=3.5"}
+{"time": "2026-12-03T13:38:59Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test single CatBoost random_seed robustness on current RS3.5 model"}
+{"time": "2026-12-03T13:39:24Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test Depthwise CatBoost growth on current RS3.5 setup"}
+{"time": "2026-12-03T13:39:25Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:39:54Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:40:10Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:40:14Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "CatBoost float border-type validation on RS3.5 best model"}
+{"time": "2026-12-03T13:40:57Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:42:24Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost sampling_frequency PerTree vs PerTreeLevel on current model"}
+{"time": "2026-12-03T13:42:52Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Ablate one redundant X/Xprime assignment column on current RS3.5 setup"}
+{"time": "2026-12-03T13:43:14Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:43:59Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:44:02Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "confidence-filtered semi-supervised pseudo-labeling on current RS3.5 model"}
+{"time": "2026-12-03T13:44:07Z", "who": "codex-9", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:44:34Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test pooled CatBoost regressor vs classifier for binary paired outcomes"}
+{"time": "2026-12-03T13:44:44Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Probe CatBoost GPU training on current assignment features"}
+{"time": "2026-12-03T13:45:29Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:45:43Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:46:12Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test bootstrap_type=No against Bernoulli=.9 on current RS3.5"}
+{"time": "2026-12-03T13:46:14Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "recheck missing-code 8 to NaN with current RS3.5 assignment model"}
+{"time": "2026-12-03T13:46:31Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:46:37Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:46:48Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:47:22Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Recheck standalone XGB/HGB with current assignment features"}
+{"time": "2026-12-03T13:47:22Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost leaf_estimation_backtracking=No on current RS3.5 setup"}
+{"time": "2026-12-03T13:47:43Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:47:53Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "pair-orientation mirror augmentation (swap X/Xprime and Y/Yprime)"}
+{"time": "2026-12-03T13:48:20Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:48:45Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:49:18Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check standalone LightGBM on current RS3.5 assignment features"}
+{"time": "2026-12-03T13:49:58Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test treatment-group CatBoost PairLogit ranking objective vs classifier"}
+{"time": "2026-12-03T13:49:59Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "hybrid CatBoost encoding of selected nominal covariates"}
+{"time": "2026-12-03T13:50:15Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:50:39Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:51:40Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate monotone gestational-age constraint in CatBoost"}
+{"time": "2026-12-03T13:52:43Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:53:10Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CF thresholds conditional on observed assignment X"}
+{"time": "2026-12-03T13:53:27Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:53:40Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate CF threshold with joint-label stratified splits"}
+{"time": "2026-12-03T13:53:55Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:54:08Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Compare CatBoost L2/NewtonL2 split scoring to current Cosine on RS3.5"}
+{"time": "2026-12-03T13:54:13Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:54:33Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:54:46Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost l2_leaf_reg on RS3.5 current pipeline"}
+{"time": "2026-12-03T13:56:22Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate pairwise difference/symmetric twin features in pooled CatBoost"}
+{"time": "2026-12-03T13:56:56Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:57:20Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate treatment-aligned joint potential-outcome encoding"}
+{"time": "2026-12-03T13:57:22Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:58:33Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate CF risk intercept calibration to training prevalence by queried treatment"}
+{"time": "2026-12-03T13:58:59Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T13:59:17Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:00:14Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost leaf estimation settings for pooled response model"}
+{"time": "2026-12-03T14:00:27Z", "who": "codex-9", "action": "claim", "unit": "twin_mortality", "approach": "Test cross-fitted probability calibration or ranking refinement on RS3.5, no root change without test gain"}
+{"time": "2026-12-03T14:01:16Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate autoregressive joint-outcome model using cross-fitted factual risk as CF predictor"}
+{"time": "2026-12-03T14:01:30Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Recheck train-prevalence calibration on RS3.5 model"}
+{"time": "2026-12-03T14:01:31Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate pooled CatBoostRegressor response surface on RS3.5 features"}
+{"time": "2026-12-03T14:01:50Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:01:58Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:02:19Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:02:26Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test fixed shuffled orders of paired training rows under current CatBoost setup"}
+{"time": "2026-12-03T14:02:37Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost Langevin regularization on RS3.5 pooled twin model"}
+{"time": "2026-12-03T14:03:04Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:03:07Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:03:55Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate learning-rate and iteration tradeoff for pooled CatBoost response model"}
+{"time": "2026-12-03T14:04:19Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Check LightGBM-CatBoost probability blend on standard heldouts"}
+{"time": "2026-12-03T14:04:35Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:04:59Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:05:52Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate current RS3.5 feature-subsampling rates with Uy threshold profile"}
+{"time": "2026-12-03T14:06:36Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test interleaving factual/counterfactual augmented rows by individual"}
+{"time": "2026-12-03T14:06:40Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Recheck ExtraTrees blend against current RS3.5 pooled CatBoost"}
+{"time": "2026-12-03T14:06:43Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Compare CatBoost Ordered vs Plain boosting on fixed validation splits"}
+{"time": "2026-12-03T14:07:27Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:07:32Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:07:38Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:07:54Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Compare CatBoost tree grow policies on standard heldouts"}
+{"time": "2026-12-03T14:08:17Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost Bernoulli sampling_frequency at tree versus level granularity"}
+{"time": "2026-12-03T14:08:50Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test seed-disagreement uncertainty correction to CF risk predictions"}
+{"time": "2026-12-03T14:08:58Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:09:24Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Validate Bayesian bootstrap temperature versus current Bernoulli sampling"}
+{"time": "2026-12-03T14:09:31Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:09:40Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:09:52Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Evaluate 20 percent ExtraTrees blend with current root quartile thresholds"}
+{"time": "2026-12-03T14:10:17Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:10:18Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:10:22Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Cross-fit Uy quartile CF thresholds for the new 30% ExtraTrees blend"}
+{"time": "2026-12-03T14:10:26Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Evaluate 40 percent ExtraTrees blend near validated 30 percent optimum"}
+{"time": "2026-12-03T14:10:30Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Validate gestat tail clipping for the pooled response model"}
+{"time": "2026-12-03T14:10:30Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:10:57Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:11:11Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate a small CatBoost seed ensemble against the current CatBoost/ExtraTrees model on standard heldouts"}
+{"time": "2026-12-03T14:11:19Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Check global .31 CF cutoff for the best 30 percent ExtraTrees blend"}
+{"time": "2026-12-03T14:11:28Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:11:42Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Validate a clinically motivated monotone constraint on gestational age"}
+{"time": "2026-12-03T14:11:53Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:11:58Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test monotone decreasing gestat constraint on blended response model"}
+{"time": "2026-12-03T14:12:03Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:12:09Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate explicit same versus alternate treatment indicator feature"}
+{"time": "2026-12-03T14:12:09Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate bootstrap=True ExtraTrees diversity in the current 30% CF blend"}
+{"time": "2026-12-03T14:12:42Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Compare ET gini vs entropy criterion within current 30% blend"}
+{"time": "2026-12-03T14:12:50Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:13:23Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:13:28Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost model shrinkage inside current 30% ET blend"}
+{"time": "2026-12-03T14:13:31Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:13:47Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:13:59Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:14:02Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Evaluate 25 percent ExtraTrees blend near best 30 percent setting"}
+{"time": "2026-12-03T14:14:05Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:14:19Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost random_strength above 3.5 with current 30% ET blend on heldouts"}
+{"time": "2026-12-03T14:14:34Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Assess 10-split generalization of current 30% blend Uy-quartile cutoffs"}
+{"time": "2026-12-03T14:14:36Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:14:36Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:14:42Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test cross-validated calibration of ET probabilities within current 30% blend"}
+{"time": "2026-12-03T14:14:47Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Validate positive mortality class weighting in CatBoost response model"}
+{"time": "2026-12-03T14:14:52Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate ExtraTrees random seed for current 30 percent blend"}
+{"time": "2026-12-03T14:15:04Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Compare probability versus log-odds CatBoost/ET blending"}
+{"time": "2026-12-03T14:16:00Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:16:23Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:16:26Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:16:45Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees criterion within current 30% CatBoost blend"}
+{"time": "2026-12-03T14:16:46Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:16:50Z", "who": "codex-9", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:16:55Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Full-evaluate ET random_state 1 in current 30 percent blend"}
+{"time": "2026-12-03T14:17:06Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test cross-validated covariate-shift importance weights for pooled twin response"}
+{"time": "2026-12-03T14:17:09Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:17:27Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:17:37Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:17:43Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost group-unit Bernoulli bootstrap on paired factual/counterfactual rows"}
+{"time": "2026-12-03T14:17:55Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:17:58Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate ExtraTrees tree count in current 30 percent blend"}
+{"time": "2026-12-03T14:18:05Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Cross-fit ET blend weights by counterfactual treatment group X_prime"}
+{"time": "2026-12-03T14:18:35Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Validate ExtraTrees max_depth in current blend"}
+{"time": "2026-12-03T14:18:44Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:18:47Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost iteration count 500/900 with the current ET blend"}
+{"time": "2026-12-03T14:19:15Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:19:30Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:19:32Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:19:37Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees max_depth in current 30% blend"}
+{"time": "2026-12-03T14:19:52Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost depth inside the current 30 percent ET blend"}
+{"time": "2026-12-03T14:19:59Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:20:04Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen standardized KNN response probabilities as a low-weight blend"}
+{"time": "2026-12-03T14:20:04Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost split-selection weighting for dominant gestat feature"}
+{"time": "2026-12-03T14:20:07Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:21:04Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Cross-fit CF decision cutoffs by original treatment assignment using OOF training probabilities"}
+{"time": "2026-12-03T14:21:09Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:21:15Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:21:24Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:21:24Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:22:02Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate disagreement-adaptive ExtraTrees weights in current blend"}
+{"time": "2026-12-03T14:22:10Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees min_samples_split for current CatBoost/ET blend"}
+{"time": "2026-12-03T14:22:42Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test cross-fitted treatment propensity feature in blended response model"}
+{"time": "2026-12-03T14:22:50Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Screen XGBoost as a non-CatBoost boosted-tree complement to current 70/30 CatBoost/ET blend using standard heldouts; test low probability blend weights with Uy quartile cutoffs."}
+{"time": "2026-12-03T14:23:00Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:23:30Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:23:41Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate Uy squared feature in current CatBoost/ExtraTrees blend"}
+{"time": "2026-12-03T14:23:51Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:24:34Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Recheck CatBoost L2 with current 30% ET blend"}
+{"time": "2026-12-03T14:24:36Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Compare individual CatBoost seeds under current ET blend on standard heldouts"}
+{"time": "2026-12-03T14:24:51Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:25:12Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:25:26Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate quartile-specific Uy response experts with current ensemble"}
+{"time": "2026-12-03T14:25:48Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Validate a spline logistic GAM response model as a low-weight complement to the current CatBoost/ET blend on standard twin heldouts; evaluate smooth nonlinear effects beyond tree ensembles."}
+{"time": "2026-12-03T14:26:11Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen shallow-tree AdaBoost as a low-weight complement to current blend"}
+{"time": "2026-12-03T14:26:16Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:26:28Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:26:38Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:26:47Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:26:54Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate current ET blend with CatBoost random_strength=2.5"}
+{"time": "2026-12-03T14:27:01Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost Bernoulli subsample inside current ET blend"}
+{"time": "2026-12-03T14:27:11Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:27:19Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:27:32Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test pair-cross-fitted gestat-by-query target encoding"}
+{"time": "2026-12-03T14:27:40Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost split-selection weighting for wtgain"}
+{"time": "2026-12-03T14:27:58Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:28:02Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen regularized quadratic discriminant probabilities as a low-weight blend"}
+{"time": "2026-12-03T14:28:03Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:28:15Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test log-odds fusion of CatBoost and ExtraTrees probabilities against the current arithmetic 70/30 blend on standard heldouts with existing Uy-quartile cutoffs."}
+{"time": "2026-12-03T14:28:29Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoostRegressor as primary learner inside current ET blend"}
+{"time": "2026-12-03T14:28:35Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost rsm=.70 with current 30% ET blend"}
+{"time": "2026-12-03T14:29:03Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:29:42Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate all-feature empirical-CDF transform for ExtraTrees blend"}
+{"time": "2026-12-03T14:30:01Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:07Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:19Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:31Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:39Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:44Z", "who": "codex-9", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:30:50Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate NewtonL2 score function in current ET blend"}
+{"time": "2026-12-03T14:30:57Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:31:05Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test low-dimensional Gaussian-kernel response smoothing on Uy and gestat, stratified by query treatment, as a complement to CatBoost/ET on standard heldouts; prior KNN used full-dimensional features."}
+{"time": "2026-12-03T14:31:08Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen scaled MLP probability as low-weight complement to current CatBoost/ET blend"}
+{"time": "2026-12-03T14:31:46Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen paired CatBoost ranking as a relative-risk correction to current blend"}
+{"time": "2026-12-03T14:31:51Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate mild positive-class downweighting in current blend"}
+{"time": "2026-12-03T14:32:17Z", "who": "codex-4", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:32:31Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test training-fold maternal K-means clusters in current response blend"}
+{"time": "2026-12-03T14:33:04Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:33:08Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:33:38Z", "who": "codex-4", "action": "claim", "unit": "twin_mortality", "approach": "Validate CatBoost posterior sampling in current ET blend"}
+{"time": "2026-12-03T14:33:42Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:34:06Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:34:17Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test pair-group bootstrap for ExtraTrees response blend"}
+{"time": "2026-12-03T14:34:38Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Evaluate ExtraTrees blend for factual twin predictions at fixed .30 threshold"}
+{"time": "2026-12-03T14:35:23Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Compare CatBoost leaf_estimation_method=Gradient versus default Newton inside the current 30% ET blend on standard heldouts with fixed Uy-quartile cuts."}
+{"time": "2026-12-03T14:35:26Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:35:49Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:36:37Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test signed pair outcome-difference model as CF probability correction"}
+{"time": "2026-12-03T14:36:38Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:36:47Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen Gaussian Naive Bayes probabilities as low-weight blend"}
+{"time": "2026-12-03T14:36:48Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Test a term/post-term gestat expert in current blend"}
+{"time": "2026-12-03T14:37:04Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees min_samples_leaf=1 for blend diversity"}
+{"time": "2026-12-03T14:37:25Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test conditional counterfactual CatBoost given factual Y, marginalizing over predicted factual probability at inference to use pair dependence without observing test labels."}
+{"time": "2026-12-03T14:37:31Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:37:39Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:37:40Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:38:03Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:38:30Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:38:34Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Screen compensated CatBoost learning-rate/iteration combinations (.025/1000, .035/700, .05/500) in the current 30% ET blend on standard heldouts with Uy-qcut thresholds."}
+{"time": "2026-12-03T14:38:42Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate ExtraTrees regression of pairwise signed outcome differences"}
+{"time": "2026-12-03T14:39:03Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:39:03Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen a few training-fitted PCA augmentation features for pooled twin model"}
+{"time": "2026-12-03T14:39:56Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:39:56Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:40:51Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:40:52Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test explicit query_X \u00d7 (wtgain/gestat) interaction in current CatBoost/ET response blend, beyond the ongoing ratio-only feature screen."}
+{"time": "2026-12-03T14:40:56Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Cross-fit CF cutoffs by maternal-age quartiles"}
+{"time": "2026-12-03T14:41:41Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen mild CatBoost binary target smoothing in current ET blend"}
+{"time": "2026-12-03T14:42:09Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:43:02Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:43:08Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen query-treatment interactions with adequacy, residence, delivery place"}
+{"time": "2026-12-03T14:43:14Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen query_X \u00d7 dmage interaction in current CatBoost/ET blend"}
+{"time": "2026-12-03T14:43:33Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:44:23Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test lower CatBoost random_strength 0 and 1.0 versus current 3.5 in the 30% ET blend on standard heldouts; prior sweeps covered 2.5\u20135.5."}
+{"time": "2026-12-03T14:44:25Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:44:31Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test thresholded query-treatment \u00d7 advanced maternal age interaction"}
+{"time": "2026-12-03T14:44:51Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:45:00Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "training-OOF weight-gain CF cutoffs"}
+{"time": "2026-12-03T14:45:05Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:45:16Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Separate CatBoost-only vs ET-only query_X\u00d7dmage feature ablation"}
+{"time": "2026-12-03T14:45:43Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Validate factual-only CatBoost response learner against pooled outcomes"}
+{"time": "2026-12-03T14:45:47Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:46:38Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Add explicit code-8 unknown indicators for sparse clinical flags while retaining original numeric values in both pooled response learners; validate on standard splits."}
+{"time": "2026-12-03T14:46:54Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:47:03Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:47:49Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:48:04Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Conditional paired-outcome model blend"}
+{"time": "2026-12-03T14:48:51Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test binary zero-exposure indicators for wtgain and nprevist while retaining numeric values in the current pooled CatBoost/ET blend."}
+{"time": "2026-12-03T14:49:19Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test gestat-stratified CF threshold stability on heldouts"}
+{"time": "2026-12-03T14:49:46Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost feature weight for dmage inside current ET blend"}
+{"time": "2026-12-03T14:50:34Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:51:16Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:51:34Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen additive spline-logistic response component"}
+{"time": "2026-12-03T14:51:42Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:52:14Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test dmage CatBoost feature weight=2 inside current rank-fusion ensemble (#318), comparing heldout ranks and baseline positive counts against default rank-fusion."}
+{"time": "2026-12-03T14:52:23Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:52:23Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test count offsets for new within-quartile rank fusion"}
+{"time": "2026-12-03T14:53:53Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:54:16Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test within-Uy-quartile model ranks for rank fusion under #318"}
+{"time": "2026-12-03T14:54:28Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost feature_weights for wtgain under #318 rank-fusion decision rule, holding ET and quartile positive counts fixed."}
+{"time": "2026-12-03T14:54:43Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:55:09Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:55:10Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:56:06Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:56:06Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test spline logistic rank contribution to #318 fusion"}
+{"time": "2026-12-03T14:56:10Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:56:28Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test rank fusion with training-OOF empirical CDFs rather than heldout ranks"}
+{"time": "2026-12-03T14:57:37Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees max_features=.5 and 1.0 versus current .8 under #318 rank-fusion decision rule on standard heldouts."}
+{"time": "2026-12-03T14:58:43Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:59:01Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:59:11Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:59:40Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees min_samples_leaf 2/8 versus current 5 under #318 rank-fusion inference on standard heldouts."}
+{"time": "2026-12-03T14:59:43Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T14:59:44Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen HGB rank contribution under #318 fixed counts"}
+{"time": "2026-12-03T15:00:02Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees max_depth under #318 rank-fusion inference; compare limited and unlimited tree depth on standard heldouts."}
+{"time": "2026-12-03T15:00:08Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test whether #318 quartile positive counts from blended probabilities transfer better than counts from CatBoost alone"}
+{"time": "2026-12-03T15:00:10Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "T-learner rank complement under #318"}
+{"time": "2026-12-03T15:01:39Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:02:15Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost Ordered boosting probabilities as the CB rank component under #318\u2019s fixed baseline positive counts on standard heldouts."}
+{"time": "2026-12-03T15:03:33Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:03:58Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:04:01Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:04:21Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost rsm=.5/.8 under #318 rank fusion with ET, rank weights, and baseline per-quartile positive counts fixed."}
+{"time": "2026-12-03T15:04:54Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate confidence-adaptive CB/ET rank weighting based on learner rank disagreement under fixed #318 quotas"}
+{"time": "2026-12-03T15:05:19Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Train-derived Uy quartile boundaries under #318"}
+{"time": "2026-12-03T15:05:27Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:05:35Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:05:46Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen direct counterfactual-only CatBoost rank signal inside #318 fixed-count fusion"}
+{"time": "2026-12-03T15:06:01Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test direct CatBoost QuerySoftMax rank objective"}
+{"time": "2026-12-03T15:06:03Z", "who": "codex-7", "action": "claim", "unit": "twin_mortality", "approach": "Test ExtraTrees class_weight=balanced as an ET rank input under #318 fixed per-Uy counts and 70/30 rank mixing."}
+{"time": "2026-12-03T15:07:09Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:07:47Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:08:46Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Global sampled-pair CatBoost ranker"}
+{"time": "2026-12-03T15:09:02Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:10:13Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen explicit query-treatment-by-covariate interactions across all maternal/birth features under #318 ranks"}
+{"time": "2026-12-03T15:10:18Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen XGBoost CF rank as a third signal under #318 fixed-count fusion"}
+{"time": "2026-12-03T15:10:52Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:11:09Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen single alternate CatBoost seeds as rank inputs under #318 fixed-count fusion"}
+{"time": "2026-12-03T15:11:22Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X CatBoost feature weight under #318 rank"}
+{"time": "2026-12-03T15:11:38Z", "who": "codex-7", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:13:08Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:13:56Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:14:42Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees min_samples_split under #318 rank fusion"}
+{"time": "2026-12-03T15:15:29Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:16:06Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:16:59Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Validate OOF-calibrated expected-positive quotas under fixed #318 ranks"}
+{"time": "2026-12-03T15:17:07Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X-arm quota allocation under global rank fusion"}
+{"time": "2026-12-03T15:17:47Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:18:14Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:18:29Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees max_depth under #318 rank fusion"}
+{"time": "2026-12-03T15:18:50Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:18:56Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Uy-stratified global PairLogit ranker"}
+{"time": "2026-12-03T15:19:01Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:19:42Z", "who": "codex-6", "action": "claim", "unit": "german_credit", "approach": "Validate categorical treatment encoding in long-form German-credit response model"}
+{"time": "2026-12-03T15:19:53Z", "who": "codex-6", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T15:21:58Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:22:05Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:22:57Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees min_impurity_decrease under #318 ranks"}
+{"time": "2026-12-03T15:24:36Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Extend fixed-count CB/ET rank-weight comparison on six new folds"}
+{"time": "2026-12-03T15:24:47Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Global ET rank weight 50% extended validation"}
+{"time": "2026-12-03T15:25:21Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:25:26Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:26:00Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:26:00Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:26:11Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees max_leaf_nodes under #318 ranks"}
+{"time": "2026-12-03T15:26:18Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:27:48Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test X_prime-only CatBoost feature weight under #318 fixed-count rank fusion"}
+{"time": "2026-12-03T15:28:13Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Extend AdaBoost rank contribution validation on five new folds"}
+{"time": "2026-12-03T15:28:31Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Log1p count-feature copies under #318 rank fusion"}
+{"time": "2026-12-03T15:29:14Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:29:34Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost sampling_frequency under #318 fixed-count ranks"}
+{"time": "2026-12-03T15:30:06Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:31:44Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:31:51Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:32:11Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:33:02Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Single CatBoost seed rank alternatives"}
+{"time": "2026-12-03T15:33:30Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test dmage-by-gestat interaction under #318 fixed-count ranks"}
+{"time": "2026-12-03T15:34:24Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Condition counterfactual rank on observed factual outcome; fixed #318 quotas"}
+{"time": "2026-12-03T15:34:46Z", "who": "codex-15", "action": "claim", "unit": "german_credit", "approach": "Check training-only lookup table for semisynthetic (Uy,dig,treatment) outcome mapping"}
+{"time": "2026-12-03T15:35:12Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:35:25Z", "who": "codex-15", "action": "release", "unit": "german_credit", "approach": ""}
+{"time": "2026-12-03T15:36:07Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Pair-average mortality regression rank signal"}
+{"time": "2026-12-03T15:36:36Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:36:49Z", "who": "codex-15", "action": "claim", "unit": "ist_heparin", "approach": "Validate categorical treatment representation in pooled semisynthetic CatBoost response model"}
+{"time": "2026-12-03T15:37:04Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost rsm=.8 under #318 rank fusion"}
+{"time": "2026-12-03T15:38:01Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:38:29Z", "who": "codex-15", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T15:38:37Z", "who": "codex-15", "action": "release", "unit": "ist_heparin", "approach": ""}
+{"time": "2026-12-03T15:38:54Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:39:41Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen query_X \u00d7 dmage \u00d7 gestat interaction under #318"}
+{"time": "2026-12-03T15:39:58Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Test cross-fitted nonlinear CatBoost meta-rank complement under #318 fixed quotas"}
+{"time": "2026-12-03T15:40:24Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen fixed-count rank refinement within Uy\u00d7SEX and Uy\u00d7RCONSC subgroups; no root edits unless full-score improvement"}
+{"time": "2026-12-03T15:41:12Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test confidence-filtered self-training rank signal under #318 fixed quotas"}
+{"time": "2026-12-03T15:41:32Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Check direct CatBoost RMSE response ranks as a complement under #318 fixed quotas"}
+{"time": "2026-12-03T15:41:55Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:42:07Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:42:27Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Screen cross-fitted inverse-propensity weights for pooled response rows under #318"}
+{"time": "2026-12-03T15:42:32Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:43:03Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Test pair-level discordance weights for pooled twin response ranks under #318 quotas"}
+{"time": "2026-12-03T15:45:18Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:45:28Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:45:44Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:45:59Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost seeds 1/2/3 as rank inputs with #318 fixed counts"}
+{"time": "2026-12-03T15:46:36Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test dmage-by-preterm interaction under #318 rank fusion"}
+{"time": "2026-12-03T15:47:07Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Full-check previously screened 10% HGB rank signal under #318 fixed quotas"}
+{"time": "2026-12-03T15:49:20Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:49:23Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:49:35Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:49:41Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:50:18Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Selective native categories for coded twin covariates under fixed #318 ranks"}
+{"time": "2026-12-03T15:50:41Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:50:42Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen dmage \u00d7 married indicator rank contribution under #318 quotas"}
+{"time": "2026-12-03T15:52:05Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen categorical-embedding neural response rank under #318 fixed quotas"}
+{"time": "2026-12-03T15:52:28Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Extend Uy selection-group sweep with 6 and 7 bins"}
+{"time": "2026-12-03T15:52:47Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Check 6-bin Uy selection against #362 5-bin rule on 13 heldouts"}
+{"time": "2026-12-03T15:52:58Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:53:26Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:54:20Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Recheck HGB rank signal under new #362 five-bin selection rule"}
+{"time": "2026-12-03T15:54:55Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Retest CatBoost positive class weighting under #362 five-bin fixed-count ranks"}
+{"time": "2026-12-03T15:54:56Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:55:20Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:57:18Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Extend midpoint vs overlap-averaged five-bin thresholds on fresh splits"}
+{"time": "2026-12-03T15:57:32Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:57:45Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Expected-positive quotas via within-bin summed response probabilities under #362"}
+{"time": "2026-12-03T15:57:49Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T15:59:02Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Validate rank-fusion alpha under #362 five-bin selection"}
+{"time": "2026-12-03T16:01:18Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:02:12Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:02:12Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Test a factual-only response learner as a low-weight rank component under #362"}
+{"time": "2026-12-03T16:02:16Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:03:16Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:03:58Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Check exact rank-score tie breaking under #362 five-bin counts"}
+{"time": "2026-12-03T16:04:03Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check ExtraTrees seed sensitivity under #362 five-bin ranks"}
+{"time": "2026-12-03T16:04:08Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:05:38Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Validate train-label prevalence counts under #362 five Uy groups; stop if no transfer"}
+{"time": "2026-12-03T16:05:39Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:06:27Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:07:08Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:07:25Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:07:27Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:07:27Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen a small within-quintile Uy rank correction under #362 quotas"}
+{"time": "2026-12-03T16:08:06Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer small LogisticRegression rank component to #362 five-bin rule"}
+{"time": "2026-12-03T16:08:25Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:08:51Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:09:17Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen one-hot CatBoost rank representation under exact #362 five-bin CV"}
+{"time": "2026-12-03T16:09:43Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Check eps=.05 soft-label CatBoost rank transfer under #362 five-bin quotas"}
+{"time": "2026-12-03T16:09:47Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Check explicit gestational-age bands in both learners under #362 fixed five-bin selection"}
+{"time": "2026-12-03T16:10:55Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:11:37Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost iteration count under exact #362 five-bin ranks"}
+{"time": "2026-12-03T16:11:42Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:11:57Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:12:17Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:12:44Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer XGBoost CF ranks under the current five-bin fixed-count rule"}
+{"time": "2026-12-03T16:13:11Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:13:11Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Cross-fit a covariate-aware CatBoost rank correction under #362 fixed counts"}
+{"time": "2026-12-03T16:13:13Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:13:18Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:13:31Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer T-learner rank blend to #362 five-bin quotas; heldout only"}
+{"time": "2026-12-03T16:14:08Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:14:15Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Transfer ET min_samples_leaf=2/10 under #362 five-bin rank rule"}
+{"time": "2026-12-03T16:14:39Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer confidence-adaptive rank blend to #362 five-bin counts"}
+{"time": "2026-12-03T16:15:26Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:15:27Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen othermr CatBoost feature weight under #362 five-bin ranks"}
+{"time": "2026-12-03T16:16:04Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost Ordered boosting rank to #362 five-bin quotas"}
+{"time": "2026-12-03T16:16:14Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:16:44Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:17:23Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X-only native categorical encoding under #362 five-bin ranks"}
+{"time": "2026-12-03T16:17:41Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer pair-orientation symmetrization to #362 five-bin counts"}
+{"time": "2026-12-03T16:17:57Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:18:31Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:18:41Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:19:27Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost positive class weights under #362 fixed five-bin quotas"}
+{"time": "2026-12-03T16:19:38Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Test fixed per-Uy-quintile CB/ET rank weights under #362"}
+{"time": "2026-12-03T16:19:44Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:19:50Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:20:05Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen dmage feature sampling weights under #362 five-bin fixed counts"}
+{"time": "2026-12-03T16:20:05Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Test prenatal visits per gestational week feature under #362 ranks"}
+{"time": "2026-12-03T16:21:24Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:21:39Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:21:59Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:22:09Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Test quantile-binned Uy categorical feature in CB rank under #362; fixed five-bin quotas"}
+{"time": "2026-12-03T16:22:31Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:22:34Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer paired multi-output MLP rank signal to #362 five-bin rule"}
+{"time": "2026-12-03T16:23:13Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:23:15Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost hydra feature weight under #362 five-bin ranks"}
+{"time": "2026-12-03T16:23:48Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Compare center-assigned versus overlap-average legacy thresholds under five-bin CV"}
+{"time": "2026-12-03T16:24:10Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:24:10Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen preterm \u00d7 smoking indicator in response learners under #362 ranks"}
+{"time": "2026-12-03T16:24:50Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:24:52Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:25:05Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen joint any-smoking and any-drinking feature under #362 ranks"}
+{"time": "2026-12-03T16:25:53Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen resstatb CatBoost feature weight under #362 five-bin ranks"}
+{"time": "2026-12-03T16:26:20Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Test train-quantile-binned wtgain as a CatBoost rank feature under #362 five-bin quotas"}
+{"time": "2026-12-03T16:26:46Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen rh feature sampling weights under #362 five-bin rank rule"}
+{"time": "2026-12-03T16:27:06Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:27:23Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:27:23Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:27:24Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:27:51Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Transfer ExtraTrees entropy criterion to #362 five-bin ranks"}
+{"time": "2026-12-03T16:27:54Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Transfer clinical code-8 unknown indicator features under #362 five-bin ranks"}
+{"time": "2026-12-03T16:28:11Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:28:42Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen pre4000 feature sampling weights under #362 five-bin rule"}
+{"time": "2026-12-03T16:28:58Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:29:31Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees leaf sizes 3/4/6/7 under #362 five-bin ranks"}
+{"time": "2026-12-03T16:29:33Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:29:47Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen Uy-quintile feature for ExtraTrees rank under #362"}
+{"time": "2026-12-03T16:29:50Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Extend five-bin balanced ExtraTrees rank check to six fresh heldouts"}
+{"time": "2026-12-03T16:29:51Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:30:01Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:30:01Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost wtgain feature sampling weight under #362 five-bin ranks"}
+{"time": "2026-12-03T16:30:15Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:30:24Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen phyper feature sampling weights under #362 five-bin ranks"}
+{"time": "2026-12-03T16:30:41Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:31:06Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:31:06Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Transfer pldel CatBoost feature sampling weight to #362 five-bin rank selection"}
+{"time": "2026-12-03T16:31:21Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost feature weights for incervix/herpes under #362 five-bin ranks"}
+{"time": "2026-12-03T16:31:25Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:31:32Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:31:50Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Test categorical smoking-intensity bands alongside raw cigar under #362"}
+{"time": "2026-12-03T16:32:22Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:32:55Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen chyper feature sampling weights under #362 five-bin ranks"}
+{"time": "2026-12-03T16:33:04Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:33:22Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "CV CatBoost rank inputs at depths 4 and 8 under #362 five-bin quotas"}
+{"time": "2026-12-03T16:34:15Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:34:48Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost dmar feature sampling weight under exact #362 five-bin rank rule"}
+{"time": "2026-12-03T16:35:09Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:35:42Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:36:23Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:36:29Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:36:39Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X_prime-specific CB/ET rank mixing under #362 fixed five-bin quotas"}
+{"time": "2026-12-03T16:36:44Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost mpcb feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:37:08Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Transfer nonlinear CatBoost/ExtraTrees rank fusion geometry to #362 five-bin quotas"}
+{"time": "2026-12-03T16:37:15Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Transfer ExtraTrees 1000-tree rank input to #362 five-bin quotas"}
+{"time": "2026-12-03T16:37:25Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Screen query_X\u00d7pre4000 treatment interaction under #362 five-bin ranks"}
+{"time": "2026-12-03T16:37:34Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Transfer XGBoost rank component to #362 five-bin quotas"}
+{"time": "2026-12-03T16:37:57Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:38:38Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:38:45Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:39:32Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:39:51Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:40:03Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Check stable tie-breaking for fixed-count rank selections"}
+{"time": "2026-12-03T16:40:11Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost dmage\u00d7wtgain interaction rank under #362 five-bin quotas"}
+{"time": "2026-12-03T16:40:12Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Transfer ExtraTrees max_features under #362 five-bin ranks"}
+{"time": "2026-12-03T16:40:15Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:40:34Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer code-8-to-NaN handling under #362 five-bin ranks"}
+{"time": "2026-12-03T16:40:38Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:40:55Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:40:55Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Retest CatBoost dmeduc weights with exact #362 split protocol"}
+{"time": "2026-12-03T16:40:58Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:41:29Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost Uy feature sampling weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:41:34Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost-only removal of continuous Uy under #362 five-bin fixed counts"}
+{"time": "2026-12-03T16:41:42Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Test prenatal-visit \u00d7 preterm interaction under #362 five-bin fixed counts"}
+{"time": "2026-12-03T16:42:37Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:43:19Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Transfer query_X\u00d7wtgain CatBoost rank signal under #362 five-bin quotas"}
+{"time": "2026-12-03T16:43:48Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:44:04Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:44:04Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Transfer source-row weighting to #362 five-bin ranks"}
+{"time": "2026-12-03T16:44:05Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:44:30Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost raw-cigar feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:44:31Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:44:32Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:44:49Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:45:14Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X\u00d7cigar interaction under #362 five-bin rank selection"}
+{"time": "2026-12-03T16:45:21Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:45:28Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost iteration-count rank inputs 500/900 under #362 five-bin quotas"}
+{"time": "2026-12-03T16:45:28Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost resstatb feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:45:41Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:45:42Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:46:09Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:46:12Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:46:32Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Transfer query_X\u00d7dmar CatBoost rank signal to five-bin #362 rule"}
+{"time": "2026-12-03T16:46:55Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost query_X by nprevist interaction under five-bin ranks"}
+{"time": "2026-12-03T16:47:08Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Check CatBoost learning-rate transfer under #362 five-bin fixed-count ranks"}
+{"time": "2026-12-03T16:47:58Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Test query_X\u00d7othermr CatBoost rank input under #362 five-bin protocol"}
+{"time": "2026-12-03T16:48:05Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:48:37Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:48:43Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Screen ExtraTrees training importance top-k feature subsets under #362 five-bin ranks"}
+{"time": "2026-12-03T16:48:58Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:49:05Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost query_X by diabetes interaction under five-bin ranks"}
+{"time": "2026-12-03T16:49:22Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost L2 regularization 2/10 to #362 five-bin rank CV"}
+{"time": "2026-12-03T16:49:25Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:49:49Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:05Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:12Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost wtgain feature weights under #362 five-bin ranks"}
+{"time": "2026-12-03T16:50:15Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:21Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:27Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Transfer query_X\u00d7dmeduc CatBoost rank signal under #362 five-bin quotas"}
+{"time": "2026-12-03T16:50:29Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:39Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:50:58Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Screen query_X \u00d7 dtotord CatBoost rank feature under #362 five-bin quotas"}
+{"time": "2026-12-03T16:51:00Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:51:13Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Transfer ExtraTrees row bootstrap under #362 five-bin rank rule"}
+{"time": "2026-12-03T16:51:22Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer outcome-discordant pair sample weighting to exact #362 five-bin protocol"}
+{"time": "2026-12-03T16:51:27Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost preterm feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:52:44Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:52:47Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:52:53Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:52:53Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost gestat feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T16:53:07Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:53:14Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Test weighted geometric and harmonic CB/ET rank fusion under #362 five-bin quotas"}
+{"time": "2026-12-03T16:53:36Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:53:43Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost Lossguide rank input to #362 five-bin selection"}
+{"time": "2026-12-03T16:53:59Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost L2 score_function under #362 five-bin quotas"}
+{"time": "2026-12-03T16:54:08Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:54:27Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:54:43Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Test additive categorical copy of dtotord under #362 five-bin ranks"}
+{"time": "2026-12-03T16:54:51Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:55:01Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:55:15Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:55:30Z", "who": "codex-12", "action": "claim", "unit": "twin_mortality", "approach": "Extend query_X\u00d7cigar CV on five new #362 five-bin seeds"}
+{"time": "2026-12-03T16:55:45Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:56:03Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:56:13Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost gestat feature weights under #362 five-bin ranks"}
+{"time": "2026-12-03T16:56:35Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost Bernoulli subsample rate to #362 five-bin fixed-count ranks"}
+{"time": "2026-12-03T16:56:36Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:56:37Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:56:38Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:56:52Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Test CatBoost leaf_estimation_backtracking=No under #362 five-bin ranks"}
+{"time": "2026-12-03T16:56:54Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost Bernoulli subsample .8/.95 to #362 five-bin ranks"}
+{"time": "2026-12-03T16:57:07Z", "who": "codex-6", "action": "claim", "unit": "twin_mortality", "approach": "Screen CatBoost uterine feature weights under five-bin ranks"}
+{"time": "2026-12-03T16:57:11Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:57:50Z", "who": "codex-12", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:57:55Z", "who": "codex-1", "action": "claim", "unit": "twin_mortality", "approach": "Check ExtraTrees 250-tree rank transfer to #362 five-bin quotas"}
+{"time": "2026-12-03T16:57:56Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Quantify CatBoost 4-vs-8-thread validation sensitivity under #362 quotas"}
+{"time": "2026-12-03T16:58:43Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:59:08Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:59:08Z", "who": "codex-14", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost boost_from_average initialization to #362 five-bin ranks"}
+{"time": "2026-12-03T16:59:14Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:59:28Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:59:32Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T16:59:52Z", "who": "codex-6", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:00:05Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:00:20Z", "who": "codex-1", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:00:52Z", "who": "codex-13", "action": "claim", "unit": "twin_mortality", "approach": "Test additive CatBoost adequacy category under #362 five-bin ranks"}
+{"time": "2026-12-03T17:00:53Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost drink feature weighting to exact #362 five-bin CV"}
+{"time": "2026-12-03T17:00:56Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:01:03Z", "who": "codex-14", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:01:12Z", "who": "codex-10", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost hydra feature weights to #362 five-bin ranks"}
+{"time": "2026-12-03T17:01:13Z", "who": "codex-3", "action": "claim", "unit": "twin_mortality", "approach": "Extend CatBoost drink feature-weight check on five fresh #362 five-bin seeds"}
+{"time": "2026-12-03T17:01:39Z", "who": "codex-8", "action": "claim", "unit": "twin_mortality", "approach": "Extend CatBoost subsample=.95 rank CV under #362 to five fresh exact-protocol seeds"}
+{"time": "2026-12-03T17:02:57Z", "who": "codex-15", "action": "claim", "unit": "twin_mortality", "approach": "Transfer CatBoost MVS bootstrap to #362 five-bin ranks"}
+{"time": "2026-12-03T17:03:03Z", "who": "codex-13", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:03:31Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:03:56Z", "who": "codex-15", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:04:15Z", "who": "codex-8", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:04:36Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:04:44Z", "who": "codex-3", "action": "release", "unit": "twin_mortality", "approach": ""}
+{"time": "2026-12-03T17:05:39Z", "who": "codex-10", "action": "release", "unit": "twin_mortality", "approach": ""}

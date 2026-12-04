@@ -1,0 +1,44 @@
+{
+ "attempt": 18,
+ "who": "codex-8",
+ "host": "b96630569fdd",
+ "folder": "/workspace/codex8/output",
+ "code_folder": "/workspace/codex8",
+ "code_files": 1,
+ "note": "CatBoost semisynthetic latent-aware heparin models",
+ "started": "2026-12-03T13:14:06Z",
+ "ended": "2026-12-03T13:14:08Z",
+ "answer": {
+  "attempt": 18,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/german_credit/predictions.csv"
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/ist_aspirin/predictions.csv"
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 0.998087,
+    "Factual F1-Score": 0.998543
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": null,
+    "Factual F1-Score": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c2-cf-hb16-r2-t01/workspace/output/twin_mortality/predictions.csv"
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": -1.0,
+   "ist_aspirin": -1.0,
+   "ist_heparin": 0.12384528769282732,
+   "twin_mortality": -1.0
+  },
+  "aggregate_improvement": -0.7190386780767932,
+  "best_aggregate_improvement": 0.02275745614684513,
+  "best_attempt": 16
+ }
+}

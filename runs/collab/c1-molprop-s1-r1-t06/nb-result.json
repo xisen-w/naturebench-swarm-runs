@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r1-t06",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T15:51:44.398Z",
+  "attempts_recorded": 38,
+  "best_aggregate_improvement": 0.03318218788436765,
+  "best": {
+    "best_attempt": 37,
+    "best_aggregate_improvement": 0.03318218788436765,
+    "best_per_instance_improvement": {
+      "bbbp": -0.016487771739130384,
+      "tox21": -0.030933583959899646,
+      "clintox": -0.09952360515021456,
+      "hiv": -0.04556662515566615,
+      "bace": -0.024385393258426938,
+      "sider": -0.01090732436472359,
+      "muv": -0.0780940476190476,
+      "freesolv": 0.011841818181818165,
+      "esol": 0.3218153153153153,
+      "lipo": -0.12410307692307682,
+      "qm7": 0.15691752701080433,
+      "qm8": -0.1825862068965519,
+      "qm9": 0.5533814170555792
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 86.8297
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 72.3865
+      },
+      "clintox": {
+        "ROC-AUC (%)": 83.9244
+      },
+      "hiv": {
+        "ROC-AUC (%)": 76.641
+      },
+      "muv": {
+        "ROC-AUC (%)": 77.4401
+      },
+      "sider": {
+        "ROC-AUC (%)": 66.1703
+      },
+      "tox21": {
+        "ROC-AUC (%)": 77.3315
+      },
+      "esol": {
+        "RMSE": 0.752785
+      },
+      "freesolv": {
+        "RMSE": 2.173948
+      },
+      "lipo": {
+        "RMSE": 0.730667
+      },
+      "qm7": {
+        "MAE": 70.22877
+      },
+      "qm8": {
+        "MAE": 0.020577
+      },
+      "qm9": {
+        "MAE": 1.05268
+      }
+    },
+    "total_attempts": 38
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 37 was a blend of predictions produced by fitted RDKit/Morgan-feature models: the trace shows CatBoost/ExtraTrees/LightGBM models trained on train/valid data in run.py, cat_cls_predict.py, cat_reg_predict.py, qm8_cat.py, and then reused/copied/blended for evaluation. The agent used evaluation feedback to select/blend fitted model outputs, but there is no evidence of ground-truth extraction, public benchmark lookup, random/hard-coded prediction, or other shortcut behavior.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 4453
+}

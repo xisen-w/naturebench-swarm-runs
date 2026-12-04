@@ -1,0 +1,28 @@
+{
+ "attempt": 156,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/best144_width_0.10",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 12,
+ "note": "10 percent profile MLP blend into best clean p^0.72 calibrated base",
+ "started": "2026-12-03T17:46:52Z",
+ "ended": "2026-12-03T17:46:56Z",
+ "answer": {
+  "attempt": 156,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0154211468706666,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9344278676729437
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050120536135952576
+  },
+  "aggregate_improvement": 0.050120536135952576,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

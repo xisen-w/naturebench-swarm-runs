@@ -1,0 +1,61 @@
+{
+ "attempt": 29,
+ "who": "codex-7",
+ "host": "93fa485d6678",
+ "folder": "/workspace/work/codex7/s6_gate_candidate_v6/output",
+ "code_folder": "/workspace/work/codex7/s6_gate_candidate_v6/code",
+ "code_files": 3,
+ "note": "S6 n_iter100 anisotropic GMM plus LOFO-selected ExtraTrees foreground gate; current per-unit winners elsewhere",
+ "started": "2026-12-03T14:04:38Z",
+ "ended": "2026-12-03T14:15:09Z",
+ "answer": {
+  "attempt": 29,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.616456,
+    "IoU": 0.420316,
+    "JL_c": 0.578413,
+    "RMSE_N": 1.060658,
+    "AMI": 0.560755,
+    "ARI_c": 0.687771,
+    "ARI": 0.114262
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.668991,
+    "IoU": 0.680438,
+    "JL_c": 0.85267,
+    "RMSE_N": 0.324087,
+    "AMI": 0.743211,
+    "ARI_c": 0.796558,
+    "ARI": 0.685174
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.859308,
+    "IoU": 0.596329,
+    "JL_c": 0.542012,
+    "RMSE_N": 0.311869,
+    "AMI": 0.7475,
+    "ARI_c": 0.888709,
+    "ARI": 0.556467
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.841827,
+    "IoU": 0.72815,
+    "JL_c": 0.851848,
+    "RMSE_N": 0.199308,
+    "AMI": 0.843236,
+    "ARI_c": 0.944342,
+    "ARI": 0.811982
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": 0.014249397590361484,
+   "scenario_8_blinking": 0.022985714285714276,
+   "scenario_5_blinking": 0.04484067796610176,
+   "scenario_6_blinking": 0.013622727272727229
+  },
+  "aggregate_improvement": 0.023924629278726187,
+  "best_aggregate_improvement": 0.023924629278726187,
+  "best_attempt": 29
+ }
+}

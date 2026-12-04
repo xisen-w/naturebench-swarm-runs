@@ -1,0 +1,28 @@
+{
+ "attempt": 37,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/bestblend_0.050",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "5% RBF BE blend into five-seed best MLP; KRR binary",
+ "started": "2026-12-03T17:25:46Z",
+ "ended": "2026-12-03T17:25:48Z",
+ "answer": {
+  "attempt": 37,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.02934666193906,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.293199187415509,
+    "Spearman_mean": 0.9342984955433725
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.037093861609859544
+  },
+  "aggregate_improvement": 0.037093861609859544,
+  "best_aggregate_improvement": 0.037093861609859544,
+  "best_attempt": 37
+ }
+}

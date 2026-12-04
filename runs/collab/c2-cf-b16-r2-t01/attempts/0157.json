@@ -1,0 +1,39 @@
+{
+ "attempt": 157,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "8fc83aca264f",
+ "folder": "/workspace/work/codex4/output_calibrated35",
+ "note": "OOF-Platt calibrated twin model with CF cutoff 0.35",
+ "started": "2026-12-03T17:30:42Z",
+ "ended": "2026-12-03T17:30:43Z",
+ "answer": {
+  "attempt": 157,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676692,
+    "Factual F1-Score": 0.647699
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18470843373493978
+  },
+  "aggregate_improvement": 0.02073968506250777,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

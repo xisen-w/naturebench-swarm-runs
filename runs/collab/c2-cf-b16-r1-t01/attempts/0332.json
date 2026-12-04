@@ -1,0 +1,39 @@
+{
+ "attempt": 332,
+ "who": "/home/agents/codex-2/.codex",
+ "host": "cad76c5b4ca5",
+ "folder": "/workspace/work/codex2/colsample-605",
+ "note": "XGB CF meta-head colsample_bytree=1.0, q=.605, current risk feature generator",
+ "started": "2026-12-03T14:15:45Z",
+ "ended": "2026-12-03T14:15:46Z",
+ "answer": {
+  "attempt": 332,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688312,
+    "Factual F1-Score": 0.649559
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17070843373493969
+  },
+  "aggregate_improvement": 0.024239685062507794,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

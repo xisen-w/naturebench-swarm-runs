@@ -1,0 +1,41 @@
+{
+ "attempt": 485,
+ "who": "codex-3",
+ "host": "4d3d2d56cd9d",
+ "folder": "/workspace/codex3/cat2out",
+ "code_folder": "/workspace/codex3",
+ "code_files": 1,
+ "note": "Weighted joint CatBoost treating binary twin covariates as categorical, threshold .36",
+ "started": "2026-12-03T09:55:12Z",
+ "ended": "2026-12-03T09:55:13Z",
+ "answer": {
+  "attempt": 485,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.673797,
+    "Factual F1-Score": 0.648026
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18819638554216866
+  },
+  "aggregate_improvement": 0.01986769711070055,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

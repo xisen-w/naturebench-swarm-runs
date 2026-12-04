@@ -1,0 +1,71 @@
+{
+ "attempt": 8,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "3ea1c6314c2e",
+ "folder": "/workspace/work/attempt8",
+ "note": "Use balanced weighted LightGBM with shallow trees for sparse MUV and restore balanced BACE SVM",
+ "started": "2026-12-02T14:19:55Z",
+ "ended": "2026-12-02T14:19:57Z",
+ "answer": {
+  "attempt": 8,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 87.0652
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 72.6852
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.7388
+   },
+   "hiv": {
+    "ROC-AUC (%)": 77.9315
+   },
+   "muv": {
+    "ROC-AUC (%)": 77.2308
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.5713
+   },
+   "tox21": {
+    "ROC-AUC (%)": 76.597
+   },
+   "esol": {
+    "RMSE": 0.779546
+   },
+   "freesolv": {
+    "RMSE": 2.521758
+   },
+   "lipo": {
+    "RMSE": 0.708725
+   },
+   "qm7": {
+    "MAE": 68.627868
+   },
+   "qm8": {
+    "MAE": 0.020321
+   },
+   "qm9": {
+    "MAE": 0.736834
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.012429347826086953,
+   "tox21": -0.04013784461152886,
+   "clintox": -0.04786695278969962,
+   "hiv": -0.029495641344956382,
+   "bace": -0.02173932584269658,
+   "sider": -0.0049133034379672934,
+   "muv": -0.08058571428571426,
+   "freesolv": -0.14625363636363634,
+   "esol": 0.2977063063063064,
+   "lipo": -0.09034615384615388,
+   "qm7": 0.17613603841536604,
+   "qm8": -0.1678735632183908,
+   "qm9": 0.6873848112006788
+  },
+  "aggregate_improvement": 0.03996812864273233,
+  "best_aggregate_improvement": 0.03996812864273233,
+  "best_attempt": 8
+ }
+}

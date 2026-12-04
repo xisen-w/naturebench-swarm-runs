@@ -1,0 +1,28 @@
+{
+ "attempt": 320,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/affine40_cached/output",
+ "code_folder": "/workspace/work/codex14/affine40_cached",
+ "code_files": 1,
+ "note": "Exploratory cached #314 alpha=.40 post-blend pooled OOF affine transfer",
+ "started": "2026-12-03T20:41:06Z",
+ "ended": "2026-12-03T20:41:08Z",
+ "answer": {
+  "attempt": 320,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.007274651086283,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9555359176659075
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.057741205719099215
+  },
+  "aggregate_improvement": 0.057741205719099215,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 176,
+ "who": "codex-2",
+ "host": "641abe350f7d",
+ "folder": "/workspace/work/codex2/p75_full",
+ "code_folder": "/workspace/work/codex2",
+ "code_files": 19,
+ "note": "End-to-end clean CatBoost plus 55/45 MLP with p^0.75 calibration of dual-head BE",
+ "started": "2026-12-03T17:49:29Z",
+ "ended": "2026-12-03T17:49:33Z",
+ "answer": {
+  "attempt": 176,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.015476180971643,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3276073095354084,
+    "Spearman_mean": 0.9349872537855967
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050069054282840884
+  },
+  "aggregate_improvement": 0.050069054282840884,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

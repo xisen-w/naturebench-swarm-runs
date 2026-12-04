@@ -1,0 +1,39 @@
+{
+ "attempt": 351,
+ "who": "/home/agents/codex-3/.codex",
+ "host": "a0dc4b9a7832",
+ "folder": "/workspace/work/codex3/cb_multi_twin",
+ "note": "CatBoost MultiClass loss for binary twin component",
+ "started": "2026-12-03T17:58:49Z",
+ "ended": "2026-12-03T17:58:50Z",
+ "answer": {
+  "attempt": 351,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682884,
+    "Factual F1-Score": 0.646959
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17724819277108425
+  },
+  "aggregate_improvement": 0.022604745303471653,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

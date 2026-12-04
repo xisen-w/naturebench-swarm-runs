@@ -1,0 +1,41 @@
+{
+ "attempt": 261,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/uy_group_full/out_gestat",
+ "code_folder": "/workspace/work/codex9/uy_group_full",
+ "code_files": 4,
+ "note": "RS3.5 with mildly shrunk gestational-age quartile CF thresholds",
+ "started": "2026-12-03T14:10:19Z",
+ "ended": "2026-12-03T14:10:20Z",
+ "answer": {
+  "attempt": 261,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.67975,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18102409638554218
+  },
+  "aggregate_improvement": 0.02166076939985717,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

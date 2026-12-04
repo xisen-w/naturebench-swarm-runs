@@ -1,0 +1,41 @@
+{
+ "attempt": 289,
+ "who": "codex-13",
+ "host": "091887c47d4c",
+ "folder": "/workspace/codex13/ova_t32/output",
+ "code_folder": "/workspace/codex13",
+ "code_files": 10,
+ "note": "weighted joint twin CatBoost MultiClassOneVsAll, CF cutoff .32",
+ "started": "2026-12-03T09:26:31Z",
+ "ended": "2026-12-03T09:26:32Z",
+ "answer": {
+  "attempt": 289,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676471,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18497469879518064
+  },
+  "aggregate_improvement": 0.020673118797447557,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 237,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/width25",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 18,
+ "note": "End-to-end clean model with 25% width768-only profile blend",
+ "started": "2026-12-03T18:13:41Z",
+ "ended": "2026-12-03T18:13:45Z",
+ "answer": {
+  "attempt": 237,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0144632487314094,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9365774328779358
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05101660548979475
+  },
+  "aggregate_improvement": 0.05101660548979475,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

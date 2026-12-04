@@ -1,0 +1,71 @@
+{
+ "attempt": 11,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "51cd1dc47feb",
+ "folder": "/workspace/work/codex4/hivrf_candidate",
+ "note": "Best attempt 9 with HIV replaced by Morgan RF balanced (300 trees, min leaf 2) selected on validation AUC",
+ "started": "2026-12-02T13:07:22Z",
+ "ended": "2026-12-02T13:07:25Z",
+ "answer": {
+  "attempt": 11,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 86.413
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 70.3632
+   },
+   "clintox": {
+    "ROC-AUC (%)": 86.2512
+   },
+   "hiv": {
+    "ROC-AUC (%)": 81.0654
+   },
+   "muv": {
+    "ROC-AUC (%)": 74.0206
+   },
+   "sider": {
+    "ROC-AUC (%)": 61.8289
+   },
+   "tox21": {
+    "ROC-AUC (%)": 72.0677
+   },
+   "esol": {
+    "RMSE": 0.847786
+   },
+   "freesolv": {
+    "RMSE": 2.344578
+   },
+   "lipo": {
+    "RMSE": 0.735337
+   },
+   "qm7": {
+    "MAE": 74.67096
+   },
+   "qm8": {
+    "MAE": 0.024432
+   },
+   "qm9": {
+    "MAE": 2.055508
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.04397826086956506,
+   "tox21": -0.09689598997493729,
+   "clintox": -0.07455793991416315,
+   "hiv": 0.009531755915317556,
+   "bace": -0.029067415730337116,
+   "sider": -0.07580119581464885,
+   "muv": -0.11880238095238094,
+   "freesolv": -0.06571727272727257,
+   "esol": 0.23622882882882887,
+   "lipo": -0.1312876923076923,
+   "qm7": 0.1035899159663866,
+   "qm8": -0.4041379310344828,
+   "qm9": 0.1279134492999576
+  },
+  "aggregate_improvement": -0.043306317639614574,
+  "best_aggregate_improvement": -0.043306317639614574,
+  "best_attempt": 11
+ }
+}

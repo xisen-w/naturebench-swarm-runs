@@ -1,0 +1,41 @@
+{
+ "attempt": 325,
+ "who": "codex-9",
+ "host": "37722685bb9d",
+ "folder": "/workspace/codex9/depth6/out_0.39",
+ "code_folder": "/workspace/codex9/depth6",
+ "code_files": 2,
+ "note": "weighted joint depth6 threshold 0.39",
+ "started": "2026-12-03T09:28:35Z",
+ "ended": "2026-12-03T09:28:36Z",
+ "answer": {
+  "attempt": 325,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.683105,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17698192771084337
+  },
+  "aggregate_improvement": 0.022671311568531874,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 210,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/jointcat0.200_wide0.175",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 16,
+ "note": "Reweight clean #144 with 20% CatBoost and 17.5% width768 profile",
+ "started": "2026-12-03T17:57:48Z",
+ "ended": "2026-12-03T17:57:52Z",
+ "answer": {
+  "attempt": 210,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0148500365277318,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9347037035311082
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05065478341652778
+  },
+  "aggregate_improvement": 0.05065478341652778,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 204,
+ "who": "codex-11",
+ "host": "4e2d8b8d656a",
+ "folder": "/workspace/work/codex11/jointcat0.150_wide0.100",
+ "code_folder": "/workspace/work/codex11",
+ "code_files": 16,
+ "note": "Reweight clean base to 15% safe CatBoost, 10% width768 MLP using five-fold OOF joint blend sweep",
+ "started": "2026-12-03T17:56:55Z",
+ "ended": "2026-12-03T17:56:59Z",
+ "answer": {
+  "attempt": 204,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.015001009183671,
+    "b_F1": 0.9683030710603003,
+    "E_RMSE": 1.3340162776601527,
+    "Spearman_mean": 0.9345230053270871
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050513555487679114
+  },
+  "aggregate_improvement": 0.050513555487679114,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "attempt": 114,
+ "who": "/home/agents/codex-7/.codex",
+ "host": "44f5f851db96",
+ "folder": "/workspace/work/codex7/output_weight65",
+ "note": "65/35 CatBoost/XGBoost blend with thresholds .33/.30",
+ "started": "2026-12-03T17:28:02Z",
+ "ended": "2026-12-03T17:28:03Z",
+ "answer": {
+  "attempt": 114,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.688696,
+    "Factual F1-Score": 0.648649
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1702457831325301
+  },
+  "aggregate_improvement": 0.02435534771311019,
+  "best_aggregate_improvement": 0.025060166990218624,
+  "best_attempt": 91
+ }
+}

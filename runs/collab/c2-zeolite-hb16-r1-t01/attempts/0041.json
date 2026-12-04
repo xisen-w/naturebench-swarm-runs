@@ -1,0 +1,28 @@
+{
+ "attempt": 41,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/bestblend_0.075",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 2,
+ "note": "7.5% RBF BE blend into five-seed MLP",
+ "started": "2026-12-03T17:25:59Z",
+ "ended": "2026-12-03T17:26:01Z",
+ "answer": {
+  "attempt": 41,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.029321683779665,
+    "b_F1": 0.9652660064828857,
+    "E_RMSE": 1.293199187415509,
+    "Spearman_mean": 0.9343294184362588
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.037117227521361
+  },
+  "aggregate_improvement": 0.037117227521361,
+  "best_aggregate_improvement": 0.03787668144729324,
+  "best_attempt": 38
+ }
+}

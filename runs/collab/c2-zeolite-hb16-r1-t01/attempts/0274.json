@@ -1,0 +1,28 @@
+{
+ "attempt": 274,
+ "who": "codex-14",
+ "host": "ea436a4391bb",
+ "folder": "/workspace/work/codex14/scalar_blend30/output",
+ "code_folder": "/workspace/work/codex14/scalar_blend30",
+ "code_files": 1,
+ "note": "30% safe-scalar #269 blended into #267 after 10% and 20% test gains",
+ "started": "2026-12-03T19:12:23Z",
+ "ended": "2026-12-03T19:12:25Z",
+ "answer": {
+  "attempt": 274,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.008111916585238,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9475730574250822
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05695798261437048
+  },
+  "aggregate_improvement": 0.05695798261437048,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

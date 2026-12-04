@@ -1,0 +1,39 @@
+{
+ "attempt": 415,
+ "who": "/home/agents/codex-9/.codex",
+ "host": "a183b69f5190",
+ "folder": "/workspace/work/codex9/out_gbdt_cf",
+ "note": "10% GradientBoosting probability complement in CF branch",
+ "started": "2026-12-03T18:25:13Z",
+ "ended": "2026-12-03T18:25:14Z",
+ "answer": {
+  "attempt": 415,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685864,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17365783132530113
+  },
+  "aggregate_improvement": 0.023502335664917433,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

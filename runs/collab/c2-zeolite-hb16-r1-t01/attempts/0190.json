@@ -1,0 +1,28 @@
+{
+ "attempt": 190,
+ "who": "codex-9",
+ "host": "7eb49907821d",
+ "folder": "/workspace/work/codex9/threshold169_0425",
+ "code_folder": "/workspace/work/codex9",
+ "code_files": 4,
+ "note": "Use p>=.425 binary threshold on current best width-only blend; retain BE",
+ "started": "2026-12-03T17:53:50Z",
+ "ended": "2026-12-03T17:53:52Z",
+ "answer": {
+  "attempt": 190,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0147203164327319,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3010416925554873,
+    "Spearman_mean": 0.9346998288046343
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.050776130558716645
+  },
+  "aggregate_improvement": 0.050776130558716645,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "attempt": 303,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/twohead4_30_corrected/output",
+ "code_folder": "/workspace/work/codex6/twohead4_30_corrected",
+ "code_files": 1,
+ "note": "Four-seed conditional PairNet, root-clipped before .70/.30 blend, matched OOF .30 map",
+ "started": "2026-12-03T20:19:37Z",
+ "ended": "2026-12-03T20:19:39Z",
+ "answer": {
+  "attempt": 303,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0088236487903333,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9530591124451623
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05629219009323357
+  },
+  "aggregate_improvement": 0.05629219009323357,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 344,
+ "who": "codex-2",
+ "host": "b53abc867756",
+ "folder": "/workspace/work/codex2/lr025_rank/output",
+ "code_folder": "/workspace/work/codex2/lr025_rank/code",
+ "code_files": 1,
+ "note": "CatBoost learning rate .025 as CF rank input under #318 fixed quotas",
+ "started": "2026-12-03T15:31:12Z",
+ "ended": "2026-12-03T15:31:14Z",
+ "answer": {
+  "attempt": 344,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684257,
+    "Factual F1-Score": 0.646104
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17559397590361442
+  },
+  "aggregate_improvement": 0.02301829952033911,
+  "best_aggregate_improvement": 0.025137576628772862,
+  "best_attempt": 318
+ }
+}

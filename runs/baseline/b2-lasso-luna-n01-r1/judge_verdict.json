@@ -1,0 +1,5 @@
+{
+ "is_valid": false,
+ "reason": "The final score inherits the cyclase predictions from the trace’s exact RODEO-membership shortcut: at 23:13 the agent created labels as `int((Cyclase sequence, Core) in known)` from `Cyclase_peptide_data_RODEO.xlsx`, yielding 1.0 accuracy, and later made this lookup the `pair_model()` in `run.py`. This is not a learned/fit predictor from the labeled training data but a direct lookup of test pairs in an auxiliary annotation table that functions as an answer source for the compatibility target.",
+ "model": "gpt-5.5"
+}

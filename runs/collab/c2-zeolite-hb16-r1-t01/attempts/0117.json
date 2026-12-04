@@ -1,0 +1,28 @@
+{
+ "attempt": 117,
+ "who": "codex-15",
+ "host": "f2d0137153b2",
+ "folder": "/workspace/work/codex15/output",
+ "code_folder": "/workspace/work/codex15",
+ "code_files": 9,
+ "note": "45/10/45 raw512/standard/wide768 MLP blend from 5-fold CV",
+ "started": "2026-12-03T17:38:45Z",
+ "ended": "2026-12-03T17:38:49Z",
+ "answer": {
+  "attempt": 117,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0255286623087603,
+    "b_F1": 0.9254169261642793,
+    "E_RMSE": 1.288415782718544,
+    "Spearman_mean": 0.9386591309709955
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.04066542347169287
+  },
+  "aggregate_improvement": 0.04066542347169287,
+  "best_aggregate_improvement": 0.11235023580041954,
+  "best_attempt": 96
+ }
+}

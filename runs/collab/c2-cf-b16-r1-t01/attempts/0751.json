@@ -1,0 +1,39 @@
+{
+ "attempt": 751,
+ "who": "/home/agents/codex-5/.codex",
+ "host": "73a9087156e2",
+ "folder": "/workspace/work/codex5/stage_perm_top20_output",
+ "note": "Permutation-ranked top-20 CF features, q=.551",
+ "started": "2026-12-03T16:01:21Z",
+ "ended": "2026-12-03T16:01:22Z",
+ "answer": {
+  "attempt": 751,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.684575,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17521084337349388
+  },
+  "aggregate_improvement": 0.023114082652869246,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}

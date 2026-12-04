@@ -1,0 +1,39 @@
+{
+ "attempt": 317,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "a87f46e95ae8",
+ "folder": "/workspace/work/codex1/parallel585",
+ "note": "CF meta-head 150 rounds x3 parallel trees, cutoff .585",
+ "started": "2026-12-03T14:09:28Z",
+ "ended": "2026-12-03T14:09:29Z",
+ "answer": {
+  "attempt": 317,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.680657,
+    "Factual F1-Score": 0.649081
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17993132530120484
+  },
+  "aggregate_improvement": 0.021933962170941505,
+  "best_aggregate_improvement": 0.025273118797447543,
+  "best_attempt": 244
+ }
+}

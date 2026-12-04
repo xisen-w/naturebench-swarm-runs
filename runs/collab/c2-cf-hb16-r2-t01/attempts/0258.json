@@ -1,0 +1,41 @@
+{
+ "attempt": 258,
+ "who": "codex-14",
+ "host": "2ca54a5ed438",
+ "folder": "/workspace/work/codex14/spline_logit/output",
+ "code_folder": "/workspace/work/codex14/spline_logit",
+ "code_files": 1,
+ "note": "Spline logistic pooled response model with categorical one-hot inputs",
+ "started": "2026-12-03T14:09:04Z",
+ "ended": "2026-12-03T14:09:05Z",
+ "answer": {
+  "attempt": 258,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.668385,
+    "Factual F1-Score": 0.630487
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19471686746987948
+  },
+  "aggregate_improvement": 0.018237576628772845,
+  "best_aggregate_improvement": 0.024607757351664407,
+  "best_attempt": 257
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 145,
+ "who": "codex-10",
+ "host": "377bc0bd4061",
+ "folder": "/workspace/work/codex10/weighted_output",
+ "code_folder": "/workspace/work/codex10",
+ "code_files": 13,
+ "note": "weighted paired-positive joint CatBoost 4-class model (positive Y_prime classes weight 1.5), threshold .40",
+ "started": "2026-12-03T09:20:43Z",
+ "ended": "2026-12-03T09:20:45Z",
+ "answer": {
+  "attempt": 145,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676705,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18469277108433732
+  },
+  "aggregate_improvement": 0.020743600725158386,
+  "best_aggregate_improvement": 0.02353757662877283,
+  "best_attempt": 119
+ }
+}

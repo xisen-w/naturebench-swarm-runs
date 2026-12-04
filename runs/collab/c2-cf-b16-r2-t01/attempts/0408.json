@@ -1,0 +1,39 @@
+{
+ "attempt": 408,
+ "who": "/home/agents/codex-12/.codex",
+ "host": "593d14d15909",
+ "folder": "/workspace/work/codex12/monotone_uy_cf_output",
+ "note": "CF-only monotonic Uy+ CatBoost; grouped OOF positive at deployed threshold",
+ "started": "2026-12-03T18:22:00Z",
+ "ended": "2026-12-03T18:22:01Z",
+ "answer": {
+  "attempt": 408,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.675236,
+    "Factual F1-Score": 0.649703
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18646265060240966
+  },
+  "aggregate_improvement": 0.0203011308456403,
+  "best_aggregate_improvement": 0.02558426337576078,
+  "best_attempt": 245
+ }
+}

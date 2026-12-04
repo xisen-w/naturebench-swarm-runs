@@ -1,0 +1,41 @@
+{
+ "attempt": 114,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/rs3/out",
+ "code_folder": "/workspace/work/codex9/rs3",
+ "code_files": 1,
+ "note": "random_strength=3 with current assignment features and RSM .65",
+ "started": "2026-12-03T13:33:07Z",
+ "ended": "2026-12-03T13:33:09Z",
+ "answer": {
+  "attempt": 114,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676626,
+    "Factual F1-Score": 0.647865
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18478795180722893
+  },
+  "aggregate_improvement": 0.020719805544435484,
+  "best_aggregate_improvement": 0.023578841689013814,
+  "best_attempt": 100
+ }
+}

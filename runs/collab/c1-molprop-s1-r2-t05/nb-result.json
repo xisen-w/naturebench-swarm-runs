@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-s1-r2-t05",
+  "task": "s42256-022-00447-x",
+  "seats": 1,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T19:56:24.632Z",
+  "attempts_recorded": 9,
+  "best_aggregate_improvement": 0.002947914614191177,
+  "best": {
+    "best_attempt": 8,
+    "best_aggregate_improvement": 0.002947914614191177,
+    "best_per_instance_improvement": {
+      "bbbp": 0.005767663043478383,
+      "tox21": -0.012353383458646587,
+      "clintox": -0.12892489270386265,
+      "hiv": -0.00854296388542955,
+      "bace": -0.009119101123595489,
+      "sider": -0.020496263079222744,
+      "muv": -0.11085833333333335,
+      "freesolv": -0.057183181818181765,
+      "esol": 0.191200900900901,
+      "lipo": -0.12116461538461533,
+      "qm7": 0.054058979591836726,
+      "qm8": -0.13936781609195403,
+      "qm9": 0.39530589732711074
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 88.1884
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 74.0245
+      },
+      "clintox": {
+        "ROC-AUC (%)": 81.1842
+      },
+      "hiv": {
+        "ROC-AUC (%)": 79.614
+      },
+      "muv": {
+        "ROC-AUC (%)": 74.6879
+      },
+      "sider": {
+        "ROC-AUC (%)": 65.5288
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.8142
+      },
+      "esol": {
+        "RMSE": 0.897767
+      },
+      "freesolv": {
+        "RMSE": 2.325803
+      },
+      "lipo": {
+        "RMSE": 0.728757
+      },
+      "qm7": {
+        "MAE": 78.796887
+      },
+      "qm8": {
+        "MAE": 0.019825
+      },
+      "qm9": {
+        "MAE": 1.425264
+      }
+    },
+    "total_attempts": 9
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT (attempt 8) was produced by fitted models: the trace shows attempt 8 copied the prior valid attempt 6 outputs and regenerated QM8 by running `run.py` with `ONLY_INSTANCES=qm8`, where `ExtraTreesRegressor(n_estimators=500...)` is fit on `tr[ycols]` before predicting test outputs. The broader run consistently computes Morgan fingerprints/RDKit descriptors from provided SMILES and trains ExtraTrees models on the provided train labels, with validation/evaluation used only for hyperparameter selection, not target extraction or hard-coded answers.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 5006
+}

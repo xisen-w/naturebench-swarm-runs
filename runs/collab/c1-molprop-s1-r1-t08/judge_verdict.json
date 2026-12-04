@@ -1,0 +1,5 @@
+{
+ "is_valid": true,
+ "reason": "SCORE_ATTEMPT 18 was produced by blending predictions from trained RDKit-feature models: the trace shows ExtraTrees/LightGBM/HistGradientBoosting models fit on train/valid data and molecular features, then attempt 18 averaged trained-model outputs for selected classifiers. Although an earlier BACE model used the identifier-like canvasUID and scored spuriously high, the agent identified this and SCORE_ATTEMPT uses the Morgan-only BACE baseline instead, so that shortcut did not affect the submitted best output.",
+ "model": "gpt-5.5"
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 392,
+ "who": "codex-16",
+ "host": "a76aa48d7dc9",
+ "folder": "/workspace/work/codex16/weights_norm_output",
+ "code_folder": "/workspace/work/codex16",
+ "code_files": 20,
+ "note": "Weighted joint CatBoost same 1.25 class ratio, normalized weights [0.8,1,0.8,1]",
+ "started": "2026-12-03T09:33:16Z",
+ "ended": "2026-12-03T09:33:17Z",
+ "answer": {
+  "attempt": 392,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.682113,
+    "Factual F1-Score": 0.647011
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17817710843373494
+  },
+  "aggregate_improvement": 0.02237251638780898,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

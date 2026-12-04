@@ -1,0 +1,28 @@
+{
+ "attempt": 300,
+ "who": "codex-6",
+ "host": "78f6ec0660af",
+ "folder": "/workspace/work/codex6/twohead_blends/w40",
+ "code_folder": "/workspace/work/codex6/twohead_blends",
+ "code_files": 1,
+ "note": "40% cached BE-only blend of corrected #295 into #281; preserve #281 auxiliary outputs",
+ "started": "2026-12-03T20:03:19Z",
+ "ended": "2026-12-03T20:03:22Z",
+ "answer": {
+  "attempt": 300,
+  "raw_scores": {
+   "zeolite_osda_binding": {
+    "BE_RMSE": 1.0073137142750885,
+    "b_F1": 0.9689453846722341,
+    "E_RMSE": 1.3009554558222087,
+    "Spearman_mean": 0.9495994767472631
+   }
+  },
+  "per_instance_improvement": {
+   "zeolite_osda_binding": 0.05770466391479085
+  },
+  "aggregate_improvement": 0.05770466391479085,
+  "best_aggregate_improvement": 0.1136263048241488,
+  "best_attempt": 124
+ }
+}

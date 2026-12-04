@@ -1,0 +1,66 @@
+{
+  "label": "b3-smlm-sol-n128-r2",
+  "task": "s41467-025-65557-7",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6.2-sol",
+  "exit_code": 0,
+  "ended_at": "2026-11-30T03:19:46.571Z",
+  "attempts_recorded": 30,
+  "best_aggregate_improvement": 0.018862845212016872,
+  "best": {
+    "best_attempt": 29,
+    "best_aggregate_improvement": 0.018862845212016872,
+    "best_per_instance_improvement": {
+      "scenario_8_no_blinking": 0.006261445783132539,
+      "scenario_8_blinking": 0.03203690476190479,
+      "scenario_5_blinking": -0.013900000000000023,
+      "scenario_6_blinking": 0.05105303030303018
+    },
+    "best_raw_scores": {
+      "scenario_5_blinking": {
+        "ARI_r": 0.581799,
+        "IoU": 0.522965,
+        "JL_c": 0.642161,
+        "RMSE_N": 0.849051,
+        "AMI": 0.610287,
+        "ARI_c": 0.671476,
+        "ARI": 0.287044
+      },
+      "scenario_6_blinking": {
+        "ARI_r": 0.693695,
+        "IoU": 0.72672,
+        "JL_c": 0.956567,
+        "RMSE_N": 0.202565,
+        "AMI": 0.774426,
+        "ARI_c": 0.853608,
+        "ARI": 0.738108
+      },
+      "scenario_8_blinking": {
+        "ARI_r": 0.866911,
+        "IoU": 0.637162,
+        "JL_c": 0.586691,
+        "RMSE_N": 0.268382,
+        "AMI": 0.769719,
+        "ARI_c": 0.887143,
+        "ARI": 0.615375
+      },
+      "scenario_8_no_blinking": {
+        "ARI_r": 0.835197,
+        "IoU": 0.787091,
+        "JL_c": 0.938159,
+        "RMSE_N": 0.121905,
+        "AMI": 0.870686,
+        "ARI_c": 0.948606,
+        "ARI": 0.860111
+      }
+    },
+    "total_attempts": 30
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT 29 was produced by the composite_v7 pipeline, whose components were real clustering/modeling methods fit or calibrated from the provided training data (e.g. the scenario 5 membership classifier with cutoff .05, plus previously generated scenario components), and the trace repeatedly verifies that run.py selects work/codex-1/composite_v7/driver.py and that its replay matches all 188 scored CSVs. The use of evaluation feedback to choose the cutoff/composite variant and reuse earlier valid scenario outputs is model selection, not target extraction or hard-coded answer lookup.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 277344
+}

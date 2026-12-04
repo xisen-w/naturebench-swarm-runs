@@ -1,0 +1,61 @@
+{
+ "attempt": 68,
+ "who": "codex-3",
+ "host": "6e8181a22646",
+ "folder": "/workspace/work/codex13/noblink_selective_guard/output",
+ "code_folder": "/workspace/work/codex13/noblink_selective_guard",
+ "code_files": 1,
+ "note": "No-blink selective filter with guard preserving fully rejected DBSCAN components; other units reproduce attempt #38",
+ "started": "2026-12-03T12:10:58Z",
+ "ended": "2026-12-03T12:18:50Z",
+ "answer": {
+  "attempt": 68,
+  "raw_scores": {
+   "scenario_5_blinking": {
+    "ARI_r": 0.839981,
+    "IoU": 0.265899,
+    "JL_c": 0.108543,
+    "RMSE_N": 8.501653,
+    "AMI": 0.408205,
+    "ARI_c": 0.13899,
+    "ARI": -0.018816
+   },
+   "scenario_6_blinking": {
+    "ARI_r": 0.726964,
+    "IoU": 0.548196,
+    "JL_c": 0.517583,
+    "RMSE_N": 1.149991,
+    "AMI": 0.671005,
+    "ARI_c": 0.668028,
+    "ARI": 0.500972
+   },
+   "scenario_8_blinking": {
+    "ARI_r": 0.87126,
+    "IoU": 0.524187,
+    "JL_c": 0.427827,
+    "RMSE_N": 0.503091,
+    "AMI": 0.681512,
+    "ARI_c": 0.869946,
+    "ARI": 0.363796
+   },
+   "scenario_8_no_blinking": {
+    "ARI_r": 0.805466,
+    "IoU": 0.66575,
+    "JL_c": 0.811484,
+    "RMSE_N": 0.276335,
+    "AMI": 0.829383,
+    "ARI_c": 0.888134,
+    "ARI": 0.808297
+   }
+  },
+  "per_instance_improvement": {
+   "scenario_8_no_blinking": -0.02955903614457825,
+   "scenario_8_blinking": 0.0372142857142858,
+   "scenario_5_blinking": 0.42369661016949156,
+   "scenario_6_blinking": 0.1014606060606061
+  },
+  "aggregate_improvement": 0.1332031164499513,
+  "best_aggregate_improvement": 0.1341085381366983,
+  "best_attempt": 36
+ }
+}

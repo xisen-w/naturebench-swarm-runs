@@ -1,0 +1,39 @@
+{
+ "attempt": 40,
+ "who": "/home/agents/codex-4/.codex",
+ "host": "19bdf1528ddd",
+ "folder": "/workspace/work/codex4/out",
+ "note": "DecisionTree pooled synthetic and XGB-ET blend twin at validation tuned positive-F1 thresholds",
+ "started": "2026-12-03T13:18:44Z",
+ "ended": "2026-12-03T13:18:46Z",
+ "answer": {
+  "attempt": 40,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.663477,
+    "Factual F1-Score": 0.638824
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.2006301204819277
+  },
+  "aggregate_improvement": 0.016759263375760794,
+  "best_aggregate_improvement": 0.022431853737206575,
+  "best_attempt": 33
+ }
+}

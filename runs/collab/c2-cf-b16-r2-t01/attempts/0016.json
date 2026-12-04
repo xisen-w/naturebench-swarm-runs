@@ -1,0 +1,39 @@
+{
+ "attempt": 16,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "70bbd037111b",
+ "folder": "/workspace/work/codex10/pooled26",
+ "note": "Pooled twin CatBoost best model with CF decision threshold .26",
+ "started": "2026-12-03T17:16:36Z",
+ "ended": "2026-12-03T17:16:38Z",
+ "answer": {
+  "attempt": 16,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674304,
+    "Factual F1-Score": 0.641997
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18758554216867465
+  },
+  "aggregate_improvement": 0.020020407954074053,
+  "best_aggregate_improvement": 0.02296287783359214,
+  "best_attempt": 7
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "attempt": 4,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "fa8c4fca2110",
+ "folder": "/workspace/work/blend/output",
+ "note": "Blend: Chemprop QM8 plus RF ESOL, Lipo and QM7; retain LightGBM elsewhere",
+ "started": "2026-12-02T13:21:35Z",
+ "ended": "2026-12-02T13:21:38Z",
+ "answer": {
+  "attempt": 4,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 97.5
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.2689
+   },
+   "clintox": {
+    "ROC-AUC (%)": 88.1016
+   },
+   "hiv": {
+    "ROC-AUC (%)": 76.3757
+   },
+   "muv": {
+    "ROC-AUC (%)": 75.3695
+   },
+   "sider": {
+    "ROC-AUC (%)": 66.0624
+   },
+   "tox21": {
+    "ROC-AUC (%)": 77.2143
+   },
+   "esol": {
+    "RMSE": 0.739266
+   },
+   "freesolv": {
+    "RMSE": 2.431222
+   },
+   "lipo": {
+    "RMSE": 0.74527
+   },
+   "qm7": {
+    "MAE": 75.781411
+   },
+   "qm8": {
+    "MAE": 0.020667
+   },
+   "qm9": {
+    "MAE": 2.821222
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.03167255434782598,
+   "tox21": -0.03240225563909778,
+   "clintox": -0.05470386266094418,
+   "hiv": -0.04887048567870489,
+   "bace": 0.09550561797752809,
+   "sider": -0.012520179372197442,
+   "muv": -0.1027440476190476,
+   "freesolv": -0.105100909090909,
+   "esol": 0.3339945945945947,
+   "lipo": -0.1465692307692307,
+   "qm7": 0.09025917166866737,
+   "qm8": -0.18775862068965532,
+   "qm9": -0.19695460330929143
+  },
+  "aggregate_improvement": -0.030733643456624174,
+  "best_aggregate_improvement": -0.030733643456624174,
+  "best_attempt": 4
+ }
+}

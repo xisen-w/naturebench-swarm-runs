@@ -1,0 +1,73 @@
+{
+ "attempt": 6,
+ "who": "/home/agents/codex-1/.codex",
+ "host": "f994ff1d01c9",
+ "folder": "/workspace/work/refine_cls/output",
+ "note": "LightGBM classifiers with validation labels and quick RDKit descriptors for small sets (SIDER/TOX21 pending)",
+ "started": "2026-12-02T13:14:20Z",
+ "ended": "2026-12-02T13:14:22Z",
+ "answer": {
+  "attempt": 6,
+  "raw_scores": {
+   "bace": {
+    "ROC-AUC (%)": 99.6558
+   },
+   "bbbp": {
+    "ROC-AUC (%)": 71.7121
+   },
+   "clintox": {
+    "ROC-AUC (%)": 89.5169
+   },
+   "hiv": {
+    "ROC-AUC (%)": 74.4848
+   },
+   "muv": {
+    "ROC-AUC (%)": 75.2638
+   },
+   "sider": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-s1-r1-t08/workspace/output/sider/output.csv"
+   },
+   "tox21": {
+    "ROC-AUC (%)": null,
+    "error": "Validation: Output file not found: /home/operator/nb/runs/c1-molprop-s1-r1-t08/workspace/output/tox21/output.csv"
+   },
+   "esol": {
+    "RMSE": 0.791773
+   },
+   "freesolv": {
+    "RMSE": 2.577186
+   },
+   "lipo": {
+    "RMSE": 0.716222
+   },
+   "qm7": {
+    "MAE": 71.723316
+   },
+   "qm8": {
+    "MAE": 0.018847
+   },
+   "qm9": {
+    "MAE": 5.814704
+   }
+  },
+  "per_instance_improvement": {
+   "bbbp": -0.02565081521739114,
+   "tox21": -1.0,
+   "clintox": -0.039518240343347596,
+   "hiv": -0.07241843088418419,
+   "bace": 0.11972808988764044,
+   "sider": -1.0,
+   "muv": -0.10400238095238092,
+   "freesolv": -0.1714481818181818,
+   "esol": 0.2866909909909911,
+   "lipo": -0.10188,
+   "qm7": 0.13897579831932774,
+   "qm8": -0.08316091954022992,
+   "qm9": -1.4669936359779379
+  },
+  "aggregate_improvement": -0.27074444042582263,
+  "best_aggregate_improvement": -0.150992766565192,
+  "best_attempt": 4
+ }
+}

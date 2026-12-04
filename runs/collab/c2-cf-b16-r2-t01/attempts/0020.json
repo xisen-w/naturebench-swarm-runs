@@ -1,0 +1,39 @@
+{
+ "attempt": 20,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "70bbd037111b",
+ "folder": "/workspace/work/codex10/pooled32",
+ "note": "Pooled twin CatBoost test threshold .32 for counterfactual",
+ "started": "2026-12-03T17:17:03Z",
+ "ended": "2026-12-03T17:17:05Z",
+ "answer": {
+  "attempt": 20,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.670909,
+    "Factual F1-Score": 0.644558
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.19167590361445783
+  },
+  "aggregate_improvement": 0.01899781759262826,
+  "best_aggregate_improvement": 0.02296287783359214,
+  "best_attempt": 7
+ }
+}

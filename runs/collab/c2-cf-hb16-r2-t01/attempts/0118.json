@@ -1,0 +1,41 @@
+{
+ "attempt": 118,
+ "who": "codex-15",
+ "host": "673233eb5701",
+ "folder": "/workspace/work/codex15/random2/output",
+ "code_folder": "/workspace/work/codex15/random2",
+ "code_files": 1,
+ "note": "random_strength=2 on current assignment features and Bernoulli subsampling",
+ "started": "2026-12-03T13:33:28Z",
+ "ended": "2026-12-03T13:33:30Z",
+ "answer": {
+  "attempt": 118,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.686118,
+    "Factual F1-Score": 0.644534
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.1733518072289156
+  },
+  "aggregate_improvement": 0.023578841689013814,
+  "best_aggregate_improvement": 0.023578841689013814,
+  "best_attempt": 100
+ }
+}

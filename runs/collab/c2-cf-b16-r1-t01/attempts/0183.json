@@ -1,0 +1,39 @@
+{
+ "attempt": 183,
+ "who": "/home/agents/codex-16/.codex",
+ "host": "6a48f0229b7b",
+ "folder": "/workspace/work/codex16/out_seed17",
+ "note": "seed17 XGB with current .29/.578 thresholds",
+ "started": "2026-12-03T13:31:47Z",
+ "ended": "2026-12-03T13:31:48Z",
+ "answer": {
+  "attempt": 183,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.67684,
+    "Factual F1-Score": 0.645418
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18453012048192768
+  },
+  "aggregate_improvement": 0.020784263375760795,
+  "best_aggregate_improvement": 0.0236896850625078,
+  "best_attempt": 160
+ }
+}

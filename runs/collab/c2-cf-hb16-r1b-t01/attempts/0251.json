@@ -1,0 +1,41 @@
+{
+ "attempt": 251,
+ "who": "codex-11",
+ "host": "3a4aa40de982",
+ "folder": "/workspace/work/codex11/seeds/2025/output",
+ "code_folder": "/workspace/work/codex11/seeds/2025",
+ "code_files": 1,
+ "note": "weighted joint twin seed 2025, threshold .40",
+ "started": "2026-12-03T09:25:20Z",
+ "ended": "2026-12-03T09:25:22Z",
+ "answer": {
+  "attempt": 251,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.674677,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18713614457831323
+  },
+  "aggregate_improvement": 0.020132757351664407,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "attempt": 133,
+ "who": "codex-9",
+ "host": "61591c825887",
+ "folder": "/workspace/work/codex9/rs275/out",
+ "code_folder": "/workspace/work/codex9/rs275",
+ "code_files": 1,
+ "note": "random_strength=2.75 on current assignment/RSM/Bernoulli config",
+ "started": "2026-12-03T13:34:57Z",
+ "ended": "2026-12-03T13:34:59Z",
+ "answer": {
+  "attempt": 133,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.676626,
+    "Factual F1-Score": 0.63731
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18478795180722893
+  },
+  "aggregate_improvement": 0.020719805544435484,
+  "best_aggregate_improvement": 0.02389570915889331,
+  "best_attempt": 120
+ }
+}

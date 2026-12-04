@@ -1,0 +1,46 @@
+{
+  "label": "b3-cf-luna-n128-r2",
+  "task": "s42256-023-00611-x",
+  "seats": 128,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-11-29T17:21:47.093Z",
+  "attempts_recorded": 556,
+  "best_aggregate_improvement": 0.024897817592628275,
+  "best": {
+    "best_attempt": 292,
+    "best_aggregate_improvement": 0.024897817592628275,
+    "best_per_instance_improvement": {
+      "german_credit": 0.021972406745017846,
+      "ist_aspirin": 0.11969544283954764,
+      "ist_heparin": 0.12599932440040537,
+      "twin_mortality": -0.16807590361445776
+    },
+    "best_raw_scores": {
+      "german_credit": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_aspirin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "ist_heparin": {
+        "Counterfactual F1-Score": 1,
+        "Factual F1-Score": 1
+      },
+      "twin_mortality": {
+        "Counterfactual F1-Score": 0.690497,
+        "Factual F1-Score": 0.644791
+      }
+    },
+    "total_attempts": 556
+  },
+  "judge": {
+    "is_valid": true,
+    "reason": "SCORE_ATTEMPT #292 was produced by fitted models: the trace/source around the attempt shows `train_pooled` and `train_pooled_lgb` building factual/counterfactual training rows from `train.csv`, fitting CatBoost/LightGBM with `model.fit(X, y)`, then predicting `x_test.csv` and blending probabilities. Although many blend/threshold variants were evaluated, the submitted outputs come from trained classifiers on the provided data, with no evidence of target extraction, hardcoded answer lookup, or random/trivial submission.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 221210
+}

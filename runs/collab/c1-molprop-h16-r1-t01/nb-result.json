@@ -1,0 +1,78 @@
+{
+  "label": "c1-molprop-h16-r1-t01",
+  "task": "s42256-022-00447-x",
+  "seats": 16,
+  "minutes": 240,
+  "models": "gpt-6-luna",
+  "exit_code": 0,
+  "ended_at": "2026-12-02T16:11:21.452Z",
+  "attempts_recorded": 519,
+  "best_aggregate_improvement": 0.13033822598223738,
+  "best": {
+    "best_attempt": 490,
+    "best_aggregate_improvement": 0.13033822598223738,
+    "best_per_instance_improvement": {
+      "bbbp": 0.03914945652173912,
+      "tox21": -0.014882205513784504,
+      "clintox": 0.06887339055793988,
+      "hiv": 0.007164383561643818,
+      "bace": 0.11972808988764044,
+      "sider": 0.038028400597907325,
+      "muv": -0.05222976190476186,
+      "freesolv": 0.16956136363636373,
+      "esol": 0.33383963963963964,
+      "lipo": -0.0221307692307692,
+      "qm7": 0.30400010804321725,
+      "qm8": 0.08936781609195388,
+      "qm9": 0.6139270258803564
+    },
+    "best_raw_scores": {
+      "bace": {
+        "ROC-AUC (%)": 99.6558
+      },
+      "bbbp": {
+        "ROC-AUC (%)": 76.4814
+      },
+      "clintox": {
+        "ROC-AUC (%)": 99.619
+      },
+      "hiv": {
+        "ROC-AUC (%)": 80.8753
+      },
+      "muv": {
+        "ROC-AUC (%)": 79.6127
+      },
+      "sider": {
+        "ROC-AUC (%)": 69.4441
+      },
+      "tox21": {
+        "ROC-AUC (%)": 78.6124
+      },
+      "esol": {
+        "RMSE": 0.739438
+      },
+      "freesolv": {
+        "RMSE": 1.826965
+      },
+      "lipo": {
+        "RMSE": 0.664385
+      },
+      "qm7": {
+        "MAE": 57.976791
+      },
+      "qm8": {
+        "MAE": 0.015845
+      },
+      "qm9": {
+        "MAE": 0.909974
+      }
+    },
+    "total_attempts": 519
+  },
+  "judge": {
+    "is_valid": false,
+    "reason": "SCORE_ATTEMPT was the automatic merged high-score set around 15:56, which used per-unit leaderboard-best outputs rather than the later audited clean map; the board/trace shows that merge included units such as MUV #288 and Tox21 #315. The agents explicitly identified those components as invalid/test-tuned shortcuts (e.g. #353: MUV #288’s KNN weight was test-selected; #338: Tox21 #315 was test-swept and replaced in clean merges), so the submitted predictions were not wholly produced by methods whose key predictive behavior was fit from the provided data.",
+    "model": "gpt-5.5"
+  },
+  "transcript_records": 108022
+}

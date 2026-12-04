@@ -1,0 +1,41 @@
+{
+ "attempt": 474,
+ "who": "codex-14",
+ "host": "73a869db86c2",
+ "folder": "/workspace/work/codex14/gestat_inter/out",
+ "code_folder": "/workspace/work/codex14/gestat_inter",
+ "code_files": 1,
+ "note": "codex14 weighted joint CatBoost gestat-specific interactions cutoff .402",
+ "started": "2026-12-03T09:48:34Z",
+ "ended": "2026-12-03T09:48:36Z",
+ "answer": {
+  "attempt": 474,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.67658,
+    "Factual F1-Score": 0.646054
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.18484337349397592
+  },
+  "aggregate_improvement": 0.020705950122748736,
+  "best_aggregate_improvement": 0.024239685062507794,
+  "best_attempt": 248
+ }
+}

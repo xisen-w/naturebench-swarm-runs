@@ -1,0 +1,41 @@
+{
+ "attempt": 102,
+ "who": "codex-3",
+ "host": "7c438df30d12",
+ "folder": "/workspace/work/codex3/repro84",
+ "code_folder": "/workspace",
+ "code_files": 1015,
+ "note": "Reproduce best #84 rsm=.65 assignment model and CF threshold .31",
+ "started": "2026-12-03T13:32:03Z",
+ "ended": "2026-12-03T13:32:05Z",
+ "answer": {
+  "attempt": 102,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.685512,
+    "Factual F1-Score": 0.635997
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17408192771084333
+  },
+  "aggregate_improvement": 0.023396311568531884,
+  "best_aggregate_improvement": 0.023578841689013814,
+  "best_attempt": 100
+ }
+}

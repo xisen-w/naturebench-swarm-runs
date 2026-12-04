@@ -1,0 +1,39 @@
+{
+ "attempt": 581,
+ "who": "/home/agents/codex-10/.codex",
+ "host": "0aff7aec7eda",
+ "folder": "/workspace/work/codex10/stage_drop_xprime_output",
+ "note": "stage-risk generator excludes X_prime; CF head retains all features; q=.551",
+ "started": "2026-12-03T15:02:06Z",
+ "ended": "2026-12-03T15:02:08Z",
+ "answer": {
+  "attempt": 581,
+  "raw_scores": {
+   "german_credit": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_aspirin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "ist_heparin": {
+    "Counterfactual F1-Score": 1.0,
+    "Factual F1-Score": 1.0
+   },
+   "twin_mortality": {
+    "Counterfactual F1-Score": 0.681661,
+    "Factual F1-Score": 0.65012
+   }
+  },
+  "per_instance_improvement": {
+   "german_credit": 0.021972406745017846,
+   "ist_aspirin": 0.11969544283954764,
+   "ist_heparin": 0.12599932440040537,
+   "twin_mortality": -0.17872168674698796
+  },
+  "aggregate_improvement": 0.022236371809495725,
+  "best_aggregate_improvement": 0.0266330585564837,
+  "best_attempt": 517
+ }
+}
